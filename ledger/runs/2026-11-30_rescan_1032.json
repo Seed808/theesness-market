@@ -1,0 +1,132 @@
+{
+ "trade_date": "2026-11-30",
+ "mode": "rescan",
+ "ran_at": "2026-11-30T10:32:38.258513-10:00",
+ "test": false,
+ "open_hst": "2026-11-30T04:30:00-10:00",
+ "close_hst": "2026-11-30T11:00:00-10:00",
+ "early_close": false,
+ "bias": {
+  "regime": "BULL",
+  "favored": "C",
+  "clean": true,
+  "notes": [
+   "ES green (+0.76%), NQ green (+1.32%), YM green (+0.28%)",
+   "ES+YM green \u2192 NO put setups",
+   "VIX 22.05 (-7.39%) \u2192 confirms",
+   "SPY green (+0.74%), QQQ green (+1.21%) \u2192 confirms"
+  ]
+ },
+ "quotes": {
+  "ES": {
+   "last": 7363.5,
+   "prev_close": 7308.25,
+   "chg_pct": 0.7559949372284747,
+   "source": "schwab"
+  },
+  "NQ": {
+   "last": 27118.5,
+   "prev_close": 26765.0,
+   "chg_pct": 1.3207547169811322,
+   "source": "schwab"
+  },
+  "YM": {
+   "last": 50965.0,
+   "prev_close": 50821.0,
+   "chg_pct": 0.28334743511540506,
+   "source": "schwab"
+  },
+  "VIX": {
+   "last": 22.05,
+   "prev_close": 23.81,
+   "chg_pct": -7.391852162956733,
+   "source": "schwab"
+  },
+  "SPY": {
+   "last": 733.72,
+   "prev_close": 728.32,
+   "chg_pct": 0.7414323374340918,
+   "source": "schwab"
+  },
+  "QQQ": {
+   "last": 658.88,
+   "prev_close": 650.99,
+   "chg_pct": 1.2120001843346266,
+   "source": "schwab"
+  }
+ },
+ "flags": [
+  "Amateur hour until 05:00 AM; institutional 05:00\u201305:30 AM HST",
+  "No damaged contracts overnight. No earnings holds overnight."
+ ],
+ "headlines": [],
+ "data_note": "live data: Schwab (Yahoo fallback)",
+ "cards": [],
+ "passing": 3,
+ "rejected": 63,
+ "rejections": [
+  "QQQ C: trend not aligned (1m up/5m flat/15m up)",
+  "IWM C: first 5-min candle does not confirm",
+  "DIA C: OI 398 < 500, first 5-min candle does not confirm, trend not aligned (1m flat/5m up/15m up), call into resistance (PMH)",
+  "TQQQ C: trend not aligned (1m up/5m flat/15m up)",
+  "SMH C: trend not aligned (1m flat/5m down/15m flat)",
+  "SOXL C: trend not aligned (1m flat/5m flat/15m flat)",
+  "XLF C: spread 18.9% > 10.0%, first 5-min candle does not confirm, trend not aligned (1m flat/5m up/15m up), call into resistance (PMH)",
+  "XLE C: spread 12.8% > 10.0%",
+  "GLD C: trend not aligned (1m down/5m down/15m down), call into resistance (VWAP)",
+  "SLV C: trend not aligned (1m down/5m down/15m down), call into resistance (VWAP)",
+  "TLT C: first 5-min candle does not confirm, call into resistance (PMH)",
+  "IBIT C: trend not aligned (1m flat/5m down/15m down)",
+  "TNA C: OI 136 < 500, first 5-min candle does not confirm",
+  "UVXY C: OI 153 < 500, first 5-min candle does not confirm, trend not aligned (1m flat/5m flat/15m down)",
+  "AAPL C: first 5-min candle does not confirm, trend not aligned (1m flat/5m up/15m flat)",
+  "AMAT C: OI 43 < 500, trend not aligned (1m flat/5m down/15m down), call into resistance (PMH)",
+  "AMD C: first 5-min candle does not confirm, trend not aligned (1m up/5m flat/15m flat), call into resistance (VWAP)",
+  "AMZN C: first 5-min candle does not confirm",
+  "APLD C: trend not aligned (1m down/5m down/15m flat)",
+  "APP C: OI 304 < 500, first 5-min candle does not confirm, trend not aligned (1m flat/5m down/15m down), call into resistance (PDH)",
+  "ASTS C: trend not aligned (1m down/5m down/15m flat)",
+  "AVGO C: trend not aligned (1m up/5m flat/15m flat)",
+  "BA C: trend not aligned (1m down/5m flat/15m up)",
+  "BABA C: first 5-min candle does not confirm, trend not aligned (1m up/5m flat/15m down), call into resistance (VWAP)",
+  "BAC C: trend not aligned (1m flat/5m up/15m flat)",
+  "BILI: no expiry between tomorrow and Fri 12/4",
+  "CIFR C: trend not aligned (1m flat/5m flat/15m up)",
+  "COIN C: trend not aligned (1m down/5m down/15m down)",
+  "CRM C: earnings before expiry (no overnight earnings hold), OI 277 < 500, first 5-min candle does not confirm, trend not aligned (1m flat/5m down/15m down), call into resistance (VWAP)",
+  "CRWV C: trend not aligned (1m down/5m down/15m flat)",
+  "CVNA C: trend not aligned (1m down/5m down/15m flat)",
+  "DKNG C: spread 10.5% > 10.0%, first 5-min candle does not confirm, trend not aligned (1m up/5m flat/15m flat), call into resistance (PML)",
+  "GOOGL C: trend not aligned (1m flat/5m flat/15m up)",
+  "HOOD C: trend not aligned (1m down/5m down/15m flat), call into resistance (VWAP)",
+  "INTC C: trend not aligned (1m flat/5m flat/15m up)",
+  "IONQ C: OI 308 < 500, trend not aligned (1m flat/5m down/15m flat)",
+  "IREN C: trend not aligned (1m down/5m down/15m flat)",
+  "JPM C: first 5-min candle does not confirm, trend not aligned (1m down/5m flat/15m flat), call into resistance (PDH)",
+  "LRCX C: first 5-min candle does not confirm, trend not aligned (1m flat/5m down/15m down), call into resistance (PML)",
+  "MARA C: trend not aligned (1m down/5m down/15m flat)",
+  "META C: trend not aligned (1m up/5m flat/15m up)",
+  "MSFT C: first 5-min candle does not confirm, trend not aligned (1m flat/5m down/15m down), call into resistance (PDL)",
+  "MSTR C: trend not aligned (1m flat/5m down/15m down)",
+  "MU C: trend not aligned (1m down/5m down/15m flat)",
+  "NFLX C: first 5-min candle does not confirm",
+  "NVDA C: trend not aligned (1m up/5m flat/15m flat)",
+  "OKLO C: OI 210 < 500, trend not aligned (1m down/5m down/15m flat)",
+  "ORCL C: trend not aligned (1m flat/5m up/15m up)",
+  "PLTR C: mid-range, trend not aligned (1m flat/5m down/15m down)",
+  "PLUG C: no bid, first 5-min candle does not confirm, trend not aligned (1m down/5m down/15m down)",
+  "PYPL C: spread 14.6% > 10.0%, trend not aligned (1m flat/5m up/15m up)",
+  "QCOM C: mid-range, first 5-min candle does not confirm, trend not aligned (1m flat/5m down/15m down)",
+  "RGTI C: first 5-min candle does not confirm, trend not aligned (1m flat/5m down/15m flat)",
+  "RKLB C: trend not aligned (1m down/5m down/15m flat), call into resistance (VWAP)",
+  "SHOP C: OI 282 < 500, first 5-min candle does not confirm",
+  "SMCI C: mid-range, first 5-min candle does not confirm, trend not aligned (1m down/5m down/15m down)",
+  "SOFI C: trend not aligned (1m up/5m down/15m flat)",
+  "TSLA C: first 5-min candle does not confirm, trend not aligned (1m flat/5m up/15m up)",
+  "TSM C: trend not aligned (1m flat/5m up/15m up), call into resistance (VWAP)",
+  "UBER C: first 5-min candle does not confirm, trend not aligned (1m up/5m flat/15m flat)",
+  "WMT C: first 5-min candle does not confirm, trend not aligned (1m up/5m up/15m flat)",
+  "SNDK C: OI 204 < 500, trend not aligned (1m down/5m flat/15m up), call into resistance (VWAP)",
+  "SPCX C: trend not aligned (1m up/5m flat/15m up)"
+ ]
+}
