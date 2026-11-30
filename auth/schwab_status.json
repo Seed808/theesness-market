@@ -4,9 +4,9 @@
  "expired_notice_at": "2026-11-20T02:02:31.139207-10:00",
  "login_at": "2026-11-27T15:29:45.191640+00:00",
  "expires_at": "2026-12-04T15:29:45.191640+00:00",
- "last_ok": "2026-11-30T18:02:35.773698+00:00",
+ "last_ok": "2026-11-30T18:32:36.188523+00:00",
  "last_error": null,
- "hours_left": 93.1,
+ "hours_left": 93.0,
  "futures_probe": {
   "/ESZ26": {
    "answered": true,
@@ -40,16 +40,16 @@
    ],
    "values": {
     "closePrice": 7308.25,
-    "lastPrice": 7374.0,
-    "netChange": 65.75,
-    "futurePercentChange": 0.89966818,
+    "lastPrice": 7360.5,
+    "netChange": 52.25,
+    "futurePercentChange": 0.71494544,
     "settleTime": 1796061544152,
-    "tradeTime": 1796062964094
+    "tradeTime": 1796063555990
    },
    "check": {
     "netChange_diff": 0.0,
-    "my_pct": 0.8997,
-    "schwab_pct": 0.89966818,
+    "my_pct": 0.7149,
+    "schwab_pct": 0.71494544,
     "pct_diff": 0.0
    },
    "used": true
@@ -92,16 +92,16 @@
    ],
    "values": {
     "closePrice": 26765.0,
-    "lastPrice": 27206.25,
-    "netChange": 441.25,
-    "futurePercentChange": 1.64860826,
-    "settleTime": 1796061561629,
-    "tradeTime": 1796062964084
+    "lastPrice": 27146.25,
+    "netChange": 381.25,
+    "futurePercentChange": 1.4244349,
+    "settleTime": 1796063474198,
+    "tradeTime": 1796063555660
    },
    "check": {
     "netChange_diff": 0.0,
-    "my_pct": 1.6486,
-    "schwab_pct": 1.64860826,
+    "my_pct": 1.4244,
+    "schwab_pct": 1.4244349,
     "pct_diff": 0.0
    },
    "used": true
@@ -144,16 +144,16 @@
    ],
    "values": {
     "closePrice": 50821.0,
-    "lastPrice": 51016.0,
-    "netChange": 195.0,
-    "futurePercentChange": 0.38369965,
+    "lastPrice": 50921.0,
+    "netChange": 100.0,
+    "futurePercentChange": 0.19676905,
     "settleTime": 1796056677263,
-    "tradeTime": 1796062958267
+    "tradeTime": 1796063550364
    },
    "check": {
     "netChange_diff": 0.0,
-    "my_pct": 0.3837,
-    "schwab_pct": 0.38369965,
+    "my_pct": 0.1968,
+    "schwab_pct": 0.19676905,
     "pct_diff": 0.0
    },
    "used": true
