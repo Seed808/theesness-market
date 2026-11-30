@@ -1,6 +1,6 @@
 {
 "SPY": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -46,13 +46,23 @@
 ]
 },
 "QQQ": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
 [
 "2026-11-30T03:21:50-10:00",
 "Stock Market Today: Tech Futures Rally But Nvidia Slides Ahead Of Jensen Huang Testimony (Live Coverage)",
 "finnhub/Yahoo"
+],
+[
+"2026-11-30T03:15:00-10:00",
+"Business Conditions Monthly September 2026",
+"finnhub/SeekingAlpha"
+],
+[
+"2026-11-30T03:08:25-10:00",
+"3 Stocks I'm Buying After Chip Stocks Tanked",
+"finnhub/SeekingAlpha"
 ],
 [
 "2026-11-30T02:02:06-10:00",
@@ -78,23 +88,18 @@
 "2026-11-30T01:05:00-10:00",
 "Time To Buy These Leading Stocks",
 "finnhub/SeekingAlpha"
-],
-[
-"2026-11-30T01:01:53-10:00",
-"Will The Nasdaq Jump Before Dec 31?",
-"finnhub/Yahoo"
-],
-[
-"2026-11-29T23:56:57-10:00",
-"QYLD: Why Choppy Tech Trading And High Volatility Is A Solid Setup",
-"finnhub/SeekingAlpha"
 ]
 ]
 },
 "IWM": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-11-30T03:15:00-10:00",
+"Business Conditions Monthly September 2026",
+"finnhub/SeekingAlpha"
+],
 [
 "2026-11-30T01:25:26-10:00",
 "Is AI Capex A Bubble? Follow The Money",
@@ -129,18 +134,18 @@
 "2026-11-29T20:03:00-10:00",
 "CIO Weekly: Extraordinary Times In Markets And Boardrooms",
 "finnhub/SeekingAlpha"
-],
-[
-"2026-11-29T19:42:00-10:00",
-"Weekly Market Pulse: Random Thoughts",
-"finnhub/SeekingAlpha"
 ]
 ]
 },
 "DIA": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-11-30T03:15:00-10:00",
+"Business Conditions Monthly September 2026",
+"finnhub/SeekingAlpha"
+],
 [
 "2026-11-30T01:25:26-10:00",
 "Is AI Capex A Bubble? Follow The Money",
@@ -175,18 +180,18 @@
 "2026-11-29T20:34:06-10:00",
 "Semiconductors Trading At 10x Forward P/E: Growth Sustainability Fears Are Overdone",
 "finnhub/SeekingAlpha"
-],
-[
-"2026-11-29T20:31:03-10:00",
-"Stock Market Today: Dow, S&P 500, Nasdaq 100 Futures Rise as Tech Stocks Gain Ground \u2014 SNDK, TSLA, SPCX in Focus",
-"finnhub/Benzinga"
 ]
 ]
 },
 "SPX": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-11-30T03:15:00-10:00",
+"Business Conditions Monthly September 2026",
+"finnhub/SeekingAlpha"
+],
 [
 "2026-11-30T01:25:26-10:00",
 "Is AI Capex A Bubble? Follow The Money",
@@ -221,16 +226,11 @@
 "2026-11-29T21:17:12-10:00",
 "The Fed's Next Hike Is Priced, The Dot Plot Is Not",
 "finnhub/SeekingAlpha"
-],
-[
-"2026-11-29T20:34:06-10:00",
-"Semiconductors Trading At 10x Forward P/E: Growth Sustainability Fears Are Overdone",
-"finnhub/SeekingAlpha"
 ]
 ]
 },
 "TQQQ": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -241,9 +241,14 @@
 ]
 },
 "SMH": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-11-30T03:08:25-10:00",
+"3 Stocks I'm Buying After Chip Stocks Tanked",
+"finnhub/SeekingAlpha"
+],
 [
 "2026-11-30T01:19:06-10:00",
 "Chip Still Hip on Wall Street Pre-Bell; Asia, Europe Up",
@@ -278,18 +283,18 @@
 "2026-11-29T11:56:20-10:00",
 "RSPT: A Lot Of SMH's Upside, A Fraction Of The Pain - Upgrade",
 "finnhub/SeekingAlpha"
-],
-[
-"2026-11-28T21:30:33-10:00",
-"This Feels Like 2018 All Over Again",
-"finnhub/SeekingAlpha"
 ]
 ]
 },
 "SOXL": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-11-30T03:08:25-10:00",
+"3 Stocks I'm Buying After Chip Stocks Tanked",
+"finnhub/SeekingAlpha"
+],
 [
 "2026-11-28T23:08:00-10:00",
 "QQQ: Black Friday Prices On The Nasdaq, Leverage Sold Separately",
@@ -303,14 +308,19 @@
 ]
 },
 "XLF": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": []
 },
 "XLE": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-11-30T02:48:48-10:00",
+"AMLP: A Compelling Income Play Now Yielding Over 8%",
+"finnhub/SeekingAlpha"
+],
 [
 "2026-11-29T07:05:06-10:00",
 "OPEC+ Warns On Attacks, Shipping Costs As Delegates Say Output Quotas Stay Flat",
@@ -319,7 +329,7 @@
 ]
 },
 "GLD": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -345,7 +355,7 @@
 ]
 },
 "SLV": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -371,7 +381,7 @@
 ]
 },
 "TLT": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -412,9 +422,14 @@
 ]
 },
 "IBIT": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-11-30T03:06:03-10:00",
+"IBIT: Bitcoin Is Approaching Attractive Levels For Long-Term Accumulation",
+"finnhub/SeekingAlpha"
+],
 [
 "2026-11-30T00:11:25-10:00",
 "Bitcoin: Record Oversold, Fed Hiking And I'm A Buyer",
@@ -428,19 +443,29 @@
 ]
 },
 "TNA": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": []
 },
 "UVXY": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": []
 },
 "AAPL": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-11-30T06:47:01-10:00",
+"Microsoft Has Grown Its Dividend Over 650% Since 2009. These 3 Tech Stocks Keep Paying More",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T06:03:00-10:00",
+"Sports Technology - Global Strategic Business Report 2026: Capitalize on 18.7% CAGR and a US$57.5 Billion Market by 2032; Benchmark Apple, Cisco, IBM, Adidas AG",
+"finnhub/Yahoo"
+],
 [
 "2026-11-30T05:53:51-10:00",
 "Citi\u2019s Top Global Smartphone Stocks to Watch in a Downcycle",
@@ -470,27 +495,27 @@
 "2026-11-30T04:55:00-10:00",
 "Postmedia Announces Partnership with Apple for Siri AI",
 "finnhub/Yahoo"
-],
-[
-"2026-11-30T04:35:00-10:00",
-"USA TODAY Co. Announces Partnership With Apple to Integrate News Content Into Siri AI",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T04:17:01-10:00",
-"Is Apple Stock Still a Buy After Its 32% Run?",
-"finnhub/Yahoo"
 ]
 ]
 },
 "AMAT": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-11-30T06:54:49-10:00",
+"Applied Materials Is Up 32% This Year. Can AMAT Stock Get Back to $400?",
+"finnhub/Yahoo"
+],
 [
 "2026-11-30T03:59:09-10:00",
 "Bernstein names top chip stocks to buy at a discount",
 "finnhub/Yahoo"
+],
+[
+"2026-11-30T03:08:25-10:00",
+"3 Stocks I'm Buying After Chip Stocks Tanked",
+"finnhub/SeekingAlpha"
 ],
 [
 "2026-11-30T02:25:00-10:00",
@@ -520,99 +545,99 @@
 ]
 },
 "AMD": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
 [
+"2026-11-30T07:04:51-10:00",
+"The AMDL 2X AMD ETF Has Doubled in 2026. Could This Leveraged AMD Fund Double Again in 2027?",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T07:04:47-10:00",
+"AMD Stock Is Positioned for a Major Rally in 2027",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T07:03:09-10:00",
+"The INTW 2X Intel ETF Just Gained 26% in a Week. Could the Bulls Double Their Money With This Leveraged INTC Fund?",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T06:19:21-10:00",
+"Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T06:08:45-10:00",
+"A Nvidia Blackwell Rack Turns Up in Shanghai as Collateral for a $14 Million Loan. Huang Faces Congress Next Week",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T06:03:01-10:00",
+"This AI Stock Has a Different Path to Doubling Than Nvidia",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T05:58:02-10:00",
+"AMD vs. Nvidia: Which Artificial Intelligence (AI) Chip Stock Is a Better Buy Through 2030?",
+"finnhub/Yahoo"
+],
+[
 "2026-11-30T05:45:42-10:00",
 "Wait for $125\u2013$135 to Buy Nvidia If Margins Slide to 68%",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T05:45:00-10:00",
-"Global Embedded Graphics Processing Unit (GPU) Module Market Report 2026 | NVIDIA, Intel, AMD and Advantech Accelerate Edge AI, Robotics and Rugged Modules Towa",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T05:44:36-10:00",
-"Elon Musk's companies are one big AI bet, but is Grok falling behind?",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T05:43:00-10:00",
-"Global Hybrid Graphics Processing Unit (GPU) Market Report 2026 | Capitalize on 17.5% CAGR Through 2030 as NVIDIA, AMD, Intel, Apple and Arm Accelerate AI, Edge",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T05:32:55-10:00",
-"Jensen Huang heads to Capitol Hill as Lisa Su stacks wins",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T05:28:16-10:00",
-"The AI chip war has become a tale of two CEOs",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T05:04:22-10:00",
-"Broadcom Has 49 Buy Ratings and Not One Sell. Here\u2019s What It Means",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T04:57:01-10:00",
-"NVIDIA Is Down 28% in a Month Despite Cathie Wood\u2019s 25% Return Forecast as Jensen Huang Heads to Congress: Is NVDA Stock a Buy or Sell Now?",
 "finnhub/Yahoo"
 ]
 ]
 },
 "AMZN": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
 [
+"2026-11-30T07:46:50-10:00",
+"Amazon Stocks Rise 1.31% as AWS Launches AI Docs, Sheets and Slides",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T07:14:24-10:00",
+"Amazon.com (AMZN) Raises New Debt To Fund 2026 AI Infrastructure Buildout",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T06:44:06-10:00",
+"Top Midday Stories: Nvidia Expands National Security, Export Control Compliance Programs; Amazon Reportedly to Sell AI Chips to Outside Customers",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T06:33:44-10:00",
+"Why We Keep Launching So Much Stuff Into Space",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T06:06:06-10:00",
+"Prediction: \u201c10 to 100 Times More Inference\u201d Is Coming, Says the CEO Behind Grammarly. Good News for Nvidia",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T06:03:08-10:00",
+"Bill Ackman Sees \u201cBull Run\u201d To End 2026, As Stocks Look \u201cPretty Cheap.\u201d His Fund Had Over $6 Billion In These 3 Tech Stocks",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T05:50:42-10:00",
+"Did You Already Miss Target Stock?",
+"finnhub/Yahoo"
+],
+[
 "2026-11-30T05:39:18-10:00",
 "Own Amazon Stock? Watch Its Free Cash Flow",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T05:36:00-10:00",
-"Advanced RISC Machine (ARM) Microprocessor Global Market Report 2026 | Capitalize on AI, Edge and Data Centers as Arm, NVIDIA, Qualcomm and Apple Target $19.89B",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T05:34:00-10:00",
-"Online Shoppers Spend a Record $13.1 Billion on Black Friday",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T05:32:55-10:00",
-"Jensen Huang heads to Capitol Hill as Lisa Su stacks wins",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T05:19:25-10:00",
-"$1 Million In Amazon: 557 Straight Closes Below Cost",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T05:18:06-10:00",
-"Amazon takes aim at Microsoft and Nvidia as its cloud conference kicks off",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T05:10:43-10:00",
-"Jeff Bezos Reportedly Sees Amazon\u2019s AI Chips Becoming Its Fourth Pillar. Andy Jassy Says It Has Over $225 Billion In Trainium Commitments, As Controversy Contin",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T05:04:42-10:00",
-"Amazon leads big AI stocks on technical setup",
 "finnhub/Yahoo"
 ]
 ]
 },
 "APLD": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -628,9 +653,14 @@
 ]
 },
 "APP": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-11-30T07:31:00-10:00",
+"AppLovin Stock Defies a 2008-Style Tech Slump\u2014and Could Gain More",
+"finnhub/Yahoo"
+],
 [
 "2026-11-30T02:21:05-10:00",
 "11 Stocks Turn $100,000 Into $44.9 Million In 11 Months",
@@ -644,7 +674,7 @@
 ]
 },
 "ASTS": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -690,9 +720,24 @@
 ]
 },
 "AVGO": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-11-30T06:19:21-10:00",
+"Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T06:05:38-10:00",
+"Wall Street goes Cyber Monday shopping for chip stocks \u2014 just not Nvidia",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T06:03:01-10:00",
+"This AI Stock Has a Different Path to Doubling Than Nvidia",
+"finnhub/Yahoo"
+],
 [
 "2026-11-30T05:45:42-10:00",
 "Wait for $125\u2013$135 to Buy Nvidia If Margins Slide to 68%",
@@ -714,31 +759,21 @@
 "finnhub/Yahoo"
 ],
 [
-"2026-11-30T05:04:22-10:00",
-"Broadcom Has 49 Buy Ratings and Not One Sell. Here\u2019s What It Means",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T04:49:19-10:00",
-"Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Huang hearings",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T04:45:23-10:00",
-"Tech moves higher as Anthropic stock extends gains, Nvidia stock slips: AlphaCheck",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T04:41:50-10:00",
-"Broadcom Stock Jumps. Morgan Stanley Dumps Nvidia for New Top Chip Pick",
+"2026-11-30T05:16:00-10:00",
+"Broadcom Steals Spotlight From Nvidia as Morgan Stanley\u2019s Favorite Chip Stock",
 "finnhub/Yahoo"
 ]
 ]
 },
 "BA": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-11-30T06:49:11-10:00",
+"Airbus to sell US space unit to Cerberus Capital Management",
+"finnhub/Yahoo"
+],
 [
 "2026-11-30T05:26:00-10:00",
 "Global Drone Simulator Market Report 2026: Size, Share, Trends, and Forecast to 2030 | Capitalize on AI and Virtual Flight Testing with Boeing, Lockheed Martin,",
@@ -773,16 +808,11 @@
 "2026-11-30T03:00:05-10:00",
 "The Boeing Company (BA) is Attracting Investor Attention: Here is What You Should Know",
 "finnhub/Yahoo"
-],
-[
-"2026-11-30T01:41:34-10:00",
-"Boeing stock in focus as visa curbs slow jet talks with foreign airlines",
-"finnhub/Yahoo"
 ]
 ]
 },
 "BABA": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -813,9 +843,14 @@
 ]
 },
 "BAC": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-11-30T05:42:00-10:00",
+"SpaceX\u2019s Starlink Is Threatening the Fiber Boom\u2014and Crushing This Stock",
+"finnhub/Yahoo"
+],
 [
 "2026-11-30T05:31:50-10:00",
 "The Dividend Stocks Berkshire Hathaway Owns, Ranked by Yield",
@@ -837,6 +872,11 @@
 "finnhub/Yahoo"
 ],
 [
+"2026-11-30T03:08:25-10:00",
+"3 Stocks I'm Buying After Chip Stocks Tanked",
+"finnhub/SeekingAlpha"
+],
+[
 "2026-11-30T02:56:00-10:00",
 "JPMorgan Shares Trade at a Premium: Is the Valuation Justified?",
 "finnhub/Yahoo"
@@ -845,21 +885,11 @@
 "2026-11-30T00:48:00-10:00",
 "The Zacks Analyst Blog Highlights Alphabet, Meta, Bank of America, Comstock and Expion",
 "finnhub/Yahoo"
-],
-[
-"2026-11-29T21:53:17-10:00",
-"Rothschild & Co Initiates Coverage On Bank of America with Neutral Rating, Announces Price Target of $54",
-"finnhub/Benzinga"
-],
-[
-"2026-11-29T07:43:06-10:00",
-"Why JPMorgan, Goldman Sachs, and Bank of America Are Bullish on the S&P 500 for 2027",
-"finnhub/Benzinga"
 ]
 ]
 },
 "CIFR": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -870,9 +900,14 @@
 ]
 },
 "COIN": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-11-30T07:00:00-10:00",
+"Bitcoin closes its worst month since 2022 as Trump's token sinks",
+"finnhub/Yahoo"
+],
 [
 "2026-11-30T05:17:21-10:00",
 "What Will Decide Robinhood Stock Over The Next Six Months?",
@@ -907,18 +942,28 @@
 "2026-11-30T03:18:10-10:00",
 "Trump-backed crypto venture sees token plunge by two-thirds in weekend rout",
 "finnhub/Yahoo"
-],
-[
-"2026-11-30T02:42:26-10:00",
-"Coinbase CEO Says Bitcoin Has 'Probably' Bottomed as It Heads for Worst Month Since 2022",
-"finnhub/Yahoo"
 ]
 ]
 },
 "CRM": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-11-30T07:33:18-10:00",
+"Palantir Stock Has 40% Upside Potential, According to Wall Street",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T06:43:00-10:00",
+"Software Takes the Stage After Wall Street's Best Week in Over a Year",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T06:24:32-10:00",
+"Salesforce (CRM) Rose as It Turns AI Momentum into New Bookings",
+"finnhub/Yahoo"
+],
 [
 "2026-11-30T05:33:07-10:00",
 "Palantir Stock Has Become Expensive for a Reason. Here\u2019s My Price Target",
@@ -943,72 +988,57 @@
 "2026-11-30T04:30:00-10:00",
 "Adobe Drops 27% in a Year: Is the Discounted Stock Worth Buying?",
 "finnhub/Yahoo"
-],
-[
-"2026-11-30T04:24:05-10:00",
-"Salesforce's $11 Billion Buying Spree Worries Wells Fargo",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T01:47:53-10:00",
-"Five Market Events to Watch This Week: Nvidia CEO Hearings, US Jobs Report and AI Earnings",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T01:20:00-10:00",
-"FRSH Eyes Enterprise Expansion Through AI & Multi-Product Adoption",
-"finnhub/Yahoo"
 ]
 ]
 },
 "CRWV": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
 [
-"2026-11-30T06:03:25-10:00",
-"Nebius and CoreWeave Gain 6% Despite Nasdaq-100 Removal Risk; IREN Surges 9%",
+"2026-11-30T08:01:50-10:00",
+"Nebius Group Stocks Jump 7.47% as AI Cloud Names Bounce Back",
 "finnhub/Yahoo"
 ],
 [
-"2026-11-30T05:45:00-10:00",
-"CoreWeave launches $4.3 billion Meta-backed loan with investment-grade rating expected",
+"2026-11-30T06:43:11-10:00",
+"Michael Burry Is Almost All Long, but He Wants You to Read This AI Debt Warning First",
 "finnhub/Yahoo"
 ],
 [
-"2026-11-30T05:34:07-10:00",
-"CoreWeave Rises 5% on Cheaper $4.3 Billion Loan Backed by Its Meta Contract",
+"2026-11-30T06:43:00-10:00",
+"Core Scientific Lands $1.125B Loan to Expand AI Data Center Business",
 "finnhub/Yahoo"
 ],
 [
-"2026-11-30T05:23:37-10:00",
-"Nvidia Will Reportedly Make Neoclouds Disclose Customer Demand Before It Allocates GPUs. Here\u2019s Who Wins",
+"2026-11-30T06:36:46-10:00",
+"CoreWeave launches $4.3B leveraged loan to finance GPUs",
 "finnhub/Yahoo"
 ],
 [
-"2026-11-30T05:18:34-10:00",
-"Wall Street\u2019s AI Borrowing Binge Looks Like the Telecom Boom. Here\u2019s How That One Ended.",
+"2026-11-30T06:15:39-10:00",
+"CoreWeave Reportedly Launches $4.3B Loan Sale To Finance Nvidia GPUs",
 "finnhub/Yahoo"
 ],
 [
-"2026-11-30T04:45:23-10:00",
-"Tech moves higher as Anthropic stock extends gains, Nvidia stock slips: AlphaCheck",
+"2026-11-30T06:08:18-10:00",
+"Fed\u2019s Goolsbee on Opaque AI Financing: \u201cNobody Hides Good News.\u201d That\u2019s a Problem for Oracle and CoreWeave",
 "finnhub/Yahoo"
 ],
 [
-"2026-11-30T04:18:10-10:00",
-"Can Core Scientific Afford Its Data Center Spending Bill?",
+"2026-11-30T06:06:06-10:00",
+"Prediction: \u201c10 to 100 Times More Inference\u201d Is Coming, Says the CEO Behind Grammarly. Good News for Nvidia",
 "finnhub/Yahoo"
 ],
 [
-"2026-11-30T03:50:32-10:00",
-"IREN Sinks 50% in a Month, Nebius Down 47%, as Capital Markets Turn \u201cMore Selective\u201d",
+"2026-11-30T06:05:53-10:00",
+"Nvidia Says a Gigawatt Earns Revenue \u201cApproaching $50 Billion\u201d a Year. CoreWeave Books About a Quarter of That",
 "finnhub/Yahoo"
 ]
 ]
 },
 "CVNA": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1029,7 +1059,7 @@
 ]
 },
 "DKNG": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1040,9 +1070,39 @@
 ]
 },
 "GOOGL": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-11-30T07:47:46-10:00",
+"Alphabet Stocks Climb 2.57% as Musk Says Google Wants More SpaceX Compute",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T07:16:46-10:00",
+"Google stock jumps amid plan to make Search a 'personal knowledge agent'",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T06:47:01-10:00",
+"Microsoft Has Grown Its Dividend Over 650% Since 2009. These 3 Tech Stocks Keep Paying More",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T06:36:27-10:00",
+"Market Chatter: Google DeepMind Credits Recursive Self-Improvement for Recent AI Advances",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T06:21:59-10:00",
+"YouTube Nears the Largest Settlement Ever With US School Districts. Alphabet Can Easily Afford It",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T06:05:38-10:00",
+"Wall Street goes Cyber Monday shopping for chip stocks \u2014 just not Nvidia",
+"finnhub/Yahoo"
+],
 [
 "2026-11-30T05:45:42-10:00",
 "Wait for $125\u2013$135 to Buy Nvidia If Margins Slide to 68%",
@@ -1052,41 +1112,11 @@
 "2026-11-30T05:44:36-10:00",
 "Elon Musk's companies are one big AI bet, but is Grok falling behind?",
 "finnhub/Yahoo"
-],
-[
-"2026-11-30T05:44:00-10:00",
-"Global Edge Artificial Intelligence (AI) Processor Market Report 2026 | Capitalize on 18.3% CAGR Through 2030 as NVIDIA, Intel, Qualcomm and NXP Accelerate Low-",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T05:41:12-10:00",
-"Has Alphabet's New Profit Turned Into Cash Yet?",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T05:36:00-10:00",
-"Advanced RISC Machine (ARM) Microprocessor Global Market Report 2026 | Capitalize on AI, Edge and Data Centers as Arm, NVIDIA, Qualcomm and Apple Target $19.89B",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T05:21:11-10:00",
-"Stock Market Today: Dow Up, Nvidia Dips Ahead Of Jensen Huang Testimony; Chip Stocks Pop (Live Coverage)",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T05:18:34-10:00",
-"Wall Street\u2019s AI Borrowing Binge Looks Like the Telecom Boom. Here\u2019s How That One Ended.",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T05:18:06-10:00",
-"Amazon takes aim at Microsoft and Nvidia as its cloud conference kicks off",
-"finnhub/Yahoo"
 ]
 ]
 },
 "HOOD": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1132,9 +1162,24 @@
 ]
 },
 "INTC": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-11-30T07:04:51-10:00",
+"The AMDL 2X AMD ETF Has Doubled in 2026. Could This Leveraged AMD Fund Double Again in 2027?",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T07:03:09-10:00",
+"The INTW 2X Intel ETF Just Gained 26% in a Week. Could the Bulls Double Their Money With This Leveraged INTC Fund?",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T06:03:01-10:00",
+"This AI Stock Has a Different Path to Doubling Than Nvidia",
+"finnhub/Yahoo"
+],
 [
 "2026-11-30T05:45:00-10:00",
 "Global Embedded Graphics Processing Unit (GPU) Module Market Report 2026 | NVIDIA, Intel, AMD and Advantech Accelerate Edge AI, Robotics and Rugged Modules Towa",
@@ -1151,34 +1196,19 @@
 "finnhub/Yahoo"
 ],
 [
+"2026-11-30T05:30:21-10:00",
+"BC-Most Active Stocks",
+"finnhub/Yahoo"
+],
+[
 "2026-11-30T05:13:00-10:00",
 "SK hynix shares jump 7% as buybacks double and Ohio factory plan emerges",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T05:00:32-10:00",
-"How Much Should Intel Stock's Friday Rise Count?",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T04:57:01-10:00",
-"NVIDIA Is Down 28% in a Month Despite Cathie Wood\u2019s 25% Return Forecast as Jensen Huang Heads to Congress: Is NVDA Stock a Buy or Sell Now?",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T04:00:00-10:00",
-"HPE Introduces Mission-critical Systems With Analytics and Enhanced Data Protection",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T02:55:43-10:00",
-"5 Best Nancy Pelosi Stocks to Buy for 2027",
 "finnhub/Yahoo"
 ]
 ]
 },
 "IONQ": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1199,7 +1229,7 @@
 ]
 },
 "IREN": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1245,12 +1275,32 @@
 ]
 },
 "JPM": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
 [
+"2026-11-30T07:12:24-10:00",
+"JPMorgan Chase (JPM) Issues Fresh Bonds, Is The Stock Still Undervalued?",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T06:38:18-10:00",
+"Sitting on a $1.2 Million IRA at 63? How Roth Conversions Could Turn Future RMDs Into Tax-Free Monthly Dividends",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T06:35:10-10:00",
+"How Americans Can Save More Than $1,300 in 2027 With a Weekly Challenge That Starts at Just $1",
+"finnhub/Yahoo"
+],
+[
 "2026-11-30T05:45:43-10:00",
 "Every Big Wall Street Deal Runs Through These Banks, and $90,000 Across These 3 Pays $1,980 a Year",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T04:27:30-10:00",
+"Dive Deposits: FinCEN, StanChart and Barclays see cyber incidents",
 "finnhub/Yahoo"
 ],
 [
@@ -1267,31 +1317,11 @@
 "2026-11-30T03:02:22-10:00",
 "J.P. Morgan cuts Logitech to underweight on growth, cost worries; shares down 3%",
 "finnhub/Yahoo"
-],
-[
-"2026-11-30T02:56:00-10:00",
-"JPMorgan Shares Trade at a Premium: Is the Valuation Justified?",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T02:28:09-10:00",
-"JPMorgan Watching These 4 Signals To Gauge Whether Stock Market Rally Can Last",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T01:09:31-10:00",
-"Here\u2019s what JPMorgan says would make it more confident in a stock market rally",
-"finnhub/Yahoo"
-],
-[
-"2026-11-29T23:18:47-10:00",
-"This Citigroup Analyst Begins Coverage On A Bullish Note; Here Are Top 5 Initiations For Monday",
-"finnhub/Benzinga"
 ]
 ]
 },
 "LRCX": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1327,7 +1357,7 @@
 ]
 },
 "MARA": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1338,101 +1368,121 @@
 ]
 },
 "META": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-11-30T07:45:35-10:00",
+"Meta Offers EU Fixes to Head Off a Possible DSA Fine",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T07:04:47-10:00",
+"AMD Stock Is Positioned for a Major Rally in 2027",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T06:21:59-10:00",
+"YouTube Nears the Largest Settlement Ever With US School Districts. Alphabet Can Easily Afford It",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T06:19:21-10:00",
+"Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T06:15:39-10:00",
+"CoreWeave Reportedly Launches $4.3B Loan Sale To Finance Nvidia GPUs",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T06:00:00-10:00",
+"CoreWeave and Nebius Stocks Are Jumping. Why the Neoclouds Have More Hurdles to Clear.",
+"finnhub/Yahoo"
+],
 [
 "2026-11-30T05:58:53-10:00",
 "Everyone stopped talking about Meta's Muse AI. The usage data tells a different story.",
 "finnhub/Yahoo"
 ],
 [
-"2026-11-30T05:34:07-10:00",
-"CoreWeave Rises 5% on Cheaper $4.3 Billion Loan Backed by Its Meta Contract",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T05:32:55-10:00",
-"Jensen Huang heads to Capitol Hill as Lisa Su stacks wins",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T05:28:16-10:00",
-"The AI chip war has become a tale of two CEOs",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T05:18:34-10:00",
-"Wall Street\u2019s AI Borrowing Binge Looks Like the Telecom Boom. Here\u2019s How That One Ended.",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T04:56:41-10:00",
-"Meta's Muse AI agent is winning over holiday shoppers this year",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T04:51:42-10:00",
-"10 Big Funds Bought Goldman Sachs Last Quarter, While 10 Sold. Who\u2019s Right?",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T04:44:46-10:00",
-"6 Big Funds Bought GE Aerospace Last Quarter, While 7 Sold. Who\u2019s Right?",
+"2026-11-30T05:45:00-10:00",
+"CoreWeave launches $4.3 billion Meta-backed loan with investment-grade rating expected",
 "finnhub/Yahoo"
 ]
 ]
 },
 "MSFT": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
 [
+"2026-11-30T07:50:24-10:00",
+"Microsoft Stocks Edge Lower as Amazon Takes Aim at Office",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T07:45:48-10:00",
+"Oracle\u2019s $664 Billion AI Backlog Is Now Double Its Market Cap\u2014Why I\u2019m Buying the 57% Crash at $107",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T07:04:47-10:00",
+"AMD Stock Is Positioned for a Major Rally in 2027",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T06:47:01-10:00",
+"Microsoft Has Grown Its Dividend Over 650% Since 2009. These 3 Tech Stocks Keep Paying More",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T06:19:21-10:00",
+"Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T06:08:37-10:00",
+"Jim Chanos Says IREN\u2019s Higher AI Contract Prices \u201cNever Actually Show Up\u201d in Its Financials",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T06:03:08-10:00",
+"Bill Ackman Sees \u201cBull Run\u201d To End 2026, As Stocks Look \u201cPretty Cheap.\u201d His Fund Had Over $6 Billion In These 3 Tech Stocks",
+"finnhub/Yahoo"
+],
+[
 "2026-11-30T05:39:18-10:00",
 "Own Amazon Stock? Watch Its Free Cash Flow",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T05:36:00-10:00",
-"Advanced RISC Machine (ARM) Microprocessor Global Market Report 2026 | Capitalize on AI, Edge and Data Centers as Arm, NVIDIA, Qualcomm and Apple Target $19.89B",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T05:32:55-10:00",
-"Jensen Huang heads to Capitol Hill as Lisa Su stacks wins",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T05:28:16-10:00",
-"The AI chip war has become a tale of two CEOs",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T05:25:45-10:00",
-"Should You Pick Palantir Stock Over Its Competitors?",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T05:23:37-10:00",
-"Nvidia Will Reportedly Make Neoclouds Disclose Customer Demand Before It Allocates GPUs. Here\u2019s Who Wins",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T05:19:25-10:00",
-"$1 Million In Amazon: 557 Straight Closes Below Cost",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T05:18:06-10:00",
-"Amazon takes aim at Microsoft and Nvidia as its cloud conference kicks off",
 "finnhub/Yahoo"
 ]
 ]
 },
 "MSTR": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-11-30T07:00:00-10:00",
+"Bitcoin closes its worst month since 2022 as Trump's token sinks",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T06:31:35-10:00",
+"Michael Saylor's Strategy buys $71.5M in bitcoin this week",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T06:13:12-10:00",
+"This Fund Exited Alarm.com Holdings (ALRM) amid Moderating Growth",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T06:07:22-10:00",
+"Deteriorating Growth Prospects Prompt Energy Recovery (ERII) Exit",
+"finnhub/Yahoo"
+],
 [
 "2026-11-30T06:00:10-10:00",
 "Strategy Scoops up More Bitcoin, Taking Its Total to 852,500 BTC",
@@ -1452,33 +1502,28 @@
 "2026-11-30T04:57:28-10:00",
 "Cyber Monday and the fight inside the White House over Nvidia",
 "finnhub/Yahoo"
-],
-[
-"2026-11-30T04:48:00-10:00",
-"Strategy Buys $71.5 Million Of Bitcoin As Price Slips",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T04:42:02-10:00",
-"Security Expert Warns AI May Break \u201cMany, if Not All\u201d Encryption Schemes. That\u2019s a Big Risk for Coinbase",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T04:24:42-10:00",
-"MSTR Stock Drops Ahead Of MSCI Exit, While Michael Saylor\u2019s Strategy Adds Bitcoin Amid $14B Paper Loss",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T03:37:59-10:00",
-"Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes",
-"finnhub/Yahoo"
 ]
 ]
 },
 "MU": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-11-30T07:40:06-10:00",
+"Micron Technology Stocks Jump 6.21% as Memory Rally Builds Before December 17 Report",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T06:59:00-10:00",
+"HPE\u2019s Server Refresh Gives Its Stock a Boost as AI Worries Move to the Back Burner",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T06:05:38-10:00",
+"Wall Street goes Cyber Monday shopping for chip stocks \u2014 just not Nvidia",
+"finnhub/Yahoo"
+],
 [
 "2026-11-30T05:45:18-10:00",
 "Why I Can\u2019t Stop Buying SanDisk Before Its Dec. 2 UBS 2027 NAND Briefing",
@@ -1500,31 +1545,31 @@
 "finnhub/Yahoo"
 ],
 [
-"2026-11-30T05:06:49-10:00",
-"SK Hynix Doubled Its Daily Buyback to $628 Million. Could It Really Retire Half Its Stock by 2027?",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T04:49:19-10:00",
-"Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Huang hearings",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T04:43:44-10:00",
-"What Drove Friday's Move In Micron Stock?",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T04:26:43-10:00",
-"7 Big Funds Bought AT&T Last Quarter, While 9 Sold. Who\u2019s Right?",
+"2026-11-30T05:16:00-10:00",
+"PENG's Integrated Memory Sales Surge: Can AI Sustain the Momentum?",
 "finnhub/Yahoo"
 ]
 ]
 },
 "NFLX": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-11-30T07:00:00-10:00",
+"Netflix Co-CEO Ted Sarandos to Participate in the UBS Global TMT Conference",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T06:21:59-10:00",
+"YouTube Nears the Largest Settlement Ever With US School Districts. Alphabet Can Easily Afford It",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T05:40:02-10:00",
+"GTN or NFLX: Which Is the Better Value Stock Right Now?",
+"finnhub/Yahoo"
+],
 [
 "2026-11-30T04:22:46-10:00",
 "George Soros, Cathie Wood and 2 Other Famous Investors Own Netflix. Here\u2019s Who Bought and Sold Recently",
@@ -1549,72 +1594,57 @@
 "2026-11-29T18:44:44-10:00",
 "NFLX, AMZN, DIS, SKYD Stocks In Focus: UK Could Reportedly Make Netflix And Amazon Prime Subscribers Pay BBC License Fee",
 "finnhub/Yahoo"
-],
-[
-"2026-11-29T18:42:47-10:00",
-"Google Is Having the Last Laugh In Streaming Wars as YouTube Surpasses Disney, Amazon, Peacock and Paramount Combined in US TV Viewership",
-"finnhub/Benzinga"
-],
-[
-"2026-11-29T13:09:00-10:00",
-"Disney Flops at Holiday Box Office. Movie Studios Are Still Eyeing a Record Year.",
-"finnhub/Yahoo"
-],
-[
-"2026-11-29T08:09:02-10:00",
-"Netflix Is Buying Back More Stock Than It Earns In Cash",
-"finnhub/Yahoo"
 ]
 ]
 },
 "NVDA": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
 [
-"2026-11-30T05:50:02-10:00",
-"This Billionaire Investor Has 17% of His Portfolio in This One AI Stock",
+"2026-11-30T07:52:48-10:00",
+"Nvidia Stocks Slip 1.28% as Huang Faces Capitol Hill Week and GTC DC Opens",
 "finnhub/Yahoo"
 ],
 [
-"2026-11-30T05:50:01-10:00",
-"I'd Put $1,000 Into This Dividend King to Start December and Never Sell",
+"2026-11-30T07:45:48-10:00",
+"Oracle\u2019s $664 Billion AI Backlog Is Now Double Its Market Cap\u2014Why I\u2019m Buying the 57% Crash at $107",
 "finnhub/Yahoo"
 ],
 [
-"2026-11-30T05:48:01-10:00",
-"The Latest Inflation Data all but Seals the Deal: Interest Rates Are Likely Going Up in December",
+"2026-11-30T07:22:46-10:00",
+"Hedge fund data shows positioning repair, not conviction",
 "finnhub/Yahoo"
 ],
 [
-"2026-11-30T05:45:42-10:00",
-"Wait for $125\u2013$135 to Buy Nvidia If Margins Slide to 68%",
+"2026-11-30T07:12:00-10:00",
+"Is the Bottom in for Stocks? Lessons from the 2018 Selloff.",
 "finnhub/Yahoo"
 ],
 [
-"2026-11-30T05:45:00-10:00",
-"Global Embedded Graphics Processing Unit (GPU) Module Market Report 2026 | NVIDIA, Intel, AMD and Advantech Accelerate Edge AI, Robotics and Rugged Modules Towa",
+"2026-11-30T07:10:00-10:00",
+"Nvidia weighs sweeping board changes after criticism over Jensen Huang saga",
 "finnhub/Yahoo"
 ],
 [
-"2026-11-30T05:44:36-10:00",
-"Elon Musk's companies are one big AI bet, but is Grok falling behind?",
+"2026-11-30T07:04:51-10:00",
+"The AMDL 2X AMD ETF Has Doubled in 2026. Could This Leveraged AMD Fund Double Again in 2027?",
 "finnhub/Yahoo"
 ],
 [
-"2026-11-30T05:44:00-10:00",
-"Global Edge Artificial Intelligence (AI) Processor Market Report 2026 | Capitalize on 18.3% CAGR Through 2030 as NVIDIA, Intel, Qualcomm and NXP Accelerate Low-",
+"2026-11-30T07:04:47-10:00",
+"AMD Stock Is Positioned for a Major Rally in 2027",
 "finnhub/Yahoo"
 ],
 [
-"2026-11-30T05:43:00-10:00",
-"Global Hybrid Graphics Processing Unit (GPU) Market Report 2026 | Capitalize on 17.5% CAGR Through 2030 as NVIDIA, AMD, Intel, Apple and Arm Accelerate AI, Edge",
+"2026-11-30T07:03:09-10:00",
+"The INTW 2X Intel ETF Just Gained 26% in a Week. Could the Bulls Double Their Money With This Leveraged INTC Fund?",
 "finnhub/Yahoo"
 ]
 ]
 },
 "OKLO": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1650,9 +1680,39 @@
 ]
 },
 "ORCL": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-11-30T07:45:48-10:00",
+"Oracle\u2019s $664 Billion AI Backlog Is Now Double Its Market Cap\u2014Why I\u2019m Buying the 57% Crash at $107",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T07:04:47-10:00",
+"AMD Stock Is Positioned for a Major Rally in 2027",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T06:43:11-10:00",
+"Michael Burry Is Almost All Long, but He Wants You to Read This AI Debt Warning First",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T06:30:00-10:00",
+"Wall Street's November knife fight: Why December is decision time for investors",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T06:08:18-10:00",
+"Fed\u2019s Goolsbee on Opaque AI Financing: \u201cNobody Hides Good News.\u201d That\u2019s a Problem for Oracle and CoreWeave",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T06:03:25-10:00",
+"Nebius and CoreWeave Gain 6% Despite Nasdaq-100 Removal Risk; IREN Surges 9%",
+"finnhub/Yahoo"
+],
 [
 "2026-11-30T05:32:55-10:00",
 "Jensen Huang heads to Capitol Hill as Lisa Su stacks wins",
@@ -1662,43 +1722,18 @@
 "2026-11-30T05:18:34-10:00",
 "Wall Street\u2019s AI Borrowing Binge Looks Like the Telecom Boom. Here\u2019s How That One Ended.",
 "finnhub/Yahoo"
-],
-[
-"2026-11-30T05:14:10-10:00",
-"CPI FIM (BDL:ORCL) Stock May Be Below Fair Value On Earnings",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T04:30:00-10:00",
-"AI in Clinical Workflow Market to Worth USD 11.08 Billion by 2030, at a CAGR of 31.9% \u2013 MarketsandMarkets\u2122",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T03:00:00-10:00",
-"Who pays for the AI revolution?",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T02:55:26-10:00",
-"Oracle Stock At $107: Sell For A Tax Loss?",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T02:20:51-10:00",
-"Nvidia: The Central Bank Of AI In The Crosshairs",
-"finnhub/SeekingAlpha"
-],
-[
-"2026-11-30T02:00:00-10:00",
-"Mach7 Demonstrates Flamingo at RSNA 2026: Five New Modules Designed to Help Health Systems Add AI and New Tools Without Starting Over",
-"finnhub/Yahoo"
 ]
 ]
 },
 "PLTR": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-11-30T07:33:18-10:00",
+"Palantir Stock Has 40% Upside Potential, According to Wall Street",
+"finnhub/Yahoo"
+],
 [
 "2026-11-30T05:33:07-10:00",
 "Palantir Stock Has Become Expensive for a Reason. Here\u2019s My Price Target",
@@ -1733,21 +1768,16 @@
 "2026-11-29T23:39:20-10:00",
 "Four Years Since ChatGPT Launch: Here Are the 10 Best-Performing Tech Stocks",
 "finnhub/Benzinga"
-],
-[
-"2026-11-29T23:22:02-10:00",
-"Billionaire Stanley Druckenmiller Sold Nvidia and Palantir Stock Earlier in the AI Boom. He Just Bought 1 of Them Back.",
-"finnhub/Yahoo"
 ]
 ]
 },
 "PLUG": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": []
 },
 "PYPL": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1783,9 +1813,19 @@
 ]
 },
 "QCOM": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-11-30T07:16:23-10:00",
+"Your Phone, Car and Thermostat All Run on These Chips: $90,000 Across These 3 Chipmakers Pays $1,580 a Year",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T05:58:06-10:00",
+"What Triggered The Rise In Qualcomm Stock?",
+"finnhub/Yahoo"
+],
 [
 "2026-11-30T05:44:00-10:00",
 "Global Edge Artificial Intelligence (AI) Processor Market Report 2026 | Capitalize on 18.3% CAGR Through 2030 as NVIDIA, Intel, Qualcomm and NXP Accelerate Low-",
@@ -1815,21 +1855,11 @@
 "2026-11-30T04:46:10-10:00",
 "11 Big Funds Bought Booking Last Quarter, While 13 Sold. Who\u2019s Right?",
 "finnhub/Yahoo"
-],
-[
-"2026-11-30T04:21:30-10:00",
-"The 3 Highest-Yielding Dividend Stocks in Bridgewater\u2019s Top Holdings",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T04:11:43-10:00",
-"Next-gen CPU startup Nuvacore hits $2.2B valuation",
-"finnhub/Yahoo"
 ]
 ]
 },
 "RGTI": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1850,9 +1880,29 @@
 ]
 },
 "RKLB": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-11-30T07:47:15-10:00",
+"Rocket Lab Surges 8% as Cantor Calls It \u2018Materially Undervalued,\u2019 Keeps $111 Target; Intuitive Machines Jumps 12%, Planet Labs Rallies 6%",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T07:45:01-10:00",
+"Rocket Lab Plummeted 27% This Year: It Will Double According to This Analyst, Others Close Behind",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T07:35:50-10:00",
+"Rocket Lab Stock Jumps. Its Next Big Growth Driver Is Still Waiting in the Wings",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T06:41:57-10:00",
+"Rocket Lab Soars 6% as Deutsche Bank Warns of a 2030 SpaceX \u201cLaunch Deficit\u201d",
+"finnhub/Yahoo"
+],
 [
 "2026-11-30T04:35:20-10:00",
 "What Put Rocket Lab Ahead Of Its Industry?",
@@ -1872,33 +1922,18 @@
 "2026-11-30T03:08:11-10:00",
 "What Really Moved Rocket Lab Stock On Friday?",
 "finnhub/Yahoo"
-],
-[
-"2026-11-30T02:35:00-10:00",
-"Will RKLB's Neutron Manufacturing Improvements Support Its 2027 Debut?",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T02:31:02-10:00",
-"Could Investing $10,000 in Rocket Lab Make You a Millionaire?",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T02:15:50-10:00",
-"Rocket Lab\u2019s Visibility is Precisely Why It Separates From AST Space Mobile Into 2027",
-"finnhub/Yahoo"
-],
-[
-"2026-11-29T22:16:05-10:00",
-"SpaceX\u2019s Falcon 9 Shift Could Strand Satellites, Deutsche Bank Warns \u2014 RKLB And FLY Could Cash In On A 3-Year Gap",
-"finnhub/Yahoo"
 ]
 ]
 },
 "SHOP": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-11-30T06:43:59-10:00",
+"Why Shopify Stock Dropped After a $7.6 Billion Black Friday, and Which ETFs Felt It",
+"finnhub/Yahoo"
+],
 [
 "2026-11-30T06:00:00-10:00",
 "Black Friday recap: Nike, Lululemon, & more of retail's biggest winners and losers",
@@ -1907,6 +1942,11 @@
 [
 "2026-11-30T05:34:00-10:00",
 "Online Shoppers Spend a Record $13.1 Billion on Black Friday",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T05:32:55-10:00",
+"Jensen Huang heads to Capitol Hill as Lisa Su stacks wins",
 "finnhub/Yahoo"
 ],
 [
@@ -1928,21 +1968,11 @@
 "2026-11-30T04:30:00-10:00",
 "Shopify Plus Agency Guide From Optimum7 Explains Five Architecture Decisions Made Before the Build",
 "finnhub/Yahoo"
-],
-[
-"2026-11-30T04:28:35-10:00",
-"Shopify Hits $7.6 Billion Black Friday Record, but Deutsche Bank Sees Concern",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T03:53:07-10:00",
-"Shopify Stocks Falls On Black Friday Shopping Data",
-"finnhub/Yahoo"
 ]
 ]
 },
 "SMCI": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1988,7 +2018,7 @@
 ]
 },
 "SOFI": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2034,55 +2064,60 @@
 ]
 },
 "TSLA": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
 [
-"2026-11-30T05:44:36-10:00",
-"Elon Musk's companies are one big AI bet, but is Grok falling behind?",
+"2026-11-30T07:53:53-10:00",
+"Tesla Shares Climbs as SpaceX Merger Deal Moves Closer",
 "finnhub/Yahoo"
 ],
 [
-"2026-11-30T05:33:04-10:00",
-"Tesla At $400 Is A Bet, Not Today's Cash",
+"2026-11-30T07:42:00-10:00",
+"Anthropic, Sandisk, Tesla, Bloom Energy, Palo Alto, and More Stocks That Explain Today\u2019s Market",
 "finnhub/Yahoo"
 ],
 [
-"2026-11-30T05:21:16-10:00",
-"Musk Calls Optimus Tesla\u2019s \u201cFinest Product Ever.\u201d Tesla Just Filed to Buy a Machine Maker\u2019s Assets to Build It",
+"2026-11-30T07:16:16-10:00",
+"SpaceX and Tesla merger chatter is heating up. Here's how Musk's companies already work together.",
 "finnhub/Yahoo"
 ],
 [
-"2026-11-30T05:15:33-10:00",
-"Jason Calacanis Pencils \u201c$500k in Total Revenue\u201d per Robotaxi. That\u2019s the Math Behind Uber\u2019s 35,000 Lucids",
+"2026-11-30T06:50:02-10:00",
+"The SpaceX-Tesla Merger Could Happen This Year. 4 Questions Investors Need Answered.",
 "finnhub/Yahoo"
 ],
 [
-"2026-11-30T05:13:06-10:00",
-"Was Tesla Stock's Friday Rise Mostly Tesla's Own?",
+"2026-11-30T06:44:00-10:00",
+"Tesla shares rally as SpaceX merger talks advance",
 "finnhub/Yahoo"
 ],
 [
-"2026-11-30T05:03:31-10:00",
-"Tesla\u2013SpaceX merger could happen before the end of the year: WSJ",
+"2026-11-30T06:38:59-10:00",
+"Tesla Rises 2% on SpaceX Deal Report as CLSA Says Pair Is \u201cSpeeding Towards a Merger\u201d",
 "finnhub/Yahoo"
 ],
 [
-"2026-11-30T04:55:38-10:00",
-"Asian markets extend gains as tech firms build on recovery",
+"2026-11-30T06:25:40-10:00",
+"Worst CEOs Of 2026: Rivian\u2019s RJ Scaringe",
 "finnhub/Yahoo"
 ],
 [
-"2026-11-30T04:50:16-10:00",
-"Ken Fisher and 7 Other Big Funds Bought Sherwin-Williams Last Quarter, While 9 Sold. Who\u2019s Right?",
+"2026-11-30T05:57:29-10:00",
+"Tesla, SpaceX Merger Talks; Novartis Down on Skin Treatment Results | Stock Movers",
 "finnhub/Yahoo"
 ]
 ]
 },
 "TSM": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-11-30T03:08:25-10:00",
+"3 Stocks I'm Buying After Chip Stocks Tanked",
+"finnhub/SeekingAlpha"
+],
 [
 "2026-11-30T02:22:08-10:00",
 "Amazon Is Coming for Nvidia\u2019s Customers With Its Own Trainium AI Chips",
@@ -2117,18 +2152,18 @@
 "2026-11-29T06:33:02-10:00",
 "A Billionaire Tech Investor Just Made a Big Bet on These 5 AI Stocks",
 "finnhub/Yahoo"
-],
-[
-"2026-11-29T02:09:19-10:00",
-"Taiwan Semiconductor Manufacturing (TSM) Reached Version 0.9 Of Its A14 Process Kit",
-"finnhub/Yahoo"
 ]
 ]
 },
 "UBER": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-11-30T06:03:08-10:00",
+"Bill Ackman Sees \u201cBull Run\u201d To End 2026, As Stocks Look \u201cPretty Cheap.\u201d His Fund Had Over $6 Billion In These 3 Tech Stocks",
+"finnhub/Yahoo"
+],
 [
 "2026-11-30T05:15:33-10:00",
 "Jason Calacanis Pencils \u201c$500k in Total Revenue\u201d per Robotaxi. That\u2019s the Math Behind Uber\u2019s 35,000 Lucids",
@@ -2163,18 +2198,38 @@
 "2026-11-30T01:00:48-10:00",
 "McDonald\u2019s Just Gained 13% in a Month on Its \u201cIntervention on Value\u201d: Take Profits, or Buy More?",
 "finnhub/Yahoo"
-],
-[
-"2026-11-29T19:16:17-10:00",
-"Trump Warns Europe Off a 3% Digital Tax on Google, Meta and Amazon. Here\u2019s Who Has the Most to Lose",
-"finnhub/Yahoo"
 ]
 ]
 },
 "WMT": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-11-30T06:56:16-10:00",
+"Walmart (WMT) Held Up in 2022; Can Its Low-Price Strategy Deliver Again in 2027?",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T06:47:07-10:00",
+"Stock Market Today: Dow Up, Nvidia Dips Ahead Of Jensen Huang Testimony; Chip Stocks Pop (Live Coverage)",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T06:34:03-10:00",
+"Walmart Moves Toward Its Best Quarter Ever",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T06:12:04-10:00",
+"Wonder is not shopping Grubhub after all, report says",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T05:50:42-10:00",
+"Did You Already Miss Target Stock?",
+"finnhub/Yahoo"
+],
 [
 "2026-11-30T05:02:34-10:00",
 "Best Buy led holiday-week returns among Black Friday retailers",
@@ -2189,38 +2244,33 @@
 "2026-11-30T04:00:00-10:00",
 "More Reasons to Gather: Walmart Announces Holiday Ham Meal Basket, Feeds 10 for $35 \u2014$3.50 Per Person1",
 "finnhub/Yahoo"
-],
-[
-"2026-11-30T03:46:00-10:00",
-"Is AI Frenzy Pushing Investors Toward Consumer Staples? See Via ETF Lens",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T03:09:32-10:00",
-"3 ETFs That Hold Walmart In Very Different Ways",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T03:03:00-10:00",
-"Can Walmart Sustain Its 23% US E-commerce Sales Growth in FY28?",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T01:21:00-10:00",
-"Beat the Market Like Zacks: McKesson, Accenture, Walmart in Focus",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T01:20:48-10:00",
-"AI Shoppers Spent Over 2x More per Order Than Humans in Cyber Week, per Forter. That\u2019s a Big Problem for Amazon",
-"finnhub/Yahoo"
 ]
 ]
 },
 "XOM": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-11-30T06:17:44-10:00",
+"4 Rock-Solid Energy Dividend Stocks Built to Fund Your Retirement",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T06:05:00-10:00",
+"Seven OPEC+ Producers End Meeting Without Disclosing 2027 Targets",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T06:00:00-10:00",
+"5 Oil Stocks to Watch as OPEC+ Leaves 2027 Wide Open",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T05:14:00-10:00",
+"4 Oil Stocks to Watch as Iraq Pushes for Higher OPEC Production Quota",
+"finnhub/Yahoo"
+],
 [
 "2026-11-30T04:47:00-10:00",
 "Oil Prices Remain High: Boon for ConocoPhillips' Energy Operations?",
@@ -2240,33 +2290,33 @@
 "2026-11-30T00:55:00-10:00",
 "Tanker Stocks Have Soared. Why It May Be Time to Switch Ships.",
 "finnhub/Yahoo"
-],
-[
-"2026-11-30T00:16:00-10:00",
-"The Zacks Analyst Blog Highlights BP, Exxon Mobil and ConocoPhillips",
-"finnhub/Yahoo"
-],
-[
-"2026-11-29T14:13:24-10:00",
-"3 Australian Dividend Stocks With Yield Up To 3%",
-"finnhub/Yahoo"
-],
-[
-"2026-11-29T09:17:24-10:00",
-"Here\u2019s How Much You Need in Dividend Stocks to Cover $5,000 or $10,000 in Annual Property Taxes",
-"finnhub/Yahoo"
-],
-[
-"2026-11-29T07:05:06-10:00",
-"OPEC+ Warns On Attacks, Shipping Costs As Delegates Say Output Quotas Stay Flat",
-"finnhub/Benzinga"
 ]
 ]
 },
 "SNDK": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-11-30T07:43:11-10:00",
+"Seagate Stock Jumps 10% as Nasdaq Leads Wall Street Higher",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T07:42:00-10:00",
+"Anthropic, Sandisk, Tesla, Bloom Energy, Palo Alto, and More Stocks That Explain Today\u2019s Market",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T07:31:00-10:00",
+"AppLovin Stock Defies a 2008-Style Tech Slump\u2014and Could Gain More",
+"finnhub/Yahoo"
+],
+[
+"2026-11-30T05:57:02-10:00",
+"Where Will Sandisk Stock Be in 1 Year?",
+"finnhub/Yahoo"
+],
 [
 "2026-11-30T05:50:02-10:00",
 "This Billionaire Investor Has 17% of His Portfolio in This One AI Stock",
@@ -2286,71 +2336,51 @@
 "2026-11-30T05:29:00-10:00",
 "Chip Index Jumps 4.7% Heading Into a Busy Stretch of Earnings",
 "finnhub/Yahoo"
-],
-[
-"2026-11-30T05:11:18-10:00",
-"3 US AI Chip Stocks Worth Watching As Data Center Demand Builds",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T04:49:19-10:00",
-"Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Huang hearings",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T04:42:00-10:00",
-"Sandisk vs. Silicon Motion: Which AI Storage Stock Has an Edge Now?",
-"finnhub/Yahoo"
-],
-[
-"2026-11-30T04:32:16-10:00",
-"Sandisk Soars 6% as Memory Rebound Extends: KB Says AI Memory Demand \u201cStill Being Underestimated\u201d",
-"finnhub/Yahoo"
 ]
 ]
 },
 "SPCX": {
-"fetched": "2026-11-30T07:42:30.474776-10:00",
+"fetched": "2026-11-30T08:42:35.746837-10:00",
 "src": "finnhub",
 "items": [
 [
-"2026-11-30T05:52:58-10:00",
-"Cybersecurity Stocks: Internet Rumors Swirl Over AI, RSA Encryption",
+"2026-11-30T07:58:31-10:00",
+"SpaceX Builds AI Data Centers for a Third Less Than Rivals, Still Commands Premium Prices: Deutsche Bank",
 "finnhub/Yahoo"
 ],
 [
-"2026-11-30T05:44:36-10:00",
-"Elon Musk's companies are one big AI bet, but is Grok falling behind?",
+"2026-11-30T07:48:41-10:00",
+"SpaceX Stocks Rise 1.90% as Google Signals Appetite for More Computing Capacity",
 "finnhub/Yahoo"
 ],
 [
-"2026-11-30T05:33:04-10:00",
-"Tesla At $400 Is A Bet, Not Today's Cash",
+"2026-11-30T07:42:00-10:00",
+"Anthropic, Sandisk, Tesla, Bloom Energy, Palo Alto, and More Stocks That Explain Today\u2019s Market",
 "finnhub/Yahoo"
 ],
 [
-"2026-11-30T05:03:31-10:00",
-"Tesla\u2013SpaceX merger could happen before the end of the year: WSJ",
+"2026-11-30T07:24:46-10:00",
+"Elon Musk\u2019s $18 Billion SpaceX Stock Giveaway Is Just the Beginning. Investors Need to Watch Who Pays.",
 "finnhub/Yahoo"
 ],
 [
-"2026-11-30T05:00:00-10:00",
-"Musk Adds \u201cAlmost a Gigawatt\u201d to Colossus 2. SpaceX Needs 10 More Gigawatts to Hit Its 2027 Target, per Nomura",
+"2026-11-30T07:16:16-10:00",
+"SpaceX and Tesla merger chatter is heating up. Here's how Musk's companies already work together.",
 "finnhub/Yahoo"
 ],
 [
-"2026-11-30T04:55:38-10:00",
-"Asian markets extend gains as tech firms build on recovery",
+"2026-11-30T06:50:02-10:00",
+"The SpaceX-Tesla Merger Could Happen This Year. 4 Questions Investors Need Answered.",
 "finnhub/Yahoo"
 ],
 [
-"2026-11-30T04:51:13-10:00",
-"Anthropic Soars 8% as Aschenbrenner's Hedge Fund Sees Revenue \"Plausibly Approaching $1T\"",
+"2026-11-30T06:47:02-10:00",
+"Anthropic Stock: Is It a Great Buy While It's Under $100?",
 "finnhub/Yahoo"
 ],
 [
-"2026-11-30T04:50:14-10:00",
-"Is Arete Wrong to Give Up on Verizon? It Sees SpaceX Winning 8% of Postpaid Phone Sign-Ups by 2030",
+"2026-11-30T06:42:32-10:00",
+"SpaceX Is 80% of Saudi Arabia\u2019s Wealth Fund\u2019s Stock Portfolio. It Has Fallen 11% Since Sept. 30",
 "finnhub/Yahoo"
 ]
 ]
