@@ -1,0 +1,123 @@
+{
+ "trade_date": "2026-11-30",
+ "mode": "rescan",
+ "ran_at": "2026-11-30T09:52:35.993545-10:00",
+ "test": false,
+ "open_hst": "2026-11-30T04:30:00-10:00",
+ "close_hst": "2026-11-30T11:00:00-10:00",
+ "early_close": false,
+ "bias": {
+  "regime": "BULL",
+  "favored": "C",
+  "clean": true,
+  "notes": [
+   "ES green (+0.68%), NQ green (+1.33%), YM green (+0.20%)",
+   "ES+YM green \u2192 NO put setups",
+   "VIX 22.03 (-7.48%) \u2192 confirms",
+   "SPY green (+0.67%), QQQ green (+1.23%) \u2192 confirms"
+  ]
+ },
+ "quotes": {
+  "ES": {
+   "last": 7358.25,
+   "prev_close": 7308.25,
+   "chg_pct": 0.6841583142339137,
+   "source": "schwab"
+  },
+  "NQ": {
+   "last": 27121.5,
+   "prev_close": 26765.0,
+   "chg_pct": 1.331963385017747,
+   "source": "schwab"
+  },
+  "YM": {
+   "last": 50922.0,
+   "prev_close": 50821.0,
+   "chg_pct": 0.19873674268511046,
+   "source": "schwab"
+  },
+  "VIX": {
+   "last": 22.03,
+   "prev_close": 23.81,
+   "chg_pct": -7.47585048299033,
+   "source": "schwab"
+  },
+  "SPY": {
+   "last": 733.2,
+   "prev_close": 728.32,
+   "chg_pct": 0.6700351493848851,
+   "source": "schwab"
+  },
+  "QQQ": {
+   "last": 658.99,
+   "prev_close": 650.99,
+   "chg_pct": 1.2288975253076084,
+   "source": "schwab"
+  }
+ },
+ "flags": [
+  "Amateur hour until 05:00 AM; institutional 05:00\u201305:30 AM HST",
+  "No damaged contracts overnight. No earnings holds overnight."
+ ],
+ "headlines": [],
+ "data_note": "live data: Schwab (Yahoo fallback)",
+ "cards": [],
+ "passing": 12,
+ "rejected": 54,
+ "rejections": [
+  "SPY C: trend not aligned (1m flat/5m down/15m flat)",
+  "QQQ C: trend not aligned (1m flat/5m down/15m flat)",
+  "IWM C: first 5-min candle does not confirm, trend not aligned (1m flat/5m down/15m down), call into resistance (PDH)",
+  "DIA C: OI 398 < 500, first 5-min candle does not confirm, trend not aligned (1m flat/5m down/15m up), call into resistance (PMH)",
+  "SPX C: trend not aligned (1m flat/5m flat/15m up)",
+  "TQQQ C: trend not aligned (1m flat/5m flat/15m up)",
+  "SMH C: trend not aligned (1m flat/5m flat/15m up)",
+  "SOXL C: trend not aligned (1m up/5m flat/15m up)",
+  "XLF C: first 5-min candle does not confirm, trend not aligned (1m flat/5m up/15m flat)",
+  "XLE C: trend not aligned (1m flat/5m flat/15m down), call into resistance (VWAP)",
+  "GLD C: trend not aligned (1m up/5m flat/15m down), call into resistance (VWAP)",
+  "SLV C: trend not aligned (1m up/5m flat/15m flat), call into resistance (PDL)",
+  "TLT C: first 5-min candle does not confirm, call into resistance (PMH)",
+  "IBIT C: trend not aligned (1m flat/5m down/15m down)",
+  "TNA C: OI 238 < 500, first 5-min candle does not confirm, trend not aligned (1m flat/5m down/15m down), call into resistance (PDH)",
+  "UVXY C: spread 11.5% > 10.0%, first 5-min candle does not confirm, trend not aligned (1m down/5m down/15m down)",
+  "AAPL C: first 5-min candle does not confirm, trend not aligned (1m flat/5m flat/15m flat), call into resistance (PDL)",
+  "AMAT C: OI 104 < 500, trend not aligned (1m flat/5m down/15m flat)",
+  "AMD C: first 5-min candle does not confirm, trend not aligned (1m up/5m flat/15m up)",
+  "AMZN C: first 5-min candle does not confirm, trend not aligned (1m down/5m flat/15m up)",
+  "APP C: first 5-min candle does not confirm, trend not aligned (1m down/5m down/15m flat)",
+  "ASTS C: trend not aligned (1m down/5m flat/15m flat)",
+  "AVGO C: trend not aligned (1m flat/5m down/15m flat)",
+  "BABA C: first 5-min candle does not confirm, trend not aligned (1m flat/5m down/15m down), call into resistance (VWAP)",
+  "BAC C: trend not aligned (1m flat/5m down/15m down), call into resistance (PDL)",
+  "BILI: no expiry between tomorrow and Fri 12/4",
+  "COIN C: trend not aligned (1m flat/5m down/15m down)",
+  "CRM C: earnings before expiry (no overnight earnings hold), OI 277 < 500, first 5-min candle does not confirm, trend not aligned (1m flat/5m down/15m down), call into resistance (PDL)",
+  "CVNA C: trend not aligned (1m down/5m down/15m flat)",
+  "DKNG C: spread 10.2% > 10.0%, first 5-min candle does not confirm, trend not aligned (1m flat/5m down/15m down)",
+  "GOOGL C: trend not aligned (1m down/5m flat/15m up)",
+  "HOOD C: trend not aligned (1m down/5m flat/15m up)",
+  "INTC C: trend not aligned (1m up/5m flat/15m up)",
+  "IONQ C: trend not aligned (1m flat/5m down/15m up)",
+  "IREN C: trend not aligned (1m flat/5m up/15m up)",
+  "JPM C: first 5-min candle does not confirm, call into resistance (PDH)",
+  "LRCX C: first 5-min candle does not confirm, trend not aligned (1m flat/5m down/15m down)",
+  "MSFT C: first 5-min candle does not confirm, trend not aligned (1m up/5m flat/15m down), call into resistance (PDL)",
+  "MSTR C: trend not aligned (1m flat/5m down/15m down)",
+  "NFLX C: first 5-min candle does not confirm",
+  "OKLO C: spread 12.6% > 10.0%",
+  "ORCL C: trend not aligned (1m flat/5m up/15m up)",
+  "PLTR C: trend not aligned (1m flat/5m down/15m down), call into resistance (VWAP)",
+  "PLUG C: no bid, first 5-min candle does not confirm, trend not aligned (1m flat/5m flat/15m down)",
+  "QCOM C: mid-range, spread 10.5% > 10.0%, first 5-min candle does not confirm, trend not aligned (1m up/5m flat/15m down)",
+  "RGTI C: first 5-min candle does not confirm, trend not aligned (1m up/5m flat/15m up)",
+  "RKLB C: trend not aligned (1m down/5m flat/15m up)",
+  "SHOP C: OI 282 < 500, first 5-min candle does not confirm, trend not aligned (1m up/5m up/15m flat)",
+  "SMCI C: first 5-min candle does not confirm, trend not aligned (1m up/5m flat/15m down)",
+  "SOFI C: trend not aligned (1m up/5m flat/15m up)",
+  "TSLA C: first 5-min candle does not confirm, trend not aligned (1m flat/5m up/15m up)",
+  "UBER C: first 5-min candle does not confirm, trend not aligned (1m down/5m down/15m down), call into resistance (VWAP)",
+  "WMT C: first 5-min candle does not confirm, trend not aligned (1m down/5m flat/15m flat), call into resistance (VWAP)",
+  "XOM C: trend not aligned (1m up/5m flat/15m down), call into resistance (PMH)"
+ ]
+}
