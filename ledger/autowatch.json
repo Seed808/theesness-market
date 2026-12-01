@@ -8,10 +8,18 @@
   "SNDK": {
    "added": "2026-11-25",
    "why": "Schwab most-active 4 of last 5 days; avg vol 87.5M, options liquid both sides",
-   "liq_fails": 2
+   "liq_fails": 0
+  },
+  "NKE": {
+   "added": "2026-12-01",
+   "why": "Schwab most-active 5 of last 5 days; avg vol 33.4M, options liquid both sides"
+  },
+  "ANT": {
+   "added": "2026-12-01",
+   "why": "Schwab most-active 4 of last 5 days; avg vol 378.5M, options liquid both sides"
   }
  },
- "last_run": "2026-11-30",
+ "last_run": "2026-12-01",
  "log": [
   {
    "on": "2026-11-16",
@@ -48,6 +56,18 @@
    "action": "add",
    "sym": "SNDK",
    "why": "Schwab most-active 4 of last 5 days; avg vol 87.5M, options liquid both sides"
+  },
+  {
+   "on": "2026-12-01",
+   "action": "add",
+   "sym": "NKE",
+   "why": "Schwab most-active 5 of last 5 days; avg vol 33.4M, options liquid both sides"
+  },
+  {
+   "on": "2026-12-01",
+   "action": "add",
+   "sym": "ANT",
+   "why": "Schwab most-active 4 of last 5 days; avg vol 378.5M, options liquid both sides"
   }
  ],
  "passed_over": {
@@ -64,28 +84,28 @@
    "why": "avg volume 516,535 < 1,000,000"
   },
   "CSCO": {
-   "on": "2026-11-30",
-   "why": "calls: OI 404 < 500; puts: OI 50 < 500"
+   "on": "2026-12-01",
+   "why": "calls: spread 14.2% > 10.0%; puts: OI 26 < 500"
   },
   "F": {
-   "on": "2026-11-30",
-   "why": "calls: spread 11.8% > 10.0%; puts: spread 28.6% > 10.0%"
+   "on": "2026-12-01",
+   "why": "puts: spread 18.2% > 10.0%"
   },
   "PG": {
    "on": "2026-11-18",
    "why": "calls: spread 53.1% > 10.0%; puts: spread 19.4% > 10.0%"
   },
   "KO": {
-   "on": "2026-11-30",
-   "why": "calls: spread 63.4% > 10.0%; puts: spread 36.9% > 10.0%"
+   "on": "2026-12-01",
+   "why": "calls: spread 10.3% > 10.0%; puts: spread 10.3% > 10.0%"
   },
   "T": {
-   "on": "2026-11-30",
-   "why": "calls: spread 24.0% > 10.0%; puts: spread 13.3% > 10.0%"
+   "on": "2026-12-01",
+   "why": "calls: spread 28.6% > 10.0%; puts: spread 28.6% > 10.0%"
   },
   "DIS": {
-   "on": "2026-11-30",
-   "why": "calls: OI 201 < 500; puts: OI 4 < 500"
+   "on": "2026-12-01",
+   "why": "calls: OI 148 < 500; puts: OI 101 < 500"
   },
   "POLA": {
    "on": "2026-11-20",
@@ -104,8 +124,8 @@
    "why": "puts: OI 493 < 500"
   },
   "MRVL": {
-   "on": "2026-11-30",
-   "why": "calls: OI 180 < 500"
+   "on": "2026-12-01",
+   "why": "puts: OI 56 < 500"
   },
   "GRAB": {
    "on": "2026-11-24",
@@ -120,7 +140,7 @@
    "why": "no option chain"
   },
   "CHSN": {
-   "on": "2026-11-30",
+   "on": "2026-12-01",
    "why": "no option chain"
   },
   "FNGR": {
@@ -148,7 +168,7 @@
    "why": "no option chain"
   },
   "FCHL": {
-   "on": "2026-11-30",
+   "on": "2026-12-01",
    "why": "no option chain"
   },
   "SNDK": {
@@ -168,7 +188,7 @@
    "why": "no option chain"
   },
   "NIVF": {
-   "on": "2026-11-30",
+   "on": "2026-12-01",
    "why": "no option chain"
   },
   "WETO": {
@@ -176,7 +196,7 @@
    "why": "no option chain"
   },
   "GDHG": {
-   "on": "2026-11-30",
+   "on": "2026-12-01",
    "why": "no option chain"
   },
   "ANT": {
@@ -184,16 +204,28 @@
    "why": "calls: OI 283 < 500; puts: OI 3 < 500"
   },
   "MRK": {
-   "on": "2026-11-30",
-   "why": "calls: OI 57 < 500; puts: OI 124 < 500"
+   "on": "2026-12-01",
+   "why": "calls: OI 443 < 500; puts: OI 61 < 500"
   },
   "BGL": {
-   "on": "2026-11-30",
+   "on": "2026-12-01",
    "why": "no option chain"
   },
   "BFLR": {
-   "on": "2026-11-30",
+   "on": "2026-12-01",
    "why": "no option chain"
+  },
+  "CIRC": {
+   "on": "2026-12-01",
+   "why": "no option chain"
+  },
+  "VWAV": {
+   "on": "2026-12-01",
+   "why": "no option chain"
+  },
+  "JNJ": {
+   "on": "2026-12-01",
+   "why": "calls: OI 204 < 500; puts: OI 405 < 500"
   }
  }
 }
