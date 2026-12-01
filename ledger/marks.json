@@ -1,23 +1,23 @@
 {
  "2026-12-01_rescan_META_CALL_2026-12-04_650": {
-  "last": 9.88,
-  "last_time": "2026-12-01T21:01:17.535000+00:00",
+  "last": 9.0,
+  "last_time": "2026-12-01T21:08:24.754000+00:00",
   "high": 12.65,
-  "low": 9.53,
-  "source": "schwab quote (mark)",
-  "underlying": 648.3,
-  "pnl_pct": -7.0,
-  "as_of": "2026-12-01T11:02:39.572381-10:00"
+  "low": 9.0,
+  "source": "schwab last trade",
+  "underlying": 647.0,
+  "pnl_pct": -15.3,
+  "as_of": "2026-12-01T11:12:35.291541-10:00"
  },
  "2026-12-01_rescan_TLT_PUT_2026-12-04_80": {
-  "last": 0.42,
-  "last_time": "2026-12-01T21:03:43.522000+00:00",
+  "last": 0.45,
+  "last_time": "2026-12-01T21:13:33.343000+00:00",
   "high": 0.45,
   "low": 0.34,
   "source": "schwab quote (mark)",
-  "underlying": 79.9008,
-  "pnl_pct": 5.0,
-  "as_of": "2026-12-01T11:02:39.572381-10:00"
+  "underlying": 79.88,
+  "pnl_pct": 12.5,
+  "as_of": "2026-12-01T11:12:35.291541-10:00"
  },
  "2026-12-01_rescan_SMCI_CALL_2026-12-04_26": {
   "last": 0.69,
@@ -25,9 +25,9 @@
   "high": 0.84,
   "low": 0.62,
   "source": "schwab quote (mark)",
-  "underlying": 25.68,
+  "underlying": 25.585,
   "pnl_pct": -10.4,
-  "as_of": "2026-12-01T11:02:39.572381-10:00"
+  "as_of": "2026-12-01T11:12:35.291541-10:00"
  },
  "2026-12-01_rescan_OKLO_CALL_2026-12-04_23.5": {
   "last": 0.71,
@@ -35,9 +35,9 @@
   "high": 0.9,
   "low": 0.67,
   "source": "schwab quote (mark)",
-  "underlying": 23.09,
+  "underlying": 23.02,
   "pnl_pct": -10.1,
-  "as_of": "2026-12-01T11:02:39.572381-10:00"
+  "as_of": "2026-12-01T11:12:35.291541-10:00"
  },
  "2026-12-01_rescan_BABA_CALL_2026-12-04_89": {
   "last": 1.4,
@@ -45,8 +45,8 @@
   "high": 1.55,
   "low": 1.38,
   "source": "schwab quote (mark)",
-  "underlying": 88.4759,
+  "underlying": 88.55,
   "pnl_pct": -4.1,
-  "as_of": "2026-12-01T11:02:39.572381-10:00"
+  "as_of": "2026-12-01T11:12:35.291541-10:00"
  }
 }
