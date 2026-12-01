@@ -10,9 +10,9 @@
   }
  ],
  "last_reading": {
-  "regime": "MIXED",
-  "clean": false,
-  "why": "ES green (+0.35%), NQ green (+0.33%), YM flat (+0.06%); No ES/YM rule matched \u2192 no favored side, no A+",
-  "at": "2026-12-01T04:12:35.746975-10:00"
+  "regime": "BULL",
+  "clean": true,
+  "why": "ES green (+0.57%), NQ green (+0.78%), YM green (+0.14%); ES+YM green \u2192 NO put setups",
+  "at": "2026-12-01T05:02:39.865472-10:00"
  }
 }
