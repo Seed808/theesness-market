@@ -4,9 +4,9 @@
  "expired_notice_at": "2026-11-20T02:02:31.139207-10:00",
  "login_at": "2026-11-27T15:29:45.191640+00:00",
  "expires_at": "2026-12-04T15:29:45.191640+00:00",
- "last_ok": "2026-12-01T18:02:38.629935+00:00",
+ "last_ok": "2026-12-01T18:32:39.648282+00:00",
  "last_error": null,
- "hours_left": 69.1,
+ "hours_left": 69.0,
  "futures_probe": {
   "/ESZ26": {
    "answered": true,
@@ -40,16 +40,16 @@
    ],
    "values": {
     "closePrice": 7351.0,
-    "lastPrice": 7407.0,
-    "netChange": 56.0,
-    "futurePercentChange": 0.76180112,
+    "lastPrice": 7410.0,
+    "netChange": 59.0,
+    "futurePercentChange": 0.80261189,
     "settleTime": 1796139744360,
-    "tradeTime": 1796149354717
+    "tradeTime": 1796149959722
    },
    "check": {
     "netChange_diff": 0.0,
-    "my_pct": 0.7618,
-    "schwab_pct": 0.76180112,
+    "my_pct": 0.8026,
+    "schwab_pct": 0.80261189,
     "pct_diff": 0.0
    },
    "used": true
@@ -92,16 +92,16 @@
    ],
    "values": {
     "closePrice": 27100.5,
-    "lastPrice": 27465.5,
-    "netChange": 365.0,
-    "futurePercentChange": 1.34683862,
+    "lastPrice": 27477.0,
+    "netChange": 376.5,
+    "futurePercentChange": 1.38927326,
     "settleTime": 1796143633349,
-    "tradeTime": 1796149354826
+    "tradeTime": 1796149959760
    },
    "check": {
     "netChange_diff": 0.0,
-    "my_pct": 1.3468,
-    "schwab_pct": 1.34683862,
+    "my_pct": 1.3893,
+    "schwab_pct": 1.38927326,
     "pct_diff": 0.0
    },
    "used": true
@@ -144,16 +144,16 @@
    ],
    "values": {
     "closePrice": 50851.0,
-    "lastPrice": 51008.0,
-    "netChange": 157.0,
-    "futurePercentChange": 0.30874516,
+    "lastPrice": 51039.0,
+    "netChange": 188.0,
+    "futurePercentChange": 0.36970758,
     "settleTime": 1796143616272,
-    "tradeTime": 1796149346448
+    "tradeTime": 1796149959511
    },
    "check": {
     "netChange_diff": 0.0,
-    "my_pct": 0.3087,
-    "schwab_pct": 0.30874516,
+    "my_pct": 0.3697,
+    "schwab_pct": 0.36970758,
     "pct_diff": 0.0
    },
    "used": true
