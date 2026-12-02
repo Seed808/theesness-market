@@ -1,22 +1,35 @@
 {
  "2026-12-02_rescan_BAC_PUT_2026-12-04_48.5": {
-  "last": 0.43,
-  "last_time": "2026-12-02T20:16:16.125000+00:00",
-  "high": 0.44,
+  "last": 0.46,
+  "last_time": "2026-12-02T20:26:22.581000+00:00",
+  "high": 0.47,
   "low": 0.37,
   "source": "schwab quote (mark)",
-  "underlying": 48.78,
-  "pnl_pct": 22.9,
-  "as_of": "2026-12-02T10:12:34.608971-10:00"
+  "underlying": 48.725,
+  "pnl_pct": 31.4,
+  "as_of": "2026-12-02T10:22:37.660833-10:00"
  },
  "2026-12-02_rescan_XOM_PUT_2026-12-04_160": {
-  "last": 0.47,
-  "last_time": "2026-12-02T20:16:17.220000+00:00",
+  "last": 0.46,
+  "last_time": "2026-12-02T20:26:22.723000+00:00",
   "high": 0.51,
   "low": 0.43,
   "source": "schwab quote (mark)",
   "underlying": 162.97,
-  "pnl_pct": 9.3,
-  "as_of": "2026-12-02T10:12:34.608971-10:00"
+  "pnl_pct": 7.0,
+  "as_of": "2026-12-02T10:22:37.660833-10:00"
+ },
+ "2026-12-02_rescan_UVXY_PUT_2026-12-04_17.5": {
+  "high": null,
+  "low": null,
+  "last": 0.3,
+  "last_time": "2026-12-02T20:26:23.211000+00:00",
+  "source": "schwab quote (mark)",
+  "underlying": 17.92,
+  "pnl_pct": -6.3,
+  "as_of": "2026-12-02T10:22:37.660833-10:00"
+ },
+ "_errors": {
+  "2026-12-02_rescan_UVXY_PUT_2026-12-04_17.5": "bars returned but none after lock (76 rows)"
  }
 }
