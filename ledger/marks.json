@@ -1,1 +1,32 @@
-{}
+{
+ "2026-12-02_confirm_NFLX_PUT_2026-12-04_59": {
+  "last": 0.41,
+  "last_time": "2026-12-02T15:06:12.417000+00:00",
+  "high": 0.48,
+  "low": 0.41,
+  "source": "schwab quote (mark)",
+  "underlying": 59.935,
+  "pnl_pct": -10.9,
+  "as_of": "2026-12-02T05:02:36.732635-10:00"
+ },
+ "2026-12-02_confirm_GOOGL_PUT_2026-12-04_292.5": {
+  "last": 3.08,
+  "last_time": "2026-12-02T15:06:18.498000+00:00",
+  "high": 3.4,
+  "low": 3.0,
+  "source": "schwab quote (mark)",
+  "underlying": 294.1,
+  "pnl_pct": -5.2,
+  "as_of": "2026-12-02T05:02:36.732635-10:00"
+ },
+ "2026-12-02_confirm_NVDA_PUT_2026-12-04_150": {
+  "last": 3.7,
+  "last_time": "2026-12-02T15:06:19.198000+00:00",
+  "high": 4.02,
+  "low": 3.7,
+  "source": "schwab quote (mark)",
+  "underlying": 150.938078,
+  "pnl_pct": -5.1,
+  "as_of": "2026-12-02T05:02:36.732635-10:00"
+ }
+}
