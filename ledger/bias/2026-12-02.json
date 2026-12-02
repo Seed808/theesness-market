@@ -1,10 +1,5 @@
 {
- "pending": {
-  "regime": "CHOP",
-  "clean": false,
-  "why": "SPY +0.03% from VWAP, 15m flat; QQQ +0.05% from VWAP, 15m flat",
-  "at": "2026-12-02T07:12:31.693224-10:00"
- },
+ "pending": null,
  "history": [
   {
    "regime": "ROTATION",
@@ -29,9 +24,9 @@
   }
  ],
  "last_reading": {
-  "regime": "CHOP",
+  "regime": "ROTATION",
   "clean": false,
-  "why": "SPY +0.03% from VWAP, 15m flat; QQQ +0.05% from VWAP, 15m flat",
-  "at": "2026-12-02T07:12:31.693224-10:00"
+  "why": "ES flat (-0.03%), NQ red (-0.60%), YM green (+0.70%); YM green + NQ/ES red \u2192 rotation; puts may fade midday",
+  "at": "2026-12-02T07:22:35.247987-10:00"
  }
 }
