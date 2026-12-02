@@ -1,15 +1,12 @@
 {
  "2026-12-02_rescan_BAC_PUT_2026-12-04_48.5": {
-  "high": null,
-  "low": null,
-  "last": 0.36,
-  "last_time": "2026-12-02T18:56:34.321000+00:00",
+  "last": 0.39,
+  "last_time": "2026-12-02T19:06:06.762000+00:00",
+  "high": 0.4,
+  "low": 0.38,
   "source": "schwab quote (mark)",
-  "underlying": 48.905,
-  "pnl_pct": 2.9,
-  "as_of": "2026-12-02T08:52:36.560245-10:00"
- },
- "_errors": {
-  "2026-12-02_rescan_BAC_PUT_2026-12-04_48.5": "bars returned but none after lock (72 rows)"
+  "underlying": 48.865,
+  "pnl_pct": 11.4,
+  "as_of": "2026-12-02T09:02:37.506685-10:00"
  }
 }
