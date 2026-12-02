@@ -2768,3 +2768,5 @@ id,target,graded_at,result,exit_premium,pnl_pct,hit_at,method
 2026-12-02_watch-firstcandle_NKE_PUT_2026-12-04_35,T1,2026-12-02T05:02:36.732635-10:00,LOSS,0.12,-42.9,2026-12-02T04:48:00-10:00,STOP (gapped through) · schwab 1m
 2026-12-02_watch-firstcandle_NKE_PUT_2026-12-04_35,T2,2026-12-02T05:02:36.732635-10:00,LOSS,0.12,-42.9,2026-12-02T04:48:00-10:00,STOP (gapped through) · schwab 1m
 2026-12-02_watch-firstcandle_NKE_PUT_2026-12-04_35,TRAIL,2026-12-02T05:02:36.732635-10:00,LOSS,0.12,-42.9,2026-12-02T04:48:00-10:00,STOP (gapped through) · schwab 1m
+2026-12-02_watch-premarket_IREN_PUT_2026-12-04_15,T1,2026-12-02T05:12:37.255763-10:00,WIN,0.35,20.7,2026-12-02T05:11:00-10:00,TARGET · schwab 1m
+2026-12-02_watch-premarket_NKE_PUT_2026-12-04_35,T1,2026-12-02T05:12:37.255763-10:00,WIN,0.16,23.1,2026-12-02T05:08:00-10:00,TARGET (gapped through) · schwab 1m
