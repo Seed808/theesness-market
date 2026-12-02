@@ -5,9 +5,9 @@
   "high": 12.65,
   "low": 9.0,
   "source": "schwab last trade",
-  "underlying": 649.0,
+  "underlying": 650.2086,
   "pnl_pct": 2.2,
-  "as_of": "2026-12-02T03:22:33.524128-10:00"
+  "as_of": "2026-12-02T03:32:33.243252-10:00"
  },
  "2026-12-01_rescan_TLT_PUT_2026-12-04_80": {
   "last": 0.45,
@@ -15,9 +15,9 @@
   "high": 0.46,
   "low": 0.34,
   "source": "schwab quote (mark)",
-  "underlying": 80.19,
+  "underlying": 80.1,
   "pnl_pct": 12.5,
-  "as_of": "2026-12-02T03:22:33.524128-10:00"
+  "as_of": "2026-12-02T03:32:33.243252-10:00"
  },
  "2026-12-01_rescan_SMCI_CALL_2026-12-04_26": {
   "last": 0.69,
@@ -25,9 +25,9 @@
   "high": 0.84,
   "low": 0.62,
   "source": "schwab quote (mark)",
-  "underlying": 24.876,
+  "underlying": 24.99,
   "pnl_pct": -10.4,
-  "as_of": "2026-12-02T03:22:33.524128-10:00"
+  "as_of": "2026-12-02T03:32:33.243252-10:00"
  },
  "2026-12-01_rescan_OKLO_CALL_2026-12-04_23.5": {
   "last": 0.71,
@@ -35,9 +35,9 @@
   "high": 0.9,
   "low": 0.67,
   "source": "schwab quote (mark)",
-  "underlying": 22.51,
+  "underlying": 22.69,
   "pnl_pct": -10.1,
-  "as_of": "2026-12-02T03:22:33.524128-10:00"
+  "as_of": "2026-12-02T03:32:33.243252-10:00"
  },
  "2026-12-01_rescan_BABA_CALL_2026-12-04_89": {
   "last": 1.2,
@@ -45,8 +45,8 @@
   "high": 1.55,
   "low": 1.38,
   "source": "schwab last trade",
-  "underlying": 88.6,
+  "underlying": 88.62,
   "pnl_pct": -17.8,
-  "as_of": "2026-12-02T03:22:33.524128-10:00"
+  "as_of": "2026-12-02T03:32:33.243252-10:00"
  }
 }
