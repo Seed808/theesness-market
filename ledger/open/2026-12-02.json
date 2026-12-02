@@ -1,0 +1,36 @@
+{
+ "trade_date": "2026-12-02",
+ "ran_at": "2026-12-02T04:32:32.748359-10:00",
+ "cards": {
+  "2026-12-02_premarket_GLD_PUT_2026-12-04_330": {
+   "price": 1.63,
+   "time": "2026-12-02T14:32:33.607000+00:00",
+   "source": "schwab quote (mark)",
+   "underlying": 334.11
+  },
+  "2026-12-02_premarket_IBIT_PUT_2026-12-04_33.5": {
+   "price": 0.44,
+   "time": "2026-12-02T14:32:34.188000+00:00",
+   "source": "schwab quote (mark)",
+   "underlying": 33.705
+  },
+  "2026-12-02_premarket_IREN_PUT_2026-12-04_15": {
+   "price": 0.52,
+   "time": "2026-12-02T14:32:35.280000+00:00",
+   "source": "schwab quote (mark)",
+   "underlying": 15.595
+  },
+  "2026-12-02_premarket_NKE_PUT_2026-12-04_35": {
+   "price": 0.24,
+   "time": "2026-12-02T14:32:19.203000+00:00",
+   "source": "schwab last trade",
+   "underlying": 35.625
+  },
+  "2026-12-02_premarket_NVDA_PUT_2026-12-04_152.5": {
+   "price": 4.1,
+   "time": "2026-12-02T14:32:36.840000+00:00",
+   "source": "schwab quote (mark)",
+   "underlying": 152.5
+  }
+ }
+}
