@@ -421,3 +421,4 @@ id,graded_at,result,exit_premium,pnl_pct,method
 2026-12-03_rescan_ORCL_PUT_2026-12-04_105,2026-12-03T05:22:38.150470-10:00,LOSS,1.5,-20.2,STOP · schwab 1m
 2026-12-03_rescan_NFLX_PUT_2026-12-04_59,2026-12-03T05:42:38.831921-10:00,LOSS,0.44,-20.0,STOP (gapped through) · schwab 1m
 2026-12-03_confirm_UBER_PUT_2026-12-04_64,2026-12-03T05:52:32.958242-10:00,WIN,0.65,10.2,TRAILING STOP (gapped through) · schwab 1m
+2026-12-03_rescan_SPX_PUT_2026-12-04_7360,2026-12-03T06:02:51.078922-10:00,LOSS,21.42,-24.4,STOP (gapped through) · schwab 1m
