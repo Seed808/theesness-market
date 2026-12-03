@@ -1,13 +1,13 @@
 {
  "2026-12-02_rescan_BAC_PUT_2026-12-04_48.5": {
-  "last": 0.58,
-  "last_time": "2026-12-03T11:30:00.626000+00:00",
+  "last": 1.1,
+  "last_time": "2026-12-03T12:30:11.111000+00:00",
   "high": 0.6,
   "low": 0.37,
-  "source": "schwab quote (mark)",
-  "underlying": 47.0,
-  "pnl_pct": 65.7,
-  "as_of": "2026-12-03T02:22:37.071497-10:00"
+  "source": "schwab last trade",
+  "underlying": 46.9962,
+  "pnl_pct": 214.3,
+  "as_of": "2026-12-03T02:32:35.645586-10:00"
  },
  "2026-12-02_rescan_XOM_PUT_2026-12-04_160": {
   "last": 0.43,
@@ -15,9 +15,9 @@
   "high": 0.51,
   "low": 0.43,
   "source": "schwab quote (mark)",
-  "underlying": 161.241,
+  "underlying": 161.4657,
   "pnl_pct": 0.0,
-  "as_of": "2026-12-03T02:22:37.071497-10:00"
+  "as_of": "2026-12-03T02:32:35.645586-10:00"
  },
  "2026-12-02_rescan_UVXY_PUT_2026-12-04_17.5": {
   "last": 0.35,
@@ -25,8 +25,8 @@
   "high": 0.35,
   "low": 0.29,
   "source": "schwab last trade",
-  "underlying": 19.68,
+  "underlying": 19.55,
   "pnl_pct": 9.4,
-  "as_of": "2026-12-03T02:22:37.071497-10:00"
+  "as_of": "2026-12-03T02:32:35.645586-10:00"
  }
 }
