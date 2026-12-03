@@ -1,10 +1,5 @@
 {
- "pending": {
-  "regime": "MIXED",
-  "clean": false,
-  "why": "ES flat (-0.06%), NQ green (+0.76%), YM red (-0.20%); No ES/YM rule matched \u2192 no favored side, no A+",
-  "at": "2026-12-03T09:22:37.294486-10:00"
- },
+ "pending": null,
  "history": [
   {
    "regime": "BEAR",
@@ -29,9 +24,9 @@
   }
  ],
  "last_reading": {
-  "regime": "MIXED",
+  "regime": "CHOP",
   "clean": false,
-  "why": "ES flat (-0.06%), NQ green (+0.76%), YM red (-0.20%); No ES/YM rule matched \u2192 no favored side, no A+",
-  "at": "2026-12-03T09:22:37.294486-10:00"
+  "why": "SPY +0.07% from VWAP, 15m flat; QQQ -0.02% from VWAP, 15m flat",
+  "at": "2026-12-03T09:32:36.542777-10:00"
  }
 }
