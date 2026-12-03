@@ -1,0 +1,18 @@
+{
+ "pending": null,
+ "history": [
+  {
+   "regime": "BEAR",
+   "clean": true,
+   "why": "ES red (-0.66%), NQ red (-0.36%), YM red (-0.79%); ES+YM red \u2192 broad bear, puts favored",
+   "at": "2026-12-03T04:12:33.199918-10:00",
+   "source": "confirmation read"
+  }
+ ],
+ "last_reading": {
+  "regime": "BEAR",
+  "clean": true,
+  "why": "ES red (-0.66%), NQ red (-0.36%), YM red (-0.79%); ES+YM red \u2192 broad bear, puts favored",
+  "at": "2026-12-03T04:12:33.199918-10:00"
+ }
+}
