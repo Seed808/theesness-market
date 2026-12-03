@@ -1,1 +1,52 @@
-{}
+{
+ "2026-12-03_rescan_MU_CALL_2026-12-04_775": {
+  "last": 14.55,
+  "last_time": "2026-12-03T16:26:35.137000+00:00",
+  "high": 15.45,
+  "low": 13.9,
+  "source": "schwab quote (mark)",
+  "underlying": 770.41,
+  "pnl_pct": -3.3,
+  "as_of": "2026-12-03T06:22:36.492692-10:00"
+ },
+ "2026-12-03_rescan_QQQ_CALL_2026-12-04_674": {
+  "last": 4.09,
+  "last_time": "2026-12-03T16:26:36.265000+00:00",
+  "high": 4.47,
+  "low": 3.97,
+  "source": "schwab quote (mark)",
+  "underlying": 673.03,
+  "pnl_pct": -0.7,
+  "as_of": "2026-12-03T06:22:36.492692-10:00"
+ },
+ "2026-12-03_rescan_SNDK_CALL_2026-12-04_100": {
+  "last": 3.02,
+  "last_time": "2026-12-03T16:26:37.098000+00:00",
+  "high": 3.16,
+  "low": 2.9,
+  "source": "schwab quote (mark)",
+  "underlying": 99.8396,
+  "pnl_pct": -1.0,
+  "as_of": "2026-12-03T06:22:36.492692-10:00"
+ },
+ "2026-12-03_rescan_SOXL_CALL_2026-12-04_48": {
+  "last": 1.94,
+  "last_time": "2026-12-03T16:26:38.415000+00:00",
+  "high": 2.13,
+  "low": 1.91,
+  "source": "schwab quote (mark)",
+  "underlying": 47.5501,
+  "pnl_pct": -3.5,
+  "as_of": "2026-12-03T06:22:36.492692-10:00"
+ },
+ "2026-12-03_rescan_TQQQ_CALL_2026-12-04_54": {
+  "last": 1.0,
+  "last_time": "2026-12-03T16:26:39.406000+00:00",
+  "high": 1.09,
+  "low": 0.96,
+  "source": "schwab quote (mark)",
+  "underlying": 53.84,
+  "pnl_pct": 0.0,
+  "as_of": "2026-12-03T06:22:36.492692-10:00"
+ }
+}
