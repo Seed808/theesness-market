@@ -8,10 +8,11 @@ Every read (4:12 pre-market, 4:45 bias read, 5:02 confirmation, every re-scan):
   * each one's move vs SPY's = relative strength (CIBR +2.1% with SPY -0.1% -> +2.2)
   * leaders = top 3, laggards = bottom 3 -> shown in the reports and on the board
 
-A group is LEADING when it is >= THRESHOLD_PCT ahead of SPY, LAGGING when >= THRESHOLD_PCT behind,
+A group is LEADING when it is >= THRESHOLD_PCT (2.5 since 12/04) ahead of SPY, LAGGING when >= THRESHOLD_PCT behind,
 on two reads in a row (same 2-read hold as the bias tracker, so one spike can't trigger it);
 it stops only after two reads back inside the threshold.
-When a group starts or stops leading/lagging -> ROTATION alert to Telegram, any time until the close.
+When a group STARTS leading/lagging -> ROTATION alert to Telegram, any time until the close,
+at most one per hour (12/04).
 
 Card scoring (engine.evaluate): each watchlist name maps to its sector/theme ETFs (data/sectors.csv).
   call on a name in a LEADING group, or put on a name in a LAGGING group  -> +1 ("with rotation")
@@ -35,7 +36,8 @@ import engine as E  # noqa: E402
 REPO = Path(__file__).resolve().parent.parent
 STATE_DIR = REPO / "ledger" / "rotation"
 MAP_PATH = REPO / "data" / "sectors.csv"
-THRESHOLD_PCT = 1.5
+THRESHOLD_PCT = 2.5      # was 1.5 on 12/03; 12/04 gave 14 alerts, Kalani: raise it
+ALERT_EVERY_MIN = 60      # at most one ROTATION message per hour (12/04)
 SCORE_ADJ = 1
 
 SECTORS = {"XLK": "Tech", "XLF": "Financials", "XLE": "Energy", "XLV": "Health care",
@@ -148,10 +150,10 @@ def card_adjust(ticker: str, right: str, active: dict) -> tuple:
         elif st:
             against.append(g)
     if with_ and not against:
-        return SCORE_ADJ, "with rotation (" + ", ".join(f"{g} {'leading' if active[g] == 'lead' else 'lagging'}"
+        return SCORE_ADJ, "with rotation (" + " + ".join(f"{g} {'leading' if active[g] == 'lead' else 'lagging'}"
                                                    for g in with_) + ")"
     if against and not with_:
-        return -SCORE_ADJ, "against rotation (" + ", ".join(
+        return -SCORE_ADJ, "against rotation (" + " + ".join(
             f"{g} {'leading' if active[g] == 'lead' else 'lagging'}" for g in against) + ")"
     return 0, ""
 
@@ -167,39 +169,44 @@ def leaders_line(rel: dict, n: int = 3) -> str:
 
 
 def record(now: datetime, rot: dict) -> str:
-    """Save this read; return a ROTATION Telegram message if the leading/lagging set changed."""
+    """Save this read; return a ROTATION Telegram message, or '' (12/04 rules, Kalani):
+    only NEW leaders/laggards alert (a group going quiet doesn't), and at most one message per
+    ALERT_EVERY_MIN. New ones in between wait and go out together, if they're still moving then."""
     if not rot or not rot.get("rel"):
         return ""
     d = now.date()
     st = load(d)
-    before = st.get("active", {})
-    after = rot["active"]
-    st["last"] = {"at": now.isoformat(), "rel": rot["rel"]}
+    before, after, rel = st.get("active", {}), rot["active"], rot["rel"]
+    st["last"] = {"at": now.isoformat(), "rel": rel}
     st["active"] = after
-    log = st.setdefault("log", [])
+    new = {g: v for g, v in after.items() if before.get(g) != v}
+    ended = [g for g in before if g not in after]
+    if new or ended:
+        st.setdefault("log", []).append({"at": now.isoformat(),
+                                         "lead": [g for g, v in new.items() if v == "lead"],
+                                         "lag": [g for g, v in new.items() if v == "lag"],
+                                         "ended": ended})
+        st["log"] = st["log"][-100:]
+    pending = {g: v for g, v in {**st.get("pending", {}), **new}.items() if after.get(g) == v}
+    last = st.get("last_alert_at")
     msg = ""
-    if after != before:
-        rel = rot["rel"]
-        new_lead = [g for g, v in after.items() if v == "lead" and before.get(g) != "lead"]
-        new_lag = [g for g, v in after.items() if v == "lag" and before.get(g) != "lag"]
-        ended = [g for g in before if g not in after]
-        log.append({"at": now.isoformat(), "lead": new_lead, "lag": new_lag, "ended": ended})
+    if pending and (not last or (now - datetime.fromisoformat(last)).total_seconds() >= ALERT_EVERY_MIN * 60):
+        lead = [g for g, v in pending.items() if v == "lead"]
+        lag = [g for g, v in pending.items() if v == "lag"]
         lines = [f"<b>ROTATION</b> · {E._dt(now)} HST"]
-        if new_lead:
-            lines.append("<b>Into:</b> " + " · ".join(f"{E._h(name(g))} {rel[g]:+.1f}" for g in new_lead))
-        if new_lag:
-            lines.append("<b>Out of:</b> " + " · ".join(f"{E._h(name(g))} {rel[g]:+.1f}" for g in new_lag))
-        if ended:
-            lines.append("No longer moving: " + " · ".join(
-                f"{E._h(name(g))} {rel[g]:+.1f}" if g in rel else E._h(name(g)) for g in ended))
-        still = [g for g in after if g not in new_lead + new_lag]
+        if lead:
+            lines.append("<b>Into:</b> " + " · ".join(f"{E._h(name(g))} {rel[g]:+.1f}" for g in lead))
+        if lag:
+            lines.append("<b>Out of:</b> " + " · ".join(f"{E._h(name(g))} {rel[g]:+.1f}" for g in lag))
+        still = [g for g in after if g not in pending]
         if still:
             lines.append("Still: " + " · ".join(
                 f"{E._h(g)} {'leading' if after[g] == 'lead' else 'lagging'}" for g in still))
-        lines.append(f"<i>vs SPY, held 2 reads (±{THRESHOLD_PCT:g}). Cards with the rotation +1, "
-                     f"against it −1.</i>")
-        msg = "\n".join(lines) if (new_lead or new_lag or ended) else ""
-    st["log"] = log[-100:]
+        lines.append(f"<i>vs SPY, ±{THRESHOLD_PCT:g} held 2 reads · max 1 alert/hour. "
+                     f"Cards with the rotation +1, against it −1.</i>")
+        msg = "\n".join(lines)
+        pending, st["last_alert_at"] = {}, now.isoformat()
+    st["pending"] = pending
     STATE_DIR.mkdir(parents=True, exist_ok=True)
     _path(d).write_text(json.dumps(st, indent=1))
     return msg
