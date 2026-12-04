@@ -1,1 +1,15 @@
-{}
+{
+ "2026-12-04_rescan_JPM_PUT_2026-12-04_317.5": {
+  "high": null,
+  "low": null,
+  "last": 0.5,
+  "last_time": "2026-12-04T16:47:14.699000+00:00",
+  "source": "schwab quote (mark)",
+  "underlying": 318.865,
+  "pnl_pct": -2.0,
+  "as_of": "2026-12-04T06:42:35.141684-10:00"
+ },
+ "_errors": {
+  "2026-12-04_rescan_JPM_PUT_2026-12-04_317.5": "bars returned but none after lock (40 rows)"
+ }
+}
