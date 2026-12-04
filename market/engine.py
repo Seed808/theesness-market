@@ -1792,7 +1792,17 @@ def day_flags(session: Session, rules: dict) -> list:
                  f"institutional {session.at(INSTITUTIONAL_WINDOW_MIN[0]).strftime('%I:%M')}–"
                  f"{session.at(INSTITUTIONAL_WINDOW_MIN[1]).strftime('%I:%M %p')} HST")
     flags.append("No damaged contracts overnight. No earnings holds overnight.")
+    flags.append(f"No new cards from {no_new_cards_from(session).strftime('%I:%M %p').lstrip('0')} HST "
+                 f"(last 2 hours before the close)")
     return flags
+
+
+NO_NEW_CARDS_BEFORE_CLOSE_MIN = 120
+
+
+def no_new_cards_from(session: Session) -> datetime:
+    """Last 2 hours before the close: no new cards (12/03). Early-close days count from their close."""
+    return session.close_hst - timedelta(minutes=NO_NEW_CARDS_BEFORE_CLOSE_MIN)
 
 
 def read_bias(ov: Overrides) -> tuple:
@@ -1838,8 +1848,12 @@ def scan(mode: str, session: Session, ov: Overrides, now: Optional[datetime] = N
         _record_movers(mm, now)
 
     # --- Scan ---
+    # No new cards in the last 2 hours before the close (Kalani 12/03, from the 12/03 split of 447
+    # graded cards: cards called in the last 2 hours went 1 win in 21, avg -28.7%). The read still
+    # runs for bias, CHOP (needs SPY/QQQ technicals) and rotation, and open cards keep grading.
+    late = mode != "premarket" and now >= no_new_cards_from(session)
     ideas, skipped, raw = [], [], {}
-    for sym in load_watchlist():
+    for sym in (["SPY", "QQQ"] if late else load_watchlist()):
         if sym in INDICATOR_ONLY or sym in SHARES_ONLY:
             continue
         tech = fetch_technicals(sym, session, mode)
@@ -1847,6 +1861,10 @@ def scan(mode: str, session: Session, ov: Overrides, now: Optional[datetime] = N
             tech.last, tech.last_time = ov.quotes[sym]["last"], None   # shown as "ToS"
         if tech.last is None:
             skipped.append(f"{sym}: no data"); continue
+        if late:
+            raw[sym] = {"tech": {k: (v.isoformat() if isinstance(v, (datetime, date)) else v)
+                                 for k, v in asdict(tech).items()}}
+            continue
 
         sides = [bias.favored] if bias.favored else ["C", "P"]
         pchain = None
