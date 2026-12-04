@@ -19,7 +19,12 @@
    "at": "2026-12-04T05:02:34.902020-10:00"
   }
  },
- "pending": null,
+ "pending": {
+  "regime": "MIXED",
+  "clean": false,
+  "why": "ES red (-1.11%), NQ red (-2.47%), YM flat (+0.01%); No ES/YM rule matched \u2192 no favored side, no A+",
+  "at": "2026-12-04T05:12:36.780280-10:00"
+ },
  "history": [
   {
    "regime": "ROTATION",
@@ -32,7 +37,7 @@
  "last_reading": {
   "regime": "MIXED",
   "clean": false,
-  "why": "ES red (-1.02%), NQ red (-2.22%), YM flat (+0.01%); No ES/YM rule matched \u2192 no favored side, no A+",
-  "at": "2026-12-04T05:02:34.902020-10:00"
+  "why": "ES red (-1.11%), NQ red (-2.47%), YM flat (+0.01%); No ES/YM rule matched \u2192 no favored side, no A+",
+  "at": "2026-12-04T05:12:36.780280-10:00"
  }
 }
