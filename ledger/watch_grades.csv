@@ -2879,3 +2879,4 @@ id,target,graded_at,result,exit_premium,pnl_pct,hit_at,method
 2026-12-04_watch-premarket_APLD_PUT_2026-12-04_15,T2,2026-12-04T05:32:33.334541-10:00,WIN,0.6,50.0,2026-12-04T05:25:00-10:00,TARGET (gapped through) · schwab 1m
 2026-12-04_watch-premarket_CRWV_PUT_2026-12-04_49,TRAIL,2026-12-04T05:42:34.530170-10:00,WIN,1.71,12.5,2026-12-04T05:36:00-10:00,TRAILING STOP (gapped through) · schwab 1m
 2026-12-04_watch-premarket_IREN_PUT_2026-12-04_15,T2,2026-12-04T05:42:34.530170-10:00,WIN,0.97,51.6,2026-12-04T05:33:00-10:00,TARGET (gapped through) · schwab 1m
+2026-12-04_watch-premarket_CRWV_PUT_2026-12-04_49,T2,2026-12-04T05:52:36.423336-10:00,LOSS,1.2,-21.1,2026-12-04T05:44:00-10:00,STOP (gapped through) · schwab 1m
