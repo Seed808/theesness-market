@@ -4,9 +4,9 @@
  "expired_notice_at": "2026-11-20T02:02:31.139207-10:00",
  "login_at": "2026-12-04T05:24:43.691586+00:00",
  "expires_at": "2026-12-11T05:24:43.691586+00:00",
- "last_ok": "2026-12-04T15:02:35.625309+00:00",
+ "last_ok": "2026-12-04T15:32:34.073936+00:00",
  "last_error": null,
- "hours_left": 158.0,
+ "hours_left": 157.9,
  "futures_probe": {
   "/ESZ26": {
    "answered": true,
@@ -40,16 +40,16 @@
    ],
    "values": {
     "closePrice": 7415.5,
-    "lastPrice": 7331.75,
-    "netChange": -83.75,
-    "futurePercentChange": -1.12939114,
+    "lastPrice": 7324.75,
+    "netChange": -90.75,
+    "futurePercentChange": -1.22378801,
     "settleTime": 1796343160680,
-    "tradeTime": 1796397754648
+    "tradeTime": 1796398354092
    },
    "check": {
     "netChange_diff": 0.0,
-    "my_pct": -1.1294,
-    "schwab_pct": -1.12939114,
+    "my_pct": -1.2238,
+    "schwab_pct": -1.22378801,
     "pct_diff": 0.0
    },
    "used": true
@@ -92,16 +92,16 @@
    ],
    "values": {
     "closePrice": 27656.5,
-    "lastPrice": 26980.0,
-    "netChange": -676.5,
-    "futurePercentChange": -2.44607958,
+    "lastPrice": 26952.0,
+    "netChange": -704.5,
+    "futurePercentChange": -2.54732161,
     "settleTime": 1796397734584,
-    "tradeTime": 1796397752085
+    "tradeTime": 1796398351074
    },
    "check": {
     "netChange_diff": 0.0,
-    "my_pct": -2.4461,
-    "schwab_pct": -2.44607958,
+    "my_pct": -2.5473,
+    "schwab_pct": -2.54732161,
     "pct_diff": 0.0
    },
    "used": true
@@ -144,16 +144,16 @@
    ],
    "values": {
     "closePrice": 51238.0,
-    "lastPrice": 51246.0,
-    "netChange": 8.0,
-    "futurePercentChange": 0.01561341,
+    "lastPrice": 51226.0,
+    "netChange": -12.0,
+    "futurePercentChange": -0.02342012,
     "settleTime": 1796397717184,
-    "tradeTime": 1796397754395
+    "tradeTime": 1796398354093
    },
    "check": {
     "netChange_diff": 0.0,
-    "my_pct": 0.0156,
-    "schwab_pct": 0.01561341,
+    "my_pct": -0.0234,
+    "schwab_pct": -0.02342012,
     "pct_diff": 0.0
    },
    "used": true
