@@ -1418,9 +1418,12 @@ def evaluate(sym: str, right: str, bias: Bias, tech: Technicals, opt: Optional[O
     strong_liq = opt.oi >= STRONG_OI and opt.spread_pct <= TIGHT_SPREAD_PCT
     score = 5
     reasons = [f"{bias.regime}"]
-    if clean:
-        score += 1; reasons.append("bias clean")
-    elif not favored_side:
+    # +1 for the favored side, clean or not (12/03, Kalani OK'd: since 11/13 favored-not-clean cards
+    # did as well as clean ones — 62% vs 56% full-trade wins, median +9.7% vs +2.9% — while cards
+    # against / with no favored side did clearly worse: 43%, median -20%). "Clean" still matters for A+.
+    if favored_side:
+        score += 1; reasons.append("bias clean" if clean else "favored side")
+    else:
         score -= 1; reasons.append("against/no favored side")
     if aligned:
         score += 1; reasons.append("trend aligned")
@@ -1593,7 +1596,7 @@ def _day(d) -> str:
 # Flags that are the same for every card that day are said once in the report header.
 DAY_FLAG_PREFIXES = ("0DTE only", "amateur hour", "FOMC:")
 # Reasons that only say something is missing; the score already reflects them.
-EMPTY_REASONS = ("bias clean", "no volume confirmation", "no catalyst found", "catalyst: ETF")
+EMPTY_REASONS = ("bias clean", "favored side", "no volume confirmation", "no catalyst found", "catalyst: ETF")
 TRAIL_NOTE = "Stops: −20% until T1, then trail 15% below the high (never below entry, no cap)."
 PRE_NOTE = "Pre-market: premium = last close (options not trading yet). Every card needs the first 5-min candle; entry/target/stop set at the open."
 
