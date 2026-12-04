@@ -1,1 +1,52 @@
-{}
+{
+ "2026-12-04_confirm_AMD_PUT_2026-12-04_447.5": {
+  "last": 6.67,
+  "last_time": "2026-12-04T15:07:11.483000+00:00",
+  "high": 7.8,
+  "low": 5.25,
+  "source": "schwab quote (mark)",
+  "underlying": 445.7699,
+  "pnl_pct": 21.9,
+  "as_of": "2026-12-04T05:02:34.902020-10:00"
+ },
+ "2026-12-04_confirm_CRWV_PUT_2026-12-04_47.5": {
+  "last": 0.72,
+  "last_time": "2026-12-04T15:07:12.700000+00:00",
+  "high": 0.87,
+  "low": 0.65,
+  "source": "schwab quote (mark)",
+  "underlying": 47.885,
+  "pnl_pct": 4.3,
+  "as_of": "2026-12-04T05:02:34.902020-10:00"
+ },
+ "2026-12-04_confirm_INTC_PUT_2026-12-04_58": {
+  "last": 0.63,
+  "last_time": "2026-12-04T15:07:13.799000+00:00",
+  "high": 0.72,
+  "low": 0.45,
+  "source": "schwab quote (mark)",
+  "underlying": 58.19,
+  "pnl_pct": 34.0,
+  "as_of": "2026-12-04T05:02:34.902020-10:00"
+ },
+ "2026-12-04_confirm_IREN_PUT_2026-12-04_14": {
+  "last": 0.17,
+  "last_time": "2026-12-04T15:07:14.144000+00:00",
+  "high": 0.18,
+  "low": 0.12,
+  "source": "schwab quote (mark)",
+  "underlying": 14.3901,
+  "pnl_pct": 13.3,
+  "as_of": "2026-12-04T05:02:34.902020-10:00"
+ },
+ "2026-12-04_confirm_MRVL_PUT_2026-12-04_150": {
+  "last": 2.2,
+  "last_time": "2026-12-04T15:07:15.903000+00:00",
+  "high": 2.35,
+  "low": 1.6,
+  "source": "schwab quote (mark)",
+  "underlying": 149.5728,
+  "pnl_pct": 22.9,
+  "as_of": "2026-12-04T05:02:34.902020-10:00"
+ }
+}

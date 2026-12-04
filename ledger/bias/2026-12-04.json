@@ -11,6 +11,12 @@
    "clean": true,
    "favored": "P",
    "at": "2026-12-04T04:45:00.018847-10:00"
+  },
+  "confirm": {
+   "regime": "MIXED",
+   "clean": false,
+   "favored": null,
+   "at": "2026-12-04T05:02:34.902020-10:00"
   }
  },
  "pending": null,
@@ -24,9 +30,9 @@
   }
  ],
  "last_reading": {
-  "regime": "ROTATION",
-  "clean": true,
-  "why": "ES red (-0.50%), NQ red (-1.73%), YM green (+0.42%); YM green + NQ/ES red \u2192 rotation; puts may fade midday",
-  "at": "2026-12-04T04:12:36.261971-10:00"
+  "regime": "MIXED",
+  "clean": false,
+  "why": "ES red (-1.02%), NQ red (-2.22%), YM flat (+0.01%); No ES/YM rule matched \u2192 no favored side, no A+",
+  "at": "2026-12-04T05:02:34.902020-10:00"
  }
 }
