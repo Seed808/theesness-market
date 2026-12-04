@@ -12,6 +12,12 @@ Every confirmation read and re-scan:
   A different reading becomes the day's bias only after it shows up on two reads in a row
   (~20 minutes), so one spike can't flip it back and forth.
 History is kept in ledger/bias/<date>.json; every change goes to Telegram.
+
+Opening checkpoints (added 2026-12-03, Kalani: "a pre-market bias before the bell, a market bias
+15 minutes after the bell, and a market bias 30 minutes after the bell ... everyday"):
+  pre-market read (4:12am HST winter) · bell +15 (4:45, bias only, Telegram every day) ·
+  bell +30 = the confirmation read (5:02). Saved under "checks"; shown as a trail on the
+  confirmation report, the 4:45 message and the board. Display only: no rule uses them.
 """
 from __future__ import annotations
 
@@ -54,9 +60,50 @@ def chop_reading(raw: dict) -> tuple:
     return ok, "; ".join(parts)
 
 
+CHECKS = (("premarket", "pre-market"), ("open15", "bell +15"), ("confirm", "bell +30"))
+
+
+def checkpoint(key: str, bias, now: datetime) -> dict:
+    """Save one opening checkpoint (first one of each kind per day wins)."""
+    st = load(now.date())
+    checks = st.setdefault("checks", {})
+    if key not in checks:
+        checks[key] = {"regime": bias.regime, "clean": bias.clean, "favored": bias.favored,
+                       "at": now.isoformat()}
+        BIAS_DIR.mkdir(parents=True, exist_ok=True)
+        _path(now.date()).write_text(json.dumps(st, indent=1))
+    return checks[key]
+
+
+def trail(d, extra: tuple = None) -> list:
+    """[(time, regime, key)] for the day's checkpoints, in order. extra=(key, bias, now) adds one
+    that isn't saved yet (the confirmation report is sent before its checkpoint is written)."""
+    checks = dict(load(d).get("checks", {}))
+    if extra and extra[0] not in checks:
+        checks[extra[0]] = {"regime": extra[1].regime, "at": extra[2].isoformat()}
+    return [(E._short_t(datetime.fromisoformat(checks[k]["at"])), checks[k]["regime"], k)
+            for k, _ in CHECKS if k in checks]
+
+
+def trail_text(d, extra: tuple = None) -> str:
+    t = trail(d, extra)
+    return " · ".join(f"{hm} {reg}" for hm, reg, _ in t)
+
+
+def change_note(d, key: str, regime: str) -> str:
+    """'BEAR → MIXED (changed since 4:12)' or 'BEAR (same as 4:12)' vs the previous checkpoint."""
+    prev = [x for x in trail(d) if x[2] != key]
+    if not prev:
+        return regime
+    hm, reg, _ = prev[-1]
+    return f"{reg} → {regime} (changed since {hm})" if reg != regime else f"{regime} (same as {hm})"
+
+
 def update(r: E.ScanResult, mode: str, now: datetime) -> str:
     """Record this read. Returns a Telegram message if the day's bias changed, else ""."""
     d = now.date()
+    if mode in ("premarket", "confirm"):
+        checkpoint(mode, r.bias, now)
     st = load(d)
     hist = st.get("history", [])
     is_chop, why_chop = chop_reading(r.raw or {})
@@ -69,7 +116,8 @@ def update(r: E.ScanResult, mode: str, now: datetime) -> str:
     if mode == "confirm" or not hist:
         if not hist:
             hist.append({**reading, "regime": b.regime, "clean": b.clean,
-                         "why": "; ".join(b.notes[:2]), "source": "confirmation read"})
+                         "why": "; ".join(b.notes[:2]),
+                         "source": "pre-market read" if mode == "premarket" else "confirmation read"})
         st["pending"] = None
     else:
         cur = hist[-1]

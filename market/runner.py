@@ -31,9 +31,11 @@ import csv
 import gzip
 import json
 import sys
+import time
 from dataclasses import asdict
 from datetime import date, datetime, timedelta
 from pathlib import Path
+from types import SimpleNamespace
 from typing import Optional
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -623,6 +625,43 @@ def open_update(session: E.Session, now: datetime) -> Optional[dict]:
 
 
 # --------------------------------------------------------------------------------------------
+# Bias 15 minutes after the bell (2026-12-03, Kalani: pre-market bias before the bell, a market
+# bias 15 min after the bell and 30 min after, every day). Bias only: no cards, amateur hour
+# rule unchanged. The run that starts a few minutes early (cron-job.org's 4:42) waits until
+# exactly 4:45; if that run was missed, the next one before the confirmation read sends it late.
+# --------------------------------------------------------------------------------------------
+
+OPEN15_MIN = 15
+OPEN15_EARLY_WAIT_MIN = 6       # a run starting up to this many minutes early waits for 4:45
+
+
+def open15_bias(session: E.Session, now: datetime) -> Optional[str]:
+    import biaswatch
+    due, end = session.at(OPEN15_MIN), session.at(CONFIRM_DUE[0])
+    if not (due - timedelta(minutes=OPEN15_EARLY_WAIT_MIN) <= now < end):
+        return None
+    if "open15" in biaswatch.load(session.trade_date).get("checks", {}):
+        return None
+    if now < due:
+        wait = (due - now).total_seconds()
+        print(f"waiting {wait:.0f}s for the bell +15 bias read")
+        time.sleep(wait)
+        now = E.now_hst()
+    q, b = E.read_bias(overrides_for(session.trade_date))
+    d = session.trade_date
+    head = biaswatch.change_note(d, "open15", b.regime)
+    biaswatch.checkpoint("open15", b, now)
+    body = E.tg_bias(SimpleNamespace(bias=b, quotes=q)).split("\n", 1)[1]
+    msg = (f"<b>BELL +15 BIAS</b> · {E._dt(now)} HST\n<b>{E._h(head)}</b> · "
+           f"{ {'P': 'puts favored', 'C': 'calls favored'}.get(b.favored, 'no favored side') } · "
+           f"{'clean' if b.clean else 'not clean'}\n{body}\n"
+           f"Trail: {E._h(biaswatch.trail_text(d))}\n"
+           f"<i>Amateur hour until {E._short_t(session.at(E.AMATEUR_HOUR_MIN))} — no new cards yet.</i>")
+    E.send_telegram(msg, html=True)
+    return msg
+
+
+# --------------------------------------------------------------------------------------------
 # Thursday reassess (Kalani's rule: reassess all open contracts 1 hour before Thursday's close).
 # Until 11/16 this was only a line in the day flags; now it's an actual Telegram message, sent
 # once, listing every open card at live prices so the hold-into-Friday decision gets made.
@@ -743,8 +782,17 @@ def announce(snap: dict, r: E.ScanResult, now: datetime, pre_block: str = "") ->
         except Exception as e:  # noqa: BLE001
             print(f"[warn] marks: {type(e).__name__}: {e}", file=sys.stderr)
         ob = open_block(now)
+        trail = ""
+        if r.mode == "confirm":                   # bell +30 bias vs the 4:12 / 4:45 reads (12/03)
+            try:
+                import biaswatch
+                d = r.session.trade_date
+                trail = (f"<b>Bell +30: {E._h(biaswatch.change_note(d, 'confirm', r.bias.regime))}</b>\n"
+                         f"Trail: {E._h(biaswatch.trail_text(d, ('confirm', r.bias, now)))}")
+            except Exception as e:  # noqa: BLE001
+                print(f"[warn] bias trail: {type(e).__name__}: {e}", file=sys.stderr)
         extra = [x for x in (pre_block, ob) if x]
-        E.send_telegram(E.tg_report(r, ideas, extra=extra or None), html=True)
+        E.send_telegram(E.tg_report(r, ideas, extra=extra or None, bias_note=trail), html=True)
     for i in ideas:
         if i.a_plus:
             day = " · <b>0DTE only, no overnight</b>" if "0DTE only" in i.flags else ""
@@ -778,6 +826,11 @@ def main() -> int:
             open_update(session, now)
         except Exception as e:  # noqa: BLE001
             print(f"[warn] open update: {type(e).__name__}: {e}", file=sys.stderr)
+        try:
+            if open15_bias(session, now):
+                now = E.now_hst()                 # the read may have waited for 4:45
+        except Exception as e:  # noqa: BLE001
+            print(f"[warn] bell +15 bias: {type(e).__name__}: {e}", file=sys.stderr)
         try:
             thursday_reassess(session, now)
         except Exception as e:  # noqa: BLE001

@@ -1667,7 +1667,7 @@ def tg_bias(r: "ScanResult") -> str:
 
 
 def tg_report(r: "ScanResult", cards: Optional[list] = None, prefix: str = "",
-              extra: Optional[list] = None) -> str:
+              extra: Optional[list] = None, bias_note: str = "") -> str:
     s = r.session
     cards = r.top if cards is None else cards
     title = {"premarket": "PRE-MARKET", "confirm": "CONFIRMATION", "rescan": "RE-SCAN"}.get(r.mode, r.mode.upper())
@@ -1675,7 +1675,7 @@ def tg_report(r: "ScanResult", cards: Optional[list] = None, prefix: str = "",
              + f"<b>{title}</b> · {r.ran_at.strftime('%a %-m/%-d')} {_short_t(r.ran_at)} HST\n"
              f"Open {_short_t(s.open_hst)} · Close {_short_t(s.close_hst)} HST"
              + (" (early close)" if s.early_close else ""),
-             tg_bias(r)]
+             tg_bias(r) + (f"\n{bias_note}" if bias_note else "")]
     flags = [f for f in r.flags if not f.startswith(("Amateur hour", "No damaged"))]
     if r.ran_at < s.at(AMATEUR_HOUR_MIN):
         flags.append(f"Amateur hour until {s.at(AMATEUR_HOUR_MIN).strftime('%I:%M %p').lstrip('0')}")
@@ -1774,12 +1774,9 @@ def day_flags(session: Session, rules: dict) -> list:
     return flags
 
 
-def scan(mode: str, session: Session, ov: Overrides, now: Optional[datetime] = None) -> ScanResult:
-    """Fetch data, apply every rule, return all passing ideas. No sending, no writing."""
-    now = now or now_hst()
-    rules = day_rules(session.trade_date)
-
-    # --- Bias inputs ---
+def read_bias(ov: Overrides) -> tuple:
+    """The six bias prices (ES, NQ, YM, VIX, SPY, QQQ) and your ES/YM rules applied to them.
+    Used by every scan and by the bias-only read 15 minutes after the bell (2026-12-03)."""
     if PROVIDER is not None:
         try:
             PROVIDER.prefetch_quotes(list(FUTURES) + ["VIX", "SPY", "QQQ"])
@@ -1789,7 +1786,16 @@ def scan(mode: str, session: Session, ov: Overrides, now: Optional[datetime] = N
     q["VIX"] = apply_quote_override(fetch_quote("VIX", VIX_SYMBOL), ov, "VIX")
     q["SPY"] = apply_quote_override(fetch_quote("SPY"), ov, "SPY")
     q["QQQ"] = apply_quote_override(fetch_quote("QQQ"), ov, "QQQ")
-    bias = compute_bias(q["ES"], q["NQ"], q["YM"], q["VIX"], q["SPY"], q["QQQ"])
+    return q, compute_bias(q["ES"], q["NQ"], q["YM"], q["VIX"], q["SPY"], q["QQQ"])
+
+
+def scan(mode: str, session: Session, ov: Overrides, now: Optional[datetime] = None) -> ScanResult:
+    """Fetch data, apply every rule, return all passing ideas. No sending, no writing."""
+    now = now or now_hst()
+    rules = day_rules(session.trade_date)
+
+    # --- Bias inputs ---
+    q, bias = read_bias(ov)
 
     # --- Schwab Market Movers (2026-11-10): top-10 gainers / losers / most active per index ---
     mm = {}
