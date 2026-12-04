@@ -1,0 +1,26 @@
+{
+ "checks": {
+  "premarket": {
+   "regime": "ROTATION",
+   "clean": true,
+   "favored": "P",
+   "at": "2026-12-04T04:12:36.261971-10:00"
+  }
+ },
+ "pending": null,
+ "history": [
+  {
+   "regime": "ROTATION",
+   "clean": true,
+   "why": "ES red (-0.50%), NQ red (-1.73%), YM green (+0.42%); YM green + NQ/ES red \u2192 rotation; puts may fade midday",
+   "at": "2026-12-04T04:12:36.261971-10:00",
+   "source": "pre-market read"
+  }
+ ],
+ "last_reading": {
+  "regime": "ROTATION",
+  "clean": true,
+  "why": "ES red (-0.50%), NQ red (-1.73%), YM green (+0.42%); YM green + NQ/ES red \u2192 rotation; puts may fade midday",
+  "at": "2026-12-04T04:12:36.261971-10:00"
+ }
+}
