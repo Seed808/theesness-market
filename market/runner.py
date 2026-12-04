@@ -154,6 +154,7 @@ def snapshot(r: E.ScanResult, cards: list, test: bool = False) -> dict:
         "cards": [public_card(i, d, r.mode, locked_at) for i in cards],
         "passing": len(r.ideas), "rejected": len(r.skipped),
         "rejections": r.skipped,          # all of them (was first 80, none on re-scans, until 11/06)
+        "rotation": r.rotation,           # sector/theme vs SPY (12/03)
     }
 
 
@@ -649,15 +650,25 @@ def open15_bias(session: E.Session, now: datetime) -> Optional[str]:
         now = E.now_hst()
     q, b = E.read_bias(overrides_for(session.trade_date))
     d = session.trade_date
+    rot, rmsg = {}, ""
+    try:                                          # sector rotation rides on this read too (12/03)
+        import rotation
+        rot = rotation.reading(d, q["SPY"])
+        rmsg = rotation.record(now, rot)
+    except Exception as e:  # noqa: BLE001
+        print(f"[warn] rotation: {type(e).__name__}: {e}", file=sys.stderr)
     head = biaswatch.change_note(d, "open15", b.regime)
     biaswatch.checkpoint("open15", b, now)
-    body = E.tg_bias(SimpleNamespace(bias=b, quotes=q)).split("\n", 1)[1]
+    body = (E.tg_bias(SimpleNamespace(bias=b, quotes=q))
+            + E._rot_line(SimpleNamespace(rotation=rot))).split("\n", 1)[1]
     msg = (f"<b>BELL +15 BIAS</b> · {E._dt(now)} HST\n<b>{E._h(head)}</b> · "
            f"{ {'P': 'puts favored', 'C': 'calls favored'}.get(b.favored, 'no favored side') } · "
            f"{'clean' if b.clean else 'not clean'}\n{body}\n"
            f"Trail: {E._h(biaswatch.trail_text(d))}\n"
            f"<i>Amateur hour until {E._short_t(session.at(E.AMATEUR_HOUR_MIN))} — no new cards yet.</i>")
     E.send_telegram(msg, html=True)
+    if rmsg:
+        E.send_telegram(rmsg, html=True)
     return msg
 
 
@@ -850,6 +861,13 @@ def main() -> int:
             except Exception as e:  # noqa: BLE001
                 print(f"[warn] watch: {type(e).__name__}: {e}", file=sys.stderr)
             announce(snap, r, now, pre_block)
+            try:                                  # sector rotation alert (12/03), all day
+                import rotation
+                rmsg = rotation.record(now, r.rotation)
+                if rmsg:
+                    E.send_telegram(rmsg, html=True)
+            except Exception as e:  # noqa: BLE001
+                print(f"[warn] rotation: {type(e).__name__}: {e}", file=sys.stderr)
             try:                                  # intraday bias tracker (display + alert only)
                 import biaswatch
                 bmsg = biaswatch.update(r, mode, now)

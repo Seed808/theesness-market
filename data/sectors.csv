@@ -1,0 +1,70 @@
+# Which sector / theme ETF each watchlist name belongs to (rotation scoring, added 2026-12-03).
+# Edit freely: ticker,sector ETF,theme ETFs (separate several with ;). Blank = not mapped.
+# Sector ETFs: XLK tech · XLF financials · XLE energy · XLV health care · XLY consumer discretionary ·
+#   XLP staples · XLI industrials · XLB materials · XLU utilities · XLRE real estate · XLC communications
+# Theme ETFs: CIBR cybersecurity · SMH semis · IGV software · QTUM quantum · XBI biotech ·
+#   KRE regional banks · ITB homebuilders · GDX gold miners · IBIT bitcoin
+# Index ETFs (SPY, QQQ, IWM, DIA, SPX, TQQQ, TNA), VIX/UVXY, GLD, SLV and TLT are left out on purpose.
+# Not mapped because I couldn't confirm the company: ANT. RR trades shares only.
+# Best-fit sector, worth checking: APLD, CIFR, IREN, MARA, CRWV, SMCI (crypto miners / AI cloud), ASTS, OKLO, SPCX.
+# Names the system adds itself (watchlist_auto.txt) aren't mapped until added here: no rotation effect.
+ticker,sector,themes
+SMH,XLK,SMH
+SOXL,XLK,SMH
+XLF,XLF,
+XLE,XLE,
+IBIT,,IBIT
+AAPL,XLK,
+AMAT,XLK,SMH
+AMD,XLK,SMH
+AMZN,XLY,
+APLD,XLK,
+APP,XLK,IGV
+ASTS,XLC,
+AVGO,XLK,SMH
+BA,XLI,
+BABA,XLY,
+BAC,XLF,
+BILI,XLC,
+CIFR,XLK,IBIT
+COIN,XLF,IBIT
+CRM,XLK,IGV
+CRWV,XLK,
+CVNA,XLY,
+DKNG,XLY,
+GOOGL,XLC,
+HOOD,XLF,IBIT
+INTC,XLK,SMH
+IONQ,XLK,QTUM
+IREN,XLK,IBIT
+JPM,XLF,
+LRCX,XLK,SMH
+MARA,XLK,IBIT
+META,XLC,
+MSFT,XLK,IGV
+MSTR,XLK,IBIT
+MU,XLK,SMH
+NFLX,XLC,
+NVDA,XLK,SMH
+OKLO,XLU,
+ORCL,XLK,IGV
+PLTR,XLK,IGV
+PLUG,XLI,
+PYPL,XLF,
+QCOM,XLK,SMH
+RGTI,XLK,QTUM
+RKLB,XLI,
+SHOP,XLK,IGV
+SMCI,XLK,
+SOFI,XLF,
+TSLA,XLY,
+TSM,XLK,SMH
+UBER,XLI,
+WMT,XLP,
+XOM,XLE,
+BE,XLI,
+F,XLY,
+MRVL,XLK,SMH
+NKE,XLY,
+SNDK,XLK,SMH
+SPCX,XLI,

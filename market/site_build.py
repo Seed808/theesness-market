@@ -238,10 +238,18 @@ def bias_panel(s: dict) -> str:
         d = date.fromisoformat(s["trade_date"])
         if s["mode"] in ("confirm", "rescan"):
             hist = biaswatch.load(d).get("history", [])
+        rot = s.get("rotation") or {}         # sector rotation vs SPY, 12/03
+        if rot.get("rel"):
+            import rotation
+            ll = rotation.leaders_line(rot["rel"])
+            act = rot.get("active") or {}
+            trail += (f'<div class="eyebrow" style="margin-top:6px">Sectors vs SPY</div><div>{e(ll)}</div>'
+                      + (f'<div>Rotation: <b>' + e(" · ".join(f"{rotation.name(g)} {'leading' if v == 'lead' else 'lagging'}"
+                                                          for g, v in act.items())) + '</b></div>' if act else ""))
         t = biaswatch.trail(d)                # opening checkpoints, 12/03: pre-market · +15 · +30
         if len(t) > 1:
             trail = ('<div class="eyebrow" style="margin-top:6px">Opening bias</div><div>'
-                     + " · ".join(f'{e(hm)} <b>{e(reg)}</b>' for hm, reg, _ in t) + '</div>')
+                     + " · ".join(f'{e(hm)} <b>{e(reg)}</b>' for hm, reg, _ in t) + '</div>') + trail
     except Exception:  # noqa: BLE001
         hist, trail = [], ""
     if len(hist) > 1:                         # the day's bias changed: newest big, earlier ones small

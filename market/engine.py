@@ -1372,7 +1372,7 @@ def earnings_check(sym: str, earn: Optional[date], expiry: date, today: date,
 
 def evaluate(sym: str, right: str, bias: Bias, tech: Technicals, opt: Optional[OptionQuote],
              expiry_flag: str, earn_result: tuple, rules: dict, mode: str,
-             now: datetime, session: Session) -> tuple:
+             now: datetime, session: Session, rot_adj: tuple = (0, "")) -> tuple:
     """Returns (Idea or None, list_of_reject_reasons). Pure function."""
     rejects = []
     if right == "P" and bias.puts_blocked:
@@ -1442,6 +1442,9 @@ def evaluate(sym: str, right: str, bias: Bias, tech: Technicals, opt: Optional[O
         score -= 2; reasons.append(f"against daily {tech.daily_trend}trend ({tech.daily_note})")
     if bias.regime == "ROTATION" and right == "P":
         reasons.append("exit before midday fade")
+    # Sector rotation (2026-12-03): +1 with a leading/lagging group, -1 against (market/rotation.py).
+    if rot_adj and rot_adj[0]:
+        score += rot_adj[0]; reasons.append(rot_adj[1])
     # Caps (2026-11-10): no volume confirmation -> max 7; no catalyst found -> max 8.
     cap = 10
     if not vol_ok:
@@ -1666,6 +1669,23 @@ def tg_bias(r: "ScanResult") -> str:
             f"{_h(rule)}" + (f"\n{' · '.join(miss)}" if miss and not b.clean else ""))
 
 
+def _rot_line(r) -> str:
+    """Leaders / laggards vs SPY + what's confirmed leading or lagging (12/03)."""
+    rot = getattr(r, "rotation", None) or {}
+    if not rot.get("rel"):
+        return ""
+    try:
+        import rotation as _ROT
+    except Exception:  # noqa: BLE001
+        return ""
+    line = _ROT.leaders_line(rot["rel"])
+    act = rot.get("active") or {}
+    if act:
+        line += "\nRotation: " + " · ".join(f"{g} {'leading' if v == 'lead' else 'lagging'}"
+                                            for g, v in sorted(act.items(), key=lambda kv: kv[1]))
+    return f"\n{_h(line)}" if line else ""
+
+
 def tg_report(r: "ScanResult", cards: Optional[list] = None, prefix: str = "",
               extra: Optional[list] = None, bias_note: str = "") -> str:
     s = r.session
@@ -1675,7 +1695,7 @@ def tg_report(r: "ScanResult", cards: Optional[list] = None, prefix: str = "",
              + f"<b>{title}</b> · {r.ran_at.strftime('%a %-m/%-d')} {_short_t(r.ran_at)} HST\n"
              f"Open {_short_t(s.open_hst)} · Close {_short_t(s.close_hst)} HST"
              + (" (early close)" if s.early_close else ""),
-             tg_bias(r) + (f"\n{bias_note}" if bias_note else "")]
+             tg_bias(r) + (f"\n{bias_note}" if bias_note else "") + _rot_line(r)]
     flags = [f for f in r.flags if not f.startswith(("Amateur hour", "No damaged"))]
     if r.ran_at < s.at(AMATEUR_HOUR_MIN):
         flags.append(f"Amateur hour until {s.at(AMATEUR_HOUR_MIN).strftime('%I:%M %p').lstrip('0')}")
@@ -1751,6 +1771,7 @@ class ScanResult:
     quotes: dict         # name -> Quote, for the report
     headlines: list
     raw: dict = field(default_factory=dict)   # per-ticker inputs, saved for backtesting
+    rotation: dict = field(default_factory=dict)   # sector/theme vs SPY (12/03): {"rel", "active"}
 
     @property
     def top(self) -> list:
@@ -1796,6 +1817,15 @@ def scan(mode: str, session: Session, ov: Overrides, now: Optional[datetime] = N
 
     # --- Bias inputs ---
     q, bias = read_bias(ov)
+
+    # --- Sector rotation (2026-12-03): sector/theme ETFs vs SPY, 2-read hold ---
+    rot = {}
+    try:
+        import rotation as _ROT
+        rot = _ROT.reading(session.trade_date, q["SPY"])
+    except Exception as e:  # noqa: BLE001
+        _ROT = None
+        print(f"[warn] rotation: {type(e).__name__}: {e}", file=sys.stderr)
 
     # --- Schwab Market Movers (2026-11-10): top-10 gainers / losers / most active per index ---
     mm = {}
@@ -1856,8 +1886,9 @@ def scan(mode: str, session: Session, ov: Overrides, now: Optional[datetime] = N
                               for o in near]}
         for right in sides:
             opt = pick_strike(chain, expiry, right, tech.last)
+            radj = _ROT.card_adjust(sym, right, rot.get("active", {})) if _ROT else (0, "")
             idea, why = evaluate(sym, right, bias, tech, opt, eflag, earn_res, rules, mode,
-                                 now, session)
+                                 now, session, radj)
             if idea:
                 ideas.append(idea)
             else:
@@ -1866,7 +1897,7 @@ def scan(mode: str, session: Session, ov: Overrides, now: Optional[datetime] = N
 
     ideas.sort(key=lambda i: (-i.confidence, i.ticker))
     return ScanResult(mode, now, session, rules, bias, ideas, skipped,
-                      day_flags(session, rules), q, load_headlines(), raw)
+                      day_flags(session, rules), q, load_headlines(), raw, rot)
 
 
 def format_report(r: ScanResult) -> str:
