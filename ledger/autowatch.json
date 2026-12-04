@@ -20,11 +20,6 @@
    "why": "Schwab most-active 4 of last 5 days; avg vol 378.5M, options liquid both sides",
    "liq_fails": 0
   },
-  "F": {
-   "added": "2026-12-02",
-   "why": "Schwab most-active 5 of last 5 days; avg vol 43.9M, options liquid both sides",
-   "liq_fails": 1
-  },
   "MRVL": {
    "added": "2026-12-02",
    "why": "Schwab most-active 4 of last 5 days; avg vol 26.8M, options liquid both sides",
@@ -103,6 +98,12 @@
    "action": "add",
    "sym": "BE",
    "why": "Schwab most-active 2 of last 5 days; avg vol 17.1M, options liquid both sides"
+  },
+  {
+   "on": "2026-12-03",
+   "action": "drop",
+   "sym": "F",
+   "why": "removed by Kalani: too slow"
   }
  ],
  "passed_over": {
