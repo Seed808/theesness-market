@@ -5,7 +5,7 @@
 # Theme ETFs: CIBR cybersecurity · SMH semis · IGV software · QTUM quantum · XBI biotech ·
 #   KRE regional banks · ITB homebuilders · GDX gold miners · IBIT bitcoin
 # Index ETFs (SPY, QQQ, IWM, DIA, SPX, TQQQ, TNA), VIX/UVXY, GLD, SLV and TLT are left out on purpose.
-# Not mapped because I couldn't confirm the company: ANT. RR trades shares only.
+# RR trades shares only.
 # Best-fit sector, worth checking: APLD, CIFR, IREN, MARA, CRWV, SMCI (crypto miners / AI cloud), ASTS, OKLO, SPCX.
 # Names the system adds itself (watchlist_auto.txt) aren't mapped until added here: no rotation effect.
 ticker,sector,themes
@@ -68,3 +68,9 @@ MRVL,XLK,SMH
 NKE,XLY,
 SNDK,XLK,SMH
 SPCX,XLI,
+ANT,XLK,IGV
+CRWD,XLK,CIBR;IGV
+PANW,XLK,CIBR
+ZS,XLK,CIBR
+FTNT,XLK,CIBR
+NET,XLK,CIBR
