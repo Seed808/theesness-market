@@ -1,0 +1,109 @@
+{
+ "trade_date": "2026-12-04",
+ "mode": "rescan",
+ "ran_at": "2026-12-04T10:32:34.716760-10:00",
+ "test": false,
+ "open_hst": "2026-12-04T04:30:00-10:00",
+ "close_hst": "2026-12-04T11:00:00-10:00",
+ "early_close": false,
+ "bias": {
+  "regime": "BEAR",
+  "favored": "P",
+  "clean": true,
+  "notes": [
+   "ES red (-1.72%), NQ red (-2.86%), YM red (-0.95%)",
+   "ES+YM red \u2192 broad bear, puts favored",
+   "VIX 22.16 (+20.04%) \u2192 confirms",
+   "SPY red (-1.70%), QQQ red (-2.82%) \u2192 confirms"
+  ]
+ },
+ "quotes": {
+  "ES": {
+   "last": 7287.75,
+   "prev_close": 7415.5,
+   "chg_pct": -1.7227429033780595,
+   "source": "schwab"
+  },
+  "NQ": {
+   "last": 26866.25,
+   "prev_close": 27656.5,
+   "chg_pct": -2.857375300562255,
+   "source": "schwab"
+  },
+  "YM": {
+   "last": 50750.0,
+   "prev_close": 51238.0,
+   "chg_pct": -0.9524181271712401,
+   "source": "schwab"
+  },
+  "VIX": {
+   "last": 22.16,
+   "prev_close": 18.46,
+   "chg_pct": 20.04333694474539,
+   "source": "schwab"
+  },
+  "SPY": {
+   "last": 726.59,
+   "prev_close": 739.18,
+   "chg_pct": -1.703238723991439,
+   "source": "schwab"
+  },
+  "QQQ": {
+   "last": 653.19,
+   "prev_close": 672.16,
+   "chg_pct": -2.822244703641977,
+   "source": "schwab"
+  }
+ },
+ "flags": [
+  "Friday/pre-holiday rules: 0DTE only, no overnight",
+  "Amateur hour until 05:00 AM; institutional 05:00\u201305:30 AM HST",
+  "No damaged contracts overnight. No earnings holds overnight.",
+  "No new cards from 9:00 AM HST (last 2 hours before the close)"
+ ],
+ "headlines": [],
+ "data_note": "live data: Schwab (Yahoo fallback)",
+ "cards": [],
+ "passing": 0,
+ "rejected": 0,
+ "rejections": [],
+ "rotation": {
+  "rel": {
+   "XLK": -2.37,
+   "XLF": 1.21,
+   "XLE": 1.64,
+   "XLV": 3.16,
+   "XLY": 0.91,
+   "XLP": 2.64,
+   "XLI": 0.71,
+   "XLB": 2.23,
+   "XLU": 1.1,
+   "XLRE": 2.69,
+   "XLC": 1.09,
+   "CIBR": 2.05,
+   "SMH": -4.46,
+   "IGV": 0.11,
+   "QTUM": -2.04,
+   "XBI": 1.81,
+   "KRE": 1.11,
+   "ITB": 2.42,
+   "GDX": 3.78,
+   "IBIT": -7.19
+  },
+  "active": {
+   "XLK": "lag",
+   "XLE": "lead",
+   "XLV": "lead",
+   "XLP": "lead",
+   "XLB": "lead",
+   "XLRE": "lead",
+   "CIBR": "lead",
+   "SMH": "lag",
+   "QTUM": "lag",
+   "XBI": "lead",
+   "ITB": "lead",
+   "GDX": "lead",
+   "IBIT": "lag"
+  }
+ }
+}
