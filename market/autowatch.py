@@ -106,6 +106,21 @@ def liquid(sym: str, now: datetime) -> tuple:
     return (not bad), "; ".join(bad) or f"avg vol {tech.avg_volume / 1e6:.1f}M, options liquid both sides"
 
 
+def removed_by_you() -> set:
+    """Names on the '# Removed ...' lines of watchlist.txt — never auto-added back (12/03, BABA)."""
+    out, take = set(), False
+    for line in E.WATCHLIST_PATH.read_text().splitlines():
+        if line.startswith("# Removed"):
+            take = True
+            out |= set(re.findall(r"\b[A-Z]{1,5}\b", line.split(":", 1)[1] if ":" in line else ""))
+            continue
+        if take and re.fullmatch(r"#[A-Z ]+", line.strip()):     # a line of tickers only
+            out |= set(line[1:].split())
+            continue
+        take = False
+    return out
+
+
 def _cards_since(sym: str, since: date) -> int:
     return sum(1 for c in R.load_locks()
                if c["ticker"] == sym and c["status"] == "GO" and date.fromisoformat(c["trade_date"]) >= since)
@@ -184,7 +199,8 @@ def maintain(now: datetime, send: bool = True) -> str:
     # --- adds
     cands = sorted((s for s, n in count.items()
                     if n >= ADD_MIN_DAYS and re.fullmatch(r"[A-Z]{1,5}", s)
-                    and s not in own and s not in auto and s not in E.INDICATOR_ONLY),
+                    and s not in own and s not in auto and s not in E.INDICATOR_ONLY
+                    and s not in removed_by_you()),
                    key=lambda s: (-count[s], -pct.get(s, 0)))
     for s in cands:
         if len(auto) >= MAX_AUTO:
