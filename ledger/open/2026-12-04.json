@@ -1,0 +1,36 @@
+{
+ "trade_date": "2026-12-04",
+ "ran_at": "2026-12-04T04:32:43.962918-10:00",
+ "cards": {
+  "2026-12-04_premarket_APLD_PUT_2026-12-04_15": {
+   "price": 0.24,
+   "time": "2026-12-04T14:32:26.875000+00:00",
+   "source": "schwab last trade",
+   "underlying": 15.3624
+  },
+  "2026-12-04_premarket_CRWV_PUT_2026-12-04_49": {
+   "price": 0.67,
+   "time": "2026-12-04T14:32:45.410000+00:00",
+   "source": "schwab quote (mark)",
+   "underlying": 50.02
+  },
+  "2026-12-04_premarket_GLD_PUT_2026-12-04_338": {
+   "price": 0.34,
+   "time": "2026-12-04T14:32:45.987000+00:00",
+   "source": "schwab quote (mark)",
+   "underlying": 341.54
+  },
+  "2026-12-04_premarket_IBIT_PUT_2026-12-04_29": {
+   "price": 0.29,
+   "time": "2026-12-04T14:32:46.446000+00:00",
+   "source": "schwab quote (mark)",
+   "underlying": 29.355
+  },
+  "2026-12-04_premarket_IREN_PUT_2026-12-04_15": {
+   "price": 0.27,
+   "time": "2026-12-04T14:32:46.998000+00:00",
+   "source": "schwab quote (mark)",
+   "underlying": 15.3352
+  }
+ }
+}
