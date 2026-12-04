@@ -4,9 +4,9 @@
  "expired_notice_at": "2026-11-20T02:02:31.139207-10:00",
  "login_at": "2026-12-04T05:24:43.691586+00:00",
  "expires_at": "2026-12-11T05:24:43.691586+00:00",
- "last_ok": "2026-12-04T19:32:38.400603+00:00",
+ "last_ok": "2026-12-04T20:02:37.010715+00:00",
  "last_error": null,
- "hours_left": 153.5,
+ "hours_left": 153.4,
  "futures_probe": {
   "/ESZ26": {
    "answered": true,
@@ -40,16 +40,16 @@
    ],
    "values": {
     "closePrice": 7415.5,
-    "lastPrice": 7317.5,
-    "netChange": -98.0,
-    "futurePercentChange": -1.3215562,
-    "settleTime": 1796409010460,
-    "tradeTime": 1796413969571
+    "lastPrice": 7301.25,
+    "netChange": -114.25,
+    "futurePercentChange": -1.54069179,
+    "settleTime": 1796414306049,
+    "tradeTime": 1796414557147
    },
    "check": {
     "netChange_diff": 0.0,
-    "my_pct": -1.3216,
-    "schwab_pct": -1.3215562,
+    "my_pct": -1.5407,
+    "schwab_pct": -1.54069179,
     "pct_diff": 0.0
    },
    "used": true
@@ -92,16 +92,16 @@
    ],
    "values": {
     "closePrice": 27656.5,
-    "lastPrice": 27028.0,
-    "netChange": -628.5,
-    "futurePercentChange": -2.27252183,
-    "settleTime": 1796409029627,
-    "tradeTime": 1796413969546
+    "lastPrice": 26938.0,
+    "netChange": -718.5,
+    "futurePercentChange": -2.59794262,
+    "settleTime": 1796414323351,
+    "tradeTime": 1796414557113
    },
    "check": {
     "netChange_diff": 0.0,
-    "my_pct": -2.2725,
-    "schwab_pct": -2.27252183,
+    "my_pct": -2.5979,
+    "schwab_pct": -2.59794262,
     "pct_diff": 0.0
    },
    "used": true
@@ -144,16 +144,16 @@
    ],
    "values": {
     "closePrice": 51238.0,
-    "lastPrice": 50946.0,
-    "netChange": -292.0,
-    "futurePercentChange": -0.56988954,
-    "settleTime": 1796409011605,
-    "tradeTime": 1796413965414
+    "lastPrice": 50837.0,
+    "netChange": -401.0,
+    "futurePercentChange": -0.78262227,
+    "settleTime": 1796414306403,
+    "tradeTime": 1796414555020
    },
    "check": {
     "netChange_diff": 0.0,
-    "my_pct": -0.5699,
-    "schwab_pct": -0.56988954,
+    "my_pct": -0.7826,
+    "schwab_pct": -0.78262227,
     "pct_diff": 0.0
    },
    "used": true
