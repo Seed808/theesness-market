@@ -1,0 +1,26 @@
+{
+ "checks": {
+  "premarket": {
+   "regime": "MIXED",
+   "clean": false,
+   "favored": null,
+   "at": "2026-12-07T04:12:38.665071-10:00"
+  }
+ },
+ "pending": null,
+ "history": [
+  {
+   "regime": "MIXED",
+   "clean": false,
+   "why": "ES red (-0.44%), NQ red (-1.12%), YM flat (-0.01%); No ES/YM rule matched \u2192 no favored side, no A+",
+   "at": "2026-12-07T04:12:38.665071-10:00",
+   "source": "pre-market read"
+  }
+ ],
+ "last_reading": {
+  "regime": "MIXED",
+  "clean": false,
+  "why": "ES red (-0.44%), NQ red (-1.12%), YM flat (-0.01%); No ES/YM rule matched \u2192 no favored side, no A+",
+  "at": "2026-12-07T04:12:38.665071-10:00"
+ }
+}
