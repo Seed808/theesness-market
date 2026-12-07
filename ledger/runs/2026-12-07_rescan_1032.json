@@ -1,0 +1,98 @@
+{
+ "trade_date": "2026-12-07",
+ "mode": "rescan",
+ "ran_at": "2026-12-07T10:32:36.507787-10:00",
+ "test": false,
+ "open_hst": "2026-12-07T04:30:00-10:00",
+ "close_hst": "2026-12-07T11:00:00-10:00",
+ "early_close": false,
+ "bias": {
+  "regime": "BEAR",
+  "favored": "P",
+  "clean": true,
+  "notes": [
+   "ES red (-1.16%), NQ red (-1.83%), YM red (-0.71%)",
+   "ES+YM red \u2192 broad bear, puts favored",
+   "VIX 23.52 (+8.54%) \u2192 confirms",
+   "SPY red (-1.11%), QQQ red (-1.75%) \u2192 confirms"
+  ]
+ },
+ "quotes": {
+  "ES": {
+   "last": 7220.25,
+   "prev_close": 7305.0,
+   "chg_pct": -1.160164271047228,
+   "source": "schwab"
+  },
+  "NQ": {
+   "last": 26446.0,
+   "prev_close": 26937.75,
+   "chg_pct": -1.8255050997206523,
+   "source": "schwab"
+  },
+  "YM": {
+   "last": 50446.0,
+   "prev_close": 50809.0,
+   "chg_pct": -0.7144403550552068,
+   "source": "schwab"
+  },
+  "VIX": {
+   "last": 23.52,
+   "prev_close": 21.67,
+   "chg_pct": 8.53714813105675,
+   "source": "schwab"
+  },
+  "SPY": {
+   "last": 719.9641,
+   "prev_close": 728.08,
+   "chg_pct": -1.1146989341830582,
+   "source": "schwab"
+  },
+  "QQQ": {
+   "last": 642.97,
+   "prev_close": 654.41,
+   "chg_pct": -1.748139545544833,
+   "source": "schwab"
+  }
+ },
+ "flags": [
+  "Amateur hour until 05:00 AM; institutional 05:00\u201305:30 AM HST",
+  "No damaged contracts overnight. No earnings holds overnight.",
+  "No new cards from 9:00 AM HST (last 2 hours before the close)"
+ ],
+ "headlines": [],
+ "data_note": "live data: Schwab (Yahoo fallback)",
+ "cards": [],
+ "passing": 0,
+ "rejected": 0,
+ "rejections": [],
+ "rotation": {
+  "rel": {
+   "XLK": -1.49,
+   "XLF": 0.84,
+   "XLE": 0.58,
+   "XLV": 0.96,
+   "XLY": -1.04,
+   "XLP": 0.86,
+   "XLI": -1.26,
+   "XLB": -0.54,
+   "XLU": 0.18,
+   "XLRE": 0.75,
+   "XLC": 3.09,
+   "CIBR": -2.62,
+   "SMH": -3.12,
+   "IGV": -1.25,
+   "QTUM": -1.48,
+   "XBI": -1.06,
+   "KRE": -0.49,
+   "ITB": 0.12,
+   "GDX": 0.09,
+   "IBIT": -1.19
+  },
+  "active": {
+   "XLC": "lead",
+   "CIBR": "lag",
+   "SMH": "lag"
+  }
+ }
+}
