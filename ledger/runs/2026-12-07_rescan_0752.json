@@ -1,0 +1,159 @@
+{
+ "trade_date": "2026-12-07",
+ "mode": "rescan",
+ "ran_at": "2026-12-07T07:52:34.050186-10:00",
+ "test": false,
+ "open_hst": "2026-12-07T04:30:00-10:00",
+ "close_hst": "2026-12-07T11:00:00-10:00",
+ "early_close": false,
+ "bias": {
+  "regime": "BEAR",
+  "favored": "P",
+  "clean": true,
+  "notes": [
+   "ES red (-1.19%), NQ red (-1.89%), YM red (-0.72%)",
+   "ES+YM red \u2192 broad bear, puts favored",
+   "VIX 24.41 (+12.64%) \u2192 confirms",
+   "SPY red (-1.14%), QQQ red (-1.81%) \u2192 confirms"
+  ]
+ },
+ "quotes": {
+  "ES": {
+   "last": 7217.75,
+   "prev_close": 7305.0,
+   "chg_pct": -1.1943874058863793,
+   "source": "schwab"
+  },
+  "NQ": {
+   "last": 26428.25,
+   "prev_close": 26937.75,
+   "chg_pct": -1.8913977596495626,
+   "source": "schwab"
+  },
+  "YM": {
+   "last": 50442.0,
+   "prev_close": 50809.0,
+   "chg_pct": -0.7223129760475506,
+   "source": "schwab"
+  },
+  "VIX": {
+   "last": 24.41,
+   "prev_close": 21.67,
+   "chg_pct": 12.64420858329487,
+   "source": "schwab"
+  },
+  "SPY": {
+   "last": 719.77,
+   "prev_close": 728.08,
+   "chg_pct": -1.141358092517314,
+   "source": "schwab"
+  },
+  "QQQ": {
+   "last": 642.56,
+   "prev_close": 654.41,
+   "chg_pct": -1.8107913998869247,
+   "source": "schwab"
+  }
+ },
+ "flags": [
+  "Amateur hour until 05:00 AM; institutional 05:00\u201305:30 AM HST",
+  "No damaged contracts overnight. No earnings holds overnight.",
+  "No new cards from 9:00 AM HST (last 2 hours before the close)"
+ ],
+ "headlines": [],
+ "data_note": "live data: Schwab (Yahoo fallback)",
+ "cards": [],
+ "passing": 10,
+ "rejected": 61,
+ "rejections": [
+  "SPY P: trend not aligned (1m flat/5m down/15m down)",
+  "QQQ P: trend not aligned (1m flat/5m down/15m down)",
+  "IWM P: first 5-min candle does not confirm, trend not aligned (1m flat/5m down/15m down)",
+  "DIA P: OI 294 < 500, first 5-min candle does not confirm, trend not aligned (1m flat/5m down/15m down)",
+  "SPX P: trend not aligned (1m flat/5m down/15m down)",
+  "TQQQ P: trend not aligned (1m flat/5m down/15m down)",
+  "SMH P: trend not aligned (1m flat/5m down/15m down)",
+  "SOXL P: trend not aligned (1m flat/5m down/15m down)",
+  "XLF P: spread 11.5% > 10.0%, first 5-min candle does not confirm, trend not aligned (1m flat/5m down/15m down), put into support (PDL)",
+  "XLE P: mid-range, first 5-min candle does not confirm, trend not aligned (1m flat/5m down/15m down)",
+  "GLD P: trend not aligned (1m up/5m down/15m down), put into support (PML)",
+  "SLV P: trend not aligned (1m up/5m flat/15m down)",
+  "TLT P: first 5-min candle does not confirm, trend not aligned (1m flat/5m up/15m up), put into support (PML)",
+  "IBIT P: trend not aligned (1m flat/5m down/15m flat)",
+  "TNA P: OI 129 < 500, first 5-min candle does not confirm, trend not aligned (1m flat/5m down/15m down)",
+  "UVXY P: OI 58 < 500, first 5-min candle does not confirm, trend not aligned (1m up/5m up/15m up)",
+  "AAPL P: first 5-min candle does not confirm",
+  "AMAT P: OI 230 < 500, trend not aligned (1m flat/5m up/15m flat), put into support (PML)",
+  "AMD P: trend not aligned (1m flat/5m up/15m flat)",
+  "AMZN P: first 5-min candle does not confirm, trend not aligned (1m down/5m down/15m flat), put into support (PML)",
+  "APLD P: trend not aligned (1m flat/5m down/15m down)",
+  "APP P: OI 127 < 500, first 5-min candle does not confirm, trend not aligned (1m flat/5m flat/15m up)",
+  "ASTS P: OI 232 < 500, first 5-min candle does not confirm, trend not aligned (1m flat/5m flat/15m down)",
+  "AVGO P: earnings before expiry (no overnight earnings hold), put into support (VWAP)",
+  "BA P: first 5-min candle does not confirm",
+  "BAC P: first 5-min candle does not confirm",
+  "BILI: no expiry between tomorrow and Fri 12/11",
+  "CIFR P: trend not aligned (1m flat/5m down/15m down)",
+  "COIN P: OI 169 < 500, first 5-min candle does not confirm, trend not aligned (1m flat/5m up/15m up)",
+  "CRM P: spread 11.1% > 10.0%, first 5-min candle does not confirm",
+  "CRWV P: trend not aligned (1m flat/5m up/15m flat)",
+  "CVNA P: OI 262 < 500, first 5-min candle does not confirm, trend not aligned (1m down/5m down/15m flat), put into support (PDH)",
+  "DKNG P: OI 371 < 500, first 5-min candle does not confirm",
+  "GOOGL P: trend not aligned (1m down/5m down/15m flat), put into support (PML)",
+  "HOOD P: first 5-min candle does not confirm, trend not aligned (1m down/5m down/15m flat)",
+  "IONQ P: trend not aligned (1m flat/5m down/15m down)",
+  "JPM P: first 5-min candle does not confirm",
+  "META P: OI 267 < 500, first 5-min candle does not confirm, trend not aligned (1m down/5m flat/15m flat), put into support (PDH)",
+  "MSFT P: put into support (PML)",
+  "MSTR P: trend not aligned (1m flat/5m down/15m down), put into support (PDL)",
+  "NFLX P: trend not aligned (1m flat/5m down/15m flat)",
+  "ORCL P: OI 453 < 500, trend not aligned (1m flat/5m down/15m down)",
+  "PLTR P: first 5-min candle does not confirm, trend not aligned (1m down/5m down/15m flat)",
+  "PLUG P: no bid, first 5-min candle does not confirm",
+  "PYPL P: spread 20.8% > 10.0%, first 5-min candle does not confirm, trend not aligned (1m flat/5m flat/15m flat)",
+  "QCOM P: OI 272 < 500",
+  "SHOP P: OI 116 < 500, first 5-min candle does not confirm, trend not aligned (1m flat/5m down/15m flat), put into support (PMH)",
+  "SOFI P: first 5-min candle does not confirm",
+  "TSLA P: trend not aligned (1m up/5m flat/15m down)",
+  "UBER P: first 5-min candle does not confirm",
+  "WMT P: first 5-min candle does not confirm, trend not aligned (1m flat/5m down/15m down)",
+  "XOM P: first 5-min candle does not confirm, put into support (PML)",
+  "CRWD P: OI 226 < 500, trend not aligned (1m flat/5m flat/15m down)",
+  "PANW P: trend not aligned (1m flat/5m down/15m down)",
+  "ZS P: OI 31 < 500, trend not aligned (1m flat/5m flat/15m down)",
+  "FTNT P: OI 112 < 500",
+  "NET P: OI 120 < 500, trend not aligned (1m up/5m flat/15m down)",
+  "ANT P: trend not aligned (1m up/5m flat/15m down)",
+  "BE P: OI 0 < 500",
+  "MRVL P: trend not aligned (1m up/5m up/15m flat)",
+  "SNDK P: trend not aligned (1m flat/5m flat/15m down)"
+ ],
+ "rotation": {
+  "rel": {
+   "XLK": -1.55,
+   "XLF": 0.87,
+   "XLE": 0.85,
+   "XLV": 0.91,
+   "XLY": -0.93,
+   "XLP": 1.09,
+   "XLI": -1.21,
+   "XLB": -0.36,
+   "XLU": 0.39,
+   "XLRE": 1.1,
+   "XLC": 3.13,
+   "CIBR": -1.75,
+   "SMH": -3.18,
+   "IGV": -0.86,
+   "QTUM": -1.26,
+   "XBI": -1.35,
+   "KRE": 0.0,
+   "ITB": 0.26,
+   "GDX": -0.57,
+   "IBIT": -1.47
+  },
+  "active": {
+   "XLC": "lead",
+   "SMH": "lag"
+  }
+ }
+}
