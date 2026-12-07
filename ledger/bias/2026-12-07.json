@@ -11,6 +11,12 @@
    "clean": false,
    "favored": null,
    "at": "2026-12-07T04:45:00.021665-10:00"
+  },
+  "confirm": {
+   "regime": "MIXED",
+   "clean": false,
+   "favored": null,
+   "at": "2026-12-07T05:02:38.975213-10:00"
   }
  },
  "pending": null,
@@ -26,7 +32,7 @@
  "last_reading": {
   "regime": "MIXED",
   "clean": false,
-  "why": "ES red (-0.44%), NQ red (-1.12%), YM flat (-0.01%); No ES/YM rule matched \u2192 no favored side, no A+",
-  "at": "2026-12-07T04:12:38.665071-10:00"
+  "why": "ES red (-0.66%), NQ red (-1.37%), YM flat (+0.02%); No ES/YM rule matched \u2192 no favored side, no A+",
+  "at": "2026-12-07T05:02:38.975213-10:00"
  }
 }
