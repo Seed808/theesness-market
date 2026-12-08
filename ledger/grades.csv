@@ -505,3 +505,4 @@ id,graded_at,result,exit_premium,pnl_pct,method
 2026-12-08_rescan_JPM_PUT_2026-12-11_305,2026-12-08T05:52:34.934816-10:00,LOSS,3.82,-20.1,STOP · schwab 1m
 2026-12-08_rescan_CRWD_CALL_2026-12-11_265,2026-12-08T06:12:34.877331-10:00,WIN,6.5,7.4,TRAILING STOP (gapped through) · schwab 1m
 2026-12-08_rescan_MARA_PUT_2026-12-11_4.5,2026-12-08T06:12:34.877331-10:00,WIN,0.27,8.0,TRAILING STOP (gapped through) · schwab 1m
+2026-12-08_rescan_BA_PUT_2026-12-11_160,2026-12-08T06:22:34.790224-10:00,LOSS,1.7,-24.4,STOP (gapped through) · schwab 1m
