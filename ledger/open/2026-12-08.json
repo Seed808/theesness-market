@@ -1,0 +1,36 @@
+{
+ "trade_date": "2026-12-08",
+ "ran_at": "2026-12-08T04:32:37.164316-10:00",
+ "cards": {
+  "2026-12-08_premarket_ANT_CALL_2026-12-11_116": {
+   "price": 3.9,
+   "time": "2026-12-08T14:32:38.124000+00:00",
+   "source": "schwab quote (mark)",
+   "underlying": 113.7
+  },
+  "2026-12-08_premarket_CRWD_CALL_2026-12-11_250": {
+   "price": 8.25,
+   "time": "2026-12-08T14:32:36.463000+00:00",
+   "source": "schwab last trade",
+   "underlying": 250.79
+  },
+  "2026-12-08_premarket_SHOP_CALL_2026-12-11_150": {
+   "price": 3.6,
+   "time": "2026-12-08T14:32:23.455000+00:00",
+   "source": "schwab last trade",
+   "underlying": 148.385
+  },
+  "2026-12-08_premarket_SPCX_CALL_2026-12-11_130": {
+   "price": 3.6,
+   "time": "2026-12-08T14:32:39.695000+00:00",
+   "source": "schwab quote (mark)",
+   "underlying": 129.22
+  },
+  "2026-12-08_premarket_BE_CALL_2026-12-11_200": {
+   "price": 6.7,
+   "time": "2026-12-08T14:32:40.349000+00:00",
+   "source": "schwab quote (mark)",
+   "underlying": 193.84
+  }
+ }
+}
