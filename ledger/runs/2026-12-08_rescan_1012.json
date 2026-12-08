@@ -1,0 +1,98 @@
+{
+ "trade_date": "2026-12-08",
+ "mode": "rescan",
+ "ran_at": "2026-12-08T10:12:40.728908-10:00",
+ "test": false,
+ "open_hst": "2026-12-08T04:30:00-10:00",
+ "close_hst": "2026-12-08T11:00:00-10:00",
+ "early_close": false,
+ "bias": {
+  "regime": "BULL",
+  "favored": "C",
+  "clean": true,
+  "notes": [
+   "ES green (+0.51%), NQ green (+0.90%), YM green (+0.61%)",
+   "ES+YM green \u2192 NO put setups",
+   "VIX 21.45 (-7.78%) \u2192 confirms",
+   "SPY green (+0.52%), QQQ green (+0.90%) \u2192 confirms"
+  ]
+ },
+ "quotes": {
+  "ES": {
+   "last": 7268.25,
+   "prev_close": 7231.25,
+   "chg_pct": 0.5116681071737251,
+   "source": "schwab"
+  },
+  "NQ": {
+   "last": 26730.25,
+   "prev_close": 26490.75,
+   "chg_pct": 0.904089163198475,
+   "source": "schwab"
+  },
+  "YM": {
+   "last": 50788.0,
+   "prev_close": 50481.0,
+   "chg_pct": 0.60814960083992,
+   "source": "schwab"
+  },
+  "VIX": {
+   "last": 21.45,
+   "prev_close": 23.26,
+   "chg_pct": -7.781599312123827,
+   "source": "schwab"
+  },
+  "SPY": {
+   "last": 724.88,
+   "prev_close": 721.14,
+   "chg_pct": 0.51862329090052,
+   "source": "schwab"
+  },
+  "QQQ": {
+   "last": 649.949,
+   "prev_close": 644.16,
+   "chg_pct": 0.8986897665176334,
+   "source": "schwab"
+  }
+ },
+ "flags": [
+  "Amateur hour until 05:00 AM; institutional 05:00\u201305:30 AM HST",
+  "No damaged contracts overnight. No earnings holds overnight.",
+  "No new cards from 9:00 AM HST (last 2 hours before the close)"
+ ],
+ "headlines": [],
+ "data_note": "live data: Schwab (Yahoo fallback)",
+ "cards": [],
+ "passing": 0,
+ "rejected": 0,
+ "rejections": [],
+ "rotation": {
+  "rel": {
+   "XLK": 0.9,
+   "XLF": -0.31,
+   "XLE": 0.03,
+   "XLV": -0.45,
+   "XLY": -0.61,
+   "XLP": -0.98,
+   "XLI": -0.66,
+   "XLB": -1.5,
+   "XLU": -1.46,
+   "XLRE": -0.72,
+   "XLC": 1.28,
+   "CIBR": 3.49,
+   "SMH": -0.37,
+   "IGV": 2.97,
+   "QTUM": 0.06,
+   "XBI": -3.28,
+   "KRE": -0.44,
+   "ITB": -2.17,
+   "GDX": -1.02,
+   "IBIT": -0.2
+  },
+  "active": {
+   "CIBR": "lead",
+   "IGV": "lead",
+   "XBI": "lag"
+  }
+ }
+}
