@@ -20,10 +20,10 @@
   }
  },
  "pending": {
-  "regime": "MIXED",
+  "regime": "CHOP",
   "clean": false,
-  "why": "ES flat (-0.08%), NQ green (+0.25%), YM flat (-0.06%); No ES/YM rule matched \u2192 no favored side, no A+",
-  "at": "2026-12-08T06:42:40.288457-10:00"
+  "why": "SPY -0.07% from VWAP, 15m flat; QQQ -0.07% from VWAP, 15m flat",
+  "at": "2026-12-08T06:52:39.653085-10:00"
  },
  "history": [
   {
@@ -42,9 +42,9 @@
   }
  ],
  "last_reading": {
-  "regime": "MIXED",
+  "regime": "CHOP",
   "clean": false,
-  "why": "ES flat (-0.08%), NQ green (+0.25%), YM flat (-0.06%); No ES/YM rule matched \u2192 no favored side, no A+",
-  "at": "2026-12-08T06:42:40.288457-10:00"
+  "why": "SPY -0.07% from VWAP, 15m flat; QQQ -0.07% from VWAP, 15m flat",
+  "at": "2026-12-08T06:52:39.653085-10:00"
  }
 }

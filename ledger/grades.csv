@@ -508,3 +508,5 @@ id,graded_at,result,exit_premium,pnl_pct,method
 2026-12-08_rescan_BA_PUT_2026-12-11_160,2026-12-08T06:22:34.790224-10:00,LOSS,1.7,-24.4,STOP (gapped through) · schwab 1m
 2026-12-08_rescan_IWM_PUT_2026-12-11_269,2026-12-08T06:32:35.816597-10:00,WIN,2.62,5.2,TRAILING STOP (gapped through) · schwab 1m
 2026-12-08_rescan_SMCI_PUT_2026-12-11_22,2026-12-08T06:42:40.288457-10:00,WIN,1.18,7.3,TRAILING STOP (gapped through) · schwab 1m
+2026-12-08_rescan_BAC_PUT_2026-12-11_46,2026-12-08T06:52:39.653085-10:00,LOSS,0.55,-20.3,STOP (gapped through) · schwab 1m
+2026-12-08_rescan_IREN_PUT_2026-12-11_12.5,2026-12-08T06:52:39.653085-10:00,LOSS,0.56,-20.0,STOP (gapped through) · schwab 1m
