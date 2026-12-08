@@ -18,15 +18,14 @@
   "MRVL": {
    "added": "2026-12-02",
    "why": "Schwab most-active 4 of last 5 days; avg vol 26.8M, options liquid both sides",
-   "liq_fails": 2
+   "liq_fails": 0
   },
-  "BE": {
-   "added": "2026-12-02",
-   "why": "Schwab most-active 2 of last 5 days; avg vol 17.1M, options liquid both sides",
-   "liq_fails": 2
+  "HD": {
+   "added": "2026-12-08",
+   "why": "Schwab most-active 2 of last 5 days; avg vol 5.1M, options liquid both sides"
   }
  },
- "last_run": "2026-12-07",
+ "last_run": "2026-12-08",
  "log": [
   {
    "on": "2026-11-16",
@@ -105,6 +104,18 @@
    "action": "drop",
    "sym": "NKE",
    "why": "options thin 3 checks in a row (calls: spread 14.1% > 10.0%; puts: spread 14.6% > 10.0%)"
+  },
+  {
+   "on": "2026-12-08",
+   "action": "add",
+   "sym": "HD",
+   "why": "Schwab most-active 2 of last 5 days; avg vol 5.1M, options liquid both sides"
+  },
+  {
+   "on": "2026-12-08",
+   "action": "drop",
+   "sym": "BE",
+   "why": "options thin 3 checks in a row (calls: OI 312 < 500)"
   }
  ],
  "passed_over": {
@@ -121,28 +132,28 @@
    "why": "avg volume 516,535 < 1,000,000"
   },
   "CSCO": {
-   "on": "2026-12-07",
-   "why": "calls: OI 451 < 500; puts: OI 74 < 500"
+   "on": "2026-12-08",
+   "why": "calls: OI 200 < 500; puts: OI 36 < 500"
   },
   "F": {
    "on": "2026-12-01",
    "why": "puts: spread 18.2% > 10.0%"
   },
   "PG": {
-   "on": "2026-12-07",
-   "why": "calls: spread 12.6% > 10.0%; puts: OI 295 < 500"
+   "on": "2026-12-08",
+   "why": "puts: OI 456 < 500"
   },
   "KO": {
-   "on": "2026-12-07",
-   "why": "calls: spread 10.1% > 10.0%"
+   "on": "2026-12-08",
+   "why": "calls: spread 20.7% > 10.0%; puts: OI 353 < 500"
   },
   "T": {
-   "on": "2026-12-07",
-   "why": "calls: spread 22.2% > 10.0%; puts: spread 14.9% > 10.0%"
+   "on": "2026-12-08",
+   "why": "puts: spread 85.7% > 10.0%"
   },
   "DIS": {
-   "on": "2026-12-07",
-   "why": "calls: OI 282 < 500; puts: OI 291 < 500"
+   "on": "2026-12-08",
+   "why": "calls: OI 343 < 500; puts: OI 302 < 500"
   },
   "POLA": {
    "on": "2026-11-20",
@@ -169,8 +180,8 @@
    "why": "no 0DTE expiry (Friday/pre-holiday rule)"
   },
   "NKE": {
-   "on": "2026-12-07",
-   "why": "calls: OI 93 < 500"
+   "on": "2026-12-08",
+   "why": "puts: spread 10.8% > 10.0%"
   },
   "GMM": {
    "on": "2026-11-20",
@@ -185,8 +196,8 @@
    "why": "no option chain"
   },
   "PFE": {
-   "on": "2026-12-07",
-   "why": "calls: spread 17.5% > 10.0%; puts: spread 22.2% > 10.0%"
+   "on": "2026-12-08",
+   "why": "calls: spread 11.1% > 10.0%; puts: spread 10.5% > 10.0%"
   },
   "MMM": {
    "on": "2026-11-25",
@@ -249,7 +260,7 @@
    "why": "no option chain"
   },
   "BFLR": {
-   "on": "2026-12-07",
+   "on": "2026-12-08",
    "why": "no expiry between tomorrow and Fri 12/11"
   },
   "CIRC": {
@@ -257,27 +268,27 @@
    "why": "no option chain"
   },
   "VWAV": {
-   "on": "2026-12-07",
-   "why": "avg volume 177,198 < 1,000,000"
+   "on": "2026-12-08",
+   "why": "avg volume 194,551 < 1,000,000"
   },
   "JNJ": {
-   "on": "2026-12-07",
-   "why": "calls: OI 442 < 500; puts: OI 93 < 500"
+   "on": "2026-12-08",
+   "why": "calls: spread 16.5% > 10.0%; puts: OI 301 < 500"
   },
   "ZNB": {
    "on": "2026-12-02",
    "why": "no option chain"
   },
   "LAES": {
-   "on": "2026-12-07",
-   "why": "puts: spread 16.4% > 10.0%"
+   "on": "2026-12-08",
+   "why": "calls: spread 35.3% > 10.0%; puts: spread 28.6% > 10.0%"
   },
   "LOOP": {
    "on": "2026-12-07",
    "why": "no expiry between tomorrow and Fri 12/11"
   },
   "INV": {
-   "on": "2026-12-07",
+   "on": "2026-12-08",
    "why": "no expiry between tomorrow and Fri 12/11"
   },
   "SRTM": {
@@ -285,7 +296,7 @@
    "why": "no option chain"
   },
   "MIRA": {
-   "on": "2026-12-07",
+   "on": "2026-12-08",
    "why": "no option chain"
   },
   "BOXL": {
@@ -293,20 +304,32 @@
    "why": "avg volume 879,873 < 1,000,000"
   },
   "AMOD": {
-   "on": "2026-12-07",
+   "on": "2026-12-08",
    "why": "no option chain"
   },
   "FFAI": {
-   "on": "2026-12-07",
+   "on": "2026-12-08",
    "why": "no option chain"
   },
   "IBM": {
-   "on": "2026-12-07",
-   "why": "calls: spread 10.5% > 10.0%"
+   "on": "2026-12-08",
+   "why": "puts: OI 65 < 500"
   },
   "CMCSA": {
-   "on": "2026-12-07",
-   "why": "calls: spread 68.4% > 10.0%; puts: spread 184.6% > 10.0%"
+   "on": "2026-12-08",
+   "why": "calls: OI 73 < 500; puts: OI 1 < 500"
+  },
+  "WFF": {
+   "on": "2026-12-08",
+   "why": "no option chain"
+  },
+  "AUID": {
+   "on": "2026-12-08",
+   "why": "no option chain"
+  },
+  "ZCMD": {
+   "on": "2026-12-08",
+   "why": "no option chain"
   }
  }
 }
