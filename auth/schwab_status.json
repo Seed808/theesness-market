@@ -6,7 +6,7 @@
  "expires_at": "2026-12-11T05:24:43.691586+00:00",
  "last_ok": "2026-12-09T19:02:34.093535+00:00",
  "last_error": null,
- "hours_left": 34.2,
+ "hours_left": 34.0,
  "futures_probe": {
   "/ESZ26": {
    "answered": true,
@@ -40,16 +40,16 @@
    ],
    "values": {
     "closePrice": 7261.5,
-    "lastPrice": 7207.75,
-    "netChange": -53.75,
-    "futurePercentChange": -0.74020519,
+    "lastPrice": 7204.25,
+    "netChange": -57.25,
+    "futurePercentChange": -0.7884046,
     "settleTime": 1796836346410,
-    "tradeTime": 1796843559241
+    "tradeTime": 1796844155424
    },
    "check": {
     "netChange_diff": 0.0,
-    "my_pct": -0.7402,
-    "schwab_pct": -0.74020519,
+    "my_pct": -0.7884,
+    "schwab_pct": -0.7884046,
     "pct_diff": 0.0
    },
    "used": true
@@ -92,16 +92,16 @@
    ],
    "values": {
     "closePrice": 26713.0,
-    "lastPrice": 26622.5,
-    "netChange": -90.5,
-    "futurePercentChange": -0.33878636,
+    "lastPrice": 26618.75,
+    "netChange": -94.25,
+    "futurePercentChange": -0.35282447,
     "settleTime": 1796834133582,
-    "tradeTime": 1796843559240
+    "tradeTime": 1796844155355
    },
    "check": {
     "netChange_diff": 0.0,
-    "my_pct": -0.3388,
-    "schwab_pct": -0.33878636,
+    "my_pct": -0.3528,
+    "schwab_pct": -0.35282447,
     "pct_diff": 0.0
    },
    "used": true
@@ -144,16 +144,16 @@
    ],
    "values": {
     "closePrice": 50779.0,
-    "lastPrice": 50374.0,
-    "netChange": -405.0,
-    "futurePercentChange": -0.7975738,
+    "lastPrice": 50360.0,
+    "netChange": -419.0,
+    "futurePercentChange": -0.82514425,
     "settleTime": 1796834113600,
-    "tradeTime": 1796843558973
+    "tradeTime": 1796844155424
    },
    "check": {
     "netChange_diff": 0.0,
-    "my_pct": -0.7976,
-    "schwab_pct": -0.7975738,
+    "my_pct": -0.8251,
+    "schwab_pct": -0.82514425,
     "pct_diff": 0.0
    },
    "used": true
