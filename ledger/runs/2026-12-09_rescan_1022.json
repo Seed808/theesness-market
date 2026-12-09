@@ -1,0 +1,97 @@
+{
+ "trade_date": "2026-12-09",
+ "mode": "rescan",
+ "ran_at": "2026-12-09T10:22:34.684393-10:00",
+ "test": false,
+ "open_hst": "2026-12-09T04:30:00-10:00",
+ "close_hst": "2026-12-09T11:00:00-10:00",
+ "early_close": false,
+ "bias": {
+  "regime": "BEAR",
+  "favored": "P",
+  "clean": true,
+  "notes": [
+   "ES red (-1.14%), NQ red (-1.05%), YM red (-0.98%)",
+   "ES+YM red \u2192 broad bear, puts favored",
+   "VIX 23.00 (+5.36%) \u2192 confirms",
+   "SPY red (-1.14%), QQQ red (-1.03%) \u2192 confirms"
+  ]
+ },
+ "quotes": {
+  "ES": {
+   "last": 7179.0,
+   "prev_close": 7261.5,
+   "chg_pct": -1.1361288989878124,
+   "source": "schwab"
+  },
+  "NQ": {
+   "last": 26431.5,
+   "prev_close": 26713.0,
+   "chg_pct": -1.053794032867892,
+   "source": "schwab"
+  },
+  "YM": {
+   "last": 50281.0,
+   "prev_close": 50779.0,
+   "chg_pct": -0.9807203765336064,
+   "source": "schwab"
+  },
+  "VIX": {
+   "last": 23.0,
+   "prev_close": 21.83,
+   "chg_pct": 5.359596885020622,
+   "source": "schwab"
+  },
+  "SPY": {
+   "last": 716.12,
+   "prev_close": 724.36,
+   "chg_pct": -1.1375559114252594,
+   "source": "schwab"
+  },
+  "QQQ": {
+   "last": 643.04,
+   "prev_close": 649.73,
+   "chg_pct": -1.029658473519778,
+   "source": "schwab"
+  }
+ },
+ "flags": [
+  "FOMC DAY \u2014 no entry before 09:15 AM HST",
+  "Amateur hour until 05:00 AM; institutional 05:00\u201305:30 AM HST",
+  "No damaged contracts overnight. No earnings holds overnight.",
+  "No new cards from 9:00 AM HST (last 2 hours before the close)"
+ ],
+ "headlines": [],
+ "data_note": "live data: Schwab (Yahoo fallback)",
+ "cards": [],
+ "passing": 0,
+ "rejected": 0,
+ "rejections": [],
+ "rotation": {
+  "rel": {
+   "XLK": -0.11,
+   "XLF": 0.19,
+   "XLE": 0.54,
+   "XLV": -0.07,
+   "XLY": -0.07,
+   "XLP": -0.09,
+   "XLI": 1.19,
+   "XLB": 0.96,
+   "XLU": 0.17,
+   "XLRE": 0.55,
+   "XLC": -0.18,
+   "CIBR": -2.07,
+   "SMH": 0.84,
+   "IGV": -1.01,
+   "QTUM": 0.38,
+   "XBI": 2.3,
+   "KRE": -0.62,
+   "ITB": 1.84,
+   "GDX": 0.93,
+   "IBIT": 5.32
+  },
+  "active": {
+   "IBIT": "lead"
+  }
+ }
+}
