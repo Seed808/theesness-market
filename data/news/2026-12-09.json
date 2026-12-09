@@ -1,6 +1,6 @@
 {
 "SPY": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -46,9 +46,19 @@
 ]
 },
 "QQQ": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-12-09T01:30:00-10:00",
+"Walls Of Worry: Headlines Don't Tell The Full Market Story",
+"finnhub/SeekingAlpha"
+],
+[
+"2026-12-09T01:21:36-10:00",
+"Semis And AI: This Train Wreck Has Gone Way Too Far",
+"finnhub/SeekingAlpha"
+],
 [
 "2026-12-09T00:30:00-10:00",
 "This Stock Market Is a Muddle. How to Profit Anyway.",
@@ -78,23 +88,18 @@
 "2026-12-08T23:26:07-10:00",
 "Megaspeed Says Shuwei 'Sam' Shao Is Not, And Has Never Been, An Employee Of The Company; Company Has Never Authorized Shao To Act On Its Behalf In Any Capacity;",
 "finnhub/Benzinga"
-],
-[
-"2026-12-08T23:24:56-10:00",
-"Margin Calls While You Sleep: A Nightmare On Wall Street",
-"finnhub/SeekingAlpha"
-],
-[
-"2026-12-08T23:05:34-10:00",
-"Why Is AMD Stock Falling Wednesday?",
-"finnhub/Benzinga"
 ]
 ]
 },
 "IWM": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-12-09T01:30:00-10:00",
+"Walls Of Worry: Headlines Don't Tell The Full Market Story",
+"finnhub/SeekingAlpha"
+],
 [
 "2026-12-08T23:24:56-10:00",
 "Margin Calls While You Sleep: A Nightmare On Wall Street",
@@ -129,18 +134,18 @@
 "2026-12-08T21:52:57-10:00",
 "Don't Miss The Santa Claus Rally, It's Coming",
 "finnhub/SeekingAlpha"
-],
-[
-"2026-12-08T21:00:40-10:00",
-"The Shutdown Will Hurt Bonds Whether It Happens Or Not",
-"finnhub/SeekingAlpha"
 ]
 ]
 },
 "DIA": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-12-09T01:21:36-10:00",
+"Semis And AI: This Train Wreck Has Gone Way Too Far",
+"finnhub/SeekingAlpha"
+],
 [
 "2026-12-09T00:04:44-10:00",
 "Sell When Others Are Fearful",
@@ -175,16 +180,11 @@
 "2026-12-08T22:49:41-10:00",
 "S&P 500 Outlook For 2027: Why Earnings Still Support Upside",
 "finnhub/SeekingAlpha"
-],
-[
-"2026-12-08T22:30:00-10:00",
-"2027 S&P 500 Outlook: The Year Investors Prioritize Income",
-"finnhub/SeekingAlpha"
 ]
 ]
 },
 "SPX": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -230,7 +230,7 @@
 ]
 },
 "TQQQ": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -241,9 +241,14 @@
 ]
 },
 "SMH": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-12-09T01:21:36-10:00",
+"Semis And AI: This Train Wreck Has Gone Way Too Far",
+"finnhub/SeekingAlpha"
+],
 [
 "2026-12-09T01:00:00-10:00",
 "Making Sense Of The AI Sell-Off",
@@ -278,16 +283,11 @@
 "2026-12-08T05:20:02-10:00",
 "Tech Stock Sell-Off: Here Are the 2 Best ETFs to Buy On the Dip",
 "finnhub/Yahoo"
-],
-[
-"2026-12-08T05:04:29-10:00",
-"Largest semiconductor ETFs by market cap",
-"finnhub/Yahoo"
 ]
 ]
 },
 "SOXL": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -318,7 +318,7 @@
 ]
 },
 "XLF": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -364,7 +364,7 @@
 ]
 },
 "XLE": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -410,7 +410,7 @@
 ]
 },
 "GLD": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -456,7 +456,7 @@
 ]
 },
 "SLV": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -477,7 +477,7 @@
 ]
 },
 "TLT": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -523,9 +523,19 @@
 ]
 },
 "IBIT": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-12-09T01:47:00-10:00",
+"Bitcoin Weekly Pulse: After The Crash, Is Bitcoin Finding A Bottom?",
+"finnhub/SeekingAlpha"
+],
+[
+"2026-12-09T01:30:00-10:00",
+"Walls Of Worry: Headlines Don't Tell The Full Market Story",
+"finnhub/SeekingAlpha"
+],
 [
 "2026-12-08T14:09:02-10:00",
 "The Anthropic IPO Raised $81 Billion. That's More Money Than Spot Bitcoin ETFs Have Accumulated in Nearly 3 Years.",
@@ -555,31 +565,21 @@
 "2026-12-08T04:00:00-10:00",
 "Zacks Investment Ideas feature highlights: Anthropic, Cloudflare, Alphabet, Microsoft, Amazon, IBIT and Palo Alto Networks",
 "finnhub/Yahoo"
-],
-[
-"2026-12-08T03:22:09-10:00",
-"Why Is Robinhood Stock Moving Down Today During Crypto Dip, Longer Market Hours?",
-"finnhub/Benzinga"
-],
-[
-"2026-12-08T02:33:00-10:00",
-"Market Brief: Bitcoin's Ecosystem Responds To The Quantum Threat",
-"finnhub/SeekingAlpha"
 ]
 ]
 },
 "TNA": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": []
 },
 "UVXY": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": []
 },
 "AAPL": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -625,7 +625,7 @@
 ]
 },
 "AMAT": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -671,7 +671,7 @@
 ]
 },
 "AMD": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -717,7 +717,7 @@
 ]
 },
 "AMZN": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -763,7 +763,7 @@
 ]
 },
 "APLD": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -809,7 +809,7 @@
 ]
 },
 "APP": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -855,7 +855,7 @@
 ]
 },
 "ASTS": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -901,7 +901,7 @@
 ]
 },
 "AVGO": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -947,7 +947,7 @@
 ]
 },
 "BA": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -993,7 +993,7 @@
 ]
 },
 "BAC": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1039,7 +1039,7 @@
 ]
 },
 "CIFR": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1085,7 +1085,7 @@
 ]
 },
 "COIN": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1119,19 +1119,19 @@
 "finnhub/Yahoo"
 ],
 [
-"2026-12-09T00:45:29-10:00",
-"Coinbase Global, Inc. (COIN) Presents at 55th Annual Nasdaq Investor Conference Transcript",
+"2026-12-09T01:30:00-10:00",
+"Walls Of Worry: Headlines Don't Tell The Full Market Story",
 "finnhub/SeekingAlpha"
 ],
 [
-"2026-12-08T23:05:24-10:00",
-"Binance Is 0.2 Points From Overtaking Coinbase as Top Crypto Exchange",
-"finnhub/Yahoo"
+"2026-12-09T00:45:29-10:00",
+"Coinbase Global, Inc. (COIN) Presents at 55th Annual Nasdaq Investor Conference Transcript",
+"finnhub/SeekingAlpha"
 ]
 ]
 },
 "CRM": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1177,7 +1177,7 @@
 ]
 },
 "CRWV": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1223,12 +1223,12 @@
 ]
 },
 "CVNA": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": []
 },
 "DKNG": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1259,7 +1259,7 @@
 ]
 },
 "GOOGL": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1305,7 +1305,7 @@
 ]
 },
 "HOOD": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1351,7 +1351,7 @@
 ]
 },
 "INTC": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1397,7 +1397,7 @@
 ]
 },
 "IONQ": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1443,7 +1443,7 @@
 ]
 },
 "IREN": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1489,7 +1489,7 @@
 ]
 },
 "JPM": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1535,7 +1535,7 @@
 ]
 },
 "MARA": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1581,7 +1581,7 @@
 ]
 },
 "META": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1627,7 +1627,7 @@
 ]
 },
 "MSFT": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1673,7 +1673,7 @@
 ]
 },
 "MSTR": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1719,7 +1719,7 @@
 ]
 },
 "MU": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1765,7 +1765,7 @@
 ]
 },
 "NFLX": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1811,7 +1811,7 @@
 ]
 },
 "NVDA": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1857,7 +1857,7 @@
 ]
 },
 "OKLO": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1903,7 +1903,7 @@
 ]
 },
 "ORCL": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1949,7 +1949,7 @@
 ]
 },
 "PLTR": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1995,7 +1995,7 @@
 ]
 },
 "PLUG": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2016,7 +2016,7 @@
 ]
 },
 "PYPL": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2062,7 +2062,7 @@
 ]
 },
 "QCOM": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2108,7 +2108,7 @@
 ]
 },
 "RKLB": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2154,7 +2154,7 @@
 ]
 },
 "SHOP": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2200,7 +2200,7 @@
 ]
 },
 "SMCI": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2246,7 +2246,7 @@
 ]
 },
 "SOFI": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2292,7 +2292,7 @@
 ]
 },
 "TSLA": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2338,9 +2338,14 @@
 ]
 },
 "TSM": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-12-09T01:21:36-10:00",
+"Semis And AI: This Train Wreck Has Gone Way Too Far",
+"finnhub/SeekingAlpha"
+],
 [
 "2026-12-08T22:30:00-10:00",
 "Broadcom And The Fight For The Inside Of The Rack (Rating Upgrade)",
@@ -2375,16 +2380,11 @@
 "2026-12-08T09:03:53-10:00",
 "Trump\u2019s NVIDIA-Linked Holdings Reportedly Lost Up to $104 Million Before Jensen Huang\u2019s Return. Here\u2019s What It Means for a 65-Year-Old With $100,000 in NVIDIA",
 "finnhub/Yahoo"
-],
-[
-"2026-12-08T08:45:53-10:00",
-"TSMC Stocks Fall 4.91% as Nvidia's Taiwan Shipment Review Sinks the Taiex 5.07%",
-"finnhub/Yahoo"
 ]
 ]
 },
 "UBER": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2430,7 +2430,7 @@
 ]
 },
 "WMT": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2476,7 +2476,7 @@
 ]
 },
 "XOM": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2522,7 +2522,7 @@
 ]
 },
 "CRWD": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2568,7 +2568,7 @@
 ]
 },
 "PANW": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2607,14 +2607,14 @@
 "finnhub/Yahoo"
 ],
 [
-"2026-12-08T23:39:54-10:00",
-"Why Is CrowdStrike Stock Falling Wednesday?",
-"finnhub/Benzinga"
+"2026-12-09T01:33:35-10:00",
+"Palo Alto CEO Nikesh Arora: Updating cryptography is going to be like a Y2K event",
+"finnhub/CNBC"
 ]
 ]
 },
 "ZS": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2660,7 +2660,7 @@
 ]
 },
 "FTNT": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2706,7 +2706,7 @@
 ]
 },
 "NET": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2752,7 +2752,7 @@
 ]
 },
 "ANT": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2798,7 +2798,7 @@
 ]
 },
 "HD": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2844,7 +2844,7 @@
 ]
 },
 "MRVL": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2890,7 +2890,7 @@
 ]
 },
 "SNDK": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2936,7 +2936,7 @@
 ]
 },
 "SPCX": {
-"fetched": "2026-12-09T06:32:37.745665-10:00",
+"fetched": "2026-12-09T07:42:35.402143-10:00",
 "src": "finnhub",
 "items": [
 [
