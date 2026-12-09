@@ -4,9 +4,9 @@
  "expired_notice_at": "2026-11-20T02:02:31.139207-10:00",
  "login_at": "2026-12-04T05:24:43.691586+00:00",
  "expires_at": "2026-12-11T05:24:43.691586+00:00",
- "last_ok": "2026-12-09T16:32:38.536894+00:00",
+ "last_ok": "2026-12-09T17:02:39.152648+00:00",
  "last_error": null,
- "hours_left": 36.5,
+ "hours_left": 36.4,
  "futures_probe": {
   "/ESZ26": {
    "answered": true,
@@ -40,16 +40,16 @@
    ],
    "values": {
     "closePrice": 7261.5,
-    "lastPrice": 7257.25,
-    "netChange": -4.25,
-    "futurePercentChange": -0.05852785,
+    "lastPrice": 7246.75,
+    "netChange": -14.75,
+    "futurePercentChange": -0.20312608,
     "settleTime": 1796834112334,
-    "tradeTime": 1796835159251
+    "tradeTime": 1796835759343
    },
    "check": {
     "netChange_diff": 0.0,
-    "my_pct": -0.0585,
-    "schwab_pct": -0.05852785,
+    "my_pct": -0.2031,
+    "schwab_pct": -0.20312608,
     "pct_diff": 0.0
    },
    "used": true
@@ -92,16 +92,16 @@
    ],
    "values": {
     "closePrice": 26713.0,
-    "lastPrice": 26796.0,
-    "netChange": 83.0,
-    "futurePercentChange": 0.31071014,
+    "lastPrice": 26753.25,
+    "netChange": 40.25,
+    "futurePercentChange": 0.1506757,
     "settleTime": 1796834133582,
-    "tradeTime": 1796835159515
+    "tradeTime": 1796835758795
    },
    "check": {
     "netChange_diff": 0.0,
-    "my_pct": 0.3107,
-    "schwab_pct": 0.31071014,
+    "my_pct": 0.1507,
+    "schwab_pct": 0.1506757,
     "pct_diff": 0.0
    },
    "used": true
@@ -144,16 +144,16 @@
    ],
    "values": {
     "closePrice": 50779.0,
-    "lastPrice": 50704.0,
-    "netChange": -75.0,
-    "futurePercentChange": -0.14769885,
+    "lastPrice": 50665.0,
+    "netChange": -114.0,
+    "futurePercentChange": -0.22450225,
     "settleTime": 1796834113600,
-    "tradeTime": 1796835159136
+    "tradeTime": 1796835759319
    },
    "check": {
     "netChange_diff": 0.0,
-    "my_pct": -0.1477,
-    "schwab_pct": -0.14769885,
+    "my_pct": -0.2245,
+    "schwab_pct": -0.22450225,
     "pct_diff": 0.0
    },
    "used": true
