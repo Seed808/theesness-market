@@ -19,7 +19,12 @@
    "at": "2026-12-09T05:02:36.906242-10:00"
   }
  },
- "pending": null,
+ "pending": {
+  "regime": "MIXED",
+  "clean": false,
+  "why": "ES flat (-0.09%), NQ green (+0.35%), YM red (-0.12%); No ES/YM rule matched \u2192 no favored side, no A+",
+  "at": "2026-12-09T08:32:36.399242-10:00"
+ },
  "history": [
   {
    "regime": "BEAR",
@@ -44,9 +49,9 @@
   }
  ],
  "last_reading": {
-  "regime": "BEAR",
+  "regime": "MIXED",
   "clean": false,
-  "why": "ES red (-0.20%), NQ green (+0.19%), YM red (-0.22%); ES+YM red \u2192 broad bear, puts favored",
-  "at": "2026-12-09T08:22:39.725140-10:00"
+  "why": "ES flat (-0.09%), NQ green (+0.35%), YM red (-0.12%); No ES/YM rule matched \u2192 no favored side, no A+",
+  "at": "2026-12-09T08:32:36.399242-10:00"
  }
 }
