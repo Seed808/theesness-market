@@ -6,9 +6,9 @@
  "expires_at": "2026-12-11T05:24:43.691586+00:00",
  "last_ok": "2026-12-10T14:03:09.939179+00:00",
  "last_error": null,
- "hours_left": 15.4,
+ "hours_left": 15.2,
  "futures_probe": {
-  "/ESZ26": {
+  "/ESH27": {
    "answered": true,
    "last": true,
    "prev": true,
@@ -39,17 +39,17 @@
     "tradeTime"
    ],
    "values": {
-    "closePrice": 7261.5,
-    "lastPrice": 7244.5,
-    "netChange": -17.0,
-    "futurePercentChange": -0.23411141,
-    "settleTime": 1796849112962,
-    "tradeTime": 1796849557103
+    "closePrice": 7330.25,
+    "lastPrice": 7255.0,
+    "netChange": -75.25,
+    "futurePercentChange": -1.02656799,
+    "settleTime": 1796862586110,
+    "tradeTime": 1796911954009
    },
    "check": {
     "netChange_diff": 0.0,
-    "my_pct": -0.2341,
-    "schwab_pct": -0.23411141,
+    "my_pct": -1.0266,
+    "schwab_pct": -1.02656799,
     "pct_diff": 0.0
    },
    "used": true
@@ -57,10 +57,10 @@
   "/ES": {
    "answered": false
   },
-  "/ESZ2026": {
+  "/ESH2027": {
    "answered": false
   },
-  "/NQZ26": {
+  "/NQH27": {
    "answered": true,
    "last": true,
    "prev": true,
@@ -91,17 +91,17 @@
     "tradeTime"
    ],
    "values": {
-    "closePrice": 26713.0,
-    "lastPrice": 26735.5,
-    "netChange": 22.5,
-    "futurePercentChange": 0.08422865,
-    "settleTime": 1796849133870,
-    "tradeTime": 1796849557117
+    "closePrice": 27172.0,
+    "lastPrice": 26828.25,
+    "netChange": -343.75,
+    "futurePercentChange": -1.26508906,
+    "settleTime": 1796862730889,
+    "tradeTime": 1796911935254
    },
    "check": {
     "netChange_diff": 0.0,
-    "my_pct": 0.0842,
-    "schwab_pct": 0.08422865,
+    "my_pct": -1.2651,
+    "schwab_pct": -1.26508906,
     "pct_diff": 0.0
    },
    "used": true
@@ -109,10 +109,10 @@
   "/NQ": {
    "answered": false
   },
-  "/NQZ2026": {
+  "/NQH2027": {
    "answered": false
   },
-  "/YMZ26": {
+  "/YMH27": {
    "answered": true,
    "last": true,
    "prev": true,
@@ -143,17 +143,17 @@
     "tradeTime"
    ],
    "values": {
-    "closePrice": 50779.0,
-    "lastPrice": 50711.0,
-    "netChange": -68.0,
-    "futurePercentChange": -0.13391363,
-    "settleTime": 1796849013239,
-    "tradeTime": 1796849555579
+    "closePrice": 51221.0,
+    "lastPrice": 50562.0,
+    "netChange": -659.0,
+    "futurePercentChange": -1.28658168,
+    "settleTime": 1796862746387,
+    "tradeTime": 1796911948091
    },
    "check": {
     "netChange_diff": 0.0,
-    "my_pct": -0.1339,
-    "schwab_pct": -0.13391363,
+    "my_pct": -1.2866,
+    "schwab_pct": -1.28658168,
     "pct_diff": 0.0
    },
    "used": true
@@ -161,7 +161,7 @@
   "/YM": {
    "answered": false
   },
-  "/YMZ2026": {
+  "/YMH2027": {
    "answered": false
   }
  },
