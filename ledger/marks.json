@@ -1,23 +1,23 @@
 {
  "2026-12-10_rescan_NET_PUT_2026-12-11_340": {
-  "last": 9.41,
-  "last_time": "2026-12-10T18:51:44.581000+00:00",
-  "high": 10.25,
+  "last": 10.15,
+  "last_time": "2026-12-10T19:04:03.060000+00:00",
+  "high": 10.5,
   "low": 7.38,
-  "source": "schwab last trade",
-  "underlying": 335.25,
-  "pnl_pct": 44.8,
-  "as_of": "2026-12-10T08:52:37.582657-10:00"
+  "source": "schwab quote (mark)",
+  "underlying": 335.025,
+  "pnl_pct": 56.2,
+  "as_of": "2026-12-10T09:02:34.418454-10:00"
  },
  "2026-12-10_rescan_TNA_PUT_2026-12-11_47": {
   "high": null,
   "low": null,
-  "last": 0.74,
-  "last_time": "2026-12-10T18:56:22.595000+00:00",
-  "source": "schwab quote (mark)",
-  "underlying": 47.605,
-  "pnl_pct": 1.4,
-  "as_of": "2026-12-10T08:52:37.582657-10:00"
+  "last": 0.71,
+  "last_time": "2026-12-10T18:52:29.923000+00:00",
+  "source": "schwab last trade",
+  "underlying": 47.6,
+  "pnl_pct": -2.7,
+  "as_of": "2026-12-10T09:02:34.418454-10:00"
  },
  "_errors": {
   "2026-12-10_rescan_TNA_PUT_2026-12-11_47": "bars returned but none after lock (39 rows)"
