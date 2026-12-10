@@ -546,3 +546,4 @@ id,graded_at,result,exit_premium,pnl_pct,method
 2026-12-10_rescan_APLD_PUT_2026-12-11_12,2026-12-10T05:52:34.388011-10:00,LOSS,0.25,-21.9,STOP (gapped through) · schwab 1m
 2026-12-10_rescan_SOFI_PUT_2026-12-11_12.5,2026-12-10T06:52:38.747702-10:00,LOSS,0.08,-27.3,STOP (gapped through) · schwab 1m
 2026-12-10_rescan_HD_PUT_2026-12-11_340,2026-12-10T08:22:33.405614-10:00,LOSS,1.09,-24.8,STOP (gapped through) · schwab 1m
+2026-12-10_rescan_IREN_PUT_2026-12-11_13.5,2026-12-10T08:42:40.662932-10:00,WIN,0.42,5.0,TRAILING STOP · schwab 1m
