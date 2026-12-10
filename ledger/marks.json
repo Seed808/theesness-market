@@ -1,1 +1,15 @@
-{}
+{
+ "2026-12-10_rescan_HD_PUT_2026-12-11_340": {
+  "high": null,
+  "low": null,
+  "last": 1.42,
+  "last_time": "2026-12-10T17:16:31.407000+00:00",
+  "source": "schwab quote (mark)",
+  "underlying": 343.365,
+  "pnl_pct": -2.1,
+  "as_of": "2026-12-10T07:12:33.251362-10:00"
+ },
+ "_errors": {
+  "2026-12-10_rescan_HD_PUT_2026-12-11_340": "bars returned but none after lock (32 rows)"
+ }
+}
