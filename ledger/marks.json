@@ -1,63 +1,103 @@
 {
  "2026-12-10_rescan_TNA_PUT_2026-12-11_47": {
-  "last": 0.9,
-  "last_time": "2026-12-11T04:45:00-10:00",
-  "high": 0.9,
+  "last": 1.1,
+  "last_time": "2026-12-11T04:55:00-10:00",
+  "high": 1.1,
   "low": 0.63,
   "source": "yahoo 5m",
-  "pnl_pct": 23.3,
-  "as_of": "2026-12-11T05:02:37.859143-10:00"
+  "pnl_pct": 50.7,
+  "as_of": "2026-12-11T05:12:36.139803-10:00"
  },
  "2026-12-11_confirm_GLD_PUT_2026-12-11_337": {
-  "last": 0.56,
-  "last_time": "2026-12-11T04:49:28-10:00",
+  "last": 1.12,
+  "last_time": "2026-12-11T05:00:03-10:00",
   "high": null,
   "low": null,
   "source": "chain quote",
-  "pnl_pct": 43.6,
-  "as_of": "2026-12-11T05:02:37.859143-10:00"
+  "pnl_pct": 187.2,
+  "as_of": "2026-12-11T05:12:36.139803-10:00"
  },
  "2026-12-11_confirm_IBIT_PUT_2026-12-11_25.5": {
-  "last": 0.17,
-  "last_time": "2026-12-11T04:49:18-10:00",
+  "last": 0.18,
+  "last_time": "2026-12-11T04:58:45-10:00",
   "high": null,
   "low": null,
   "source": "chain quote",
-  "pnl_pct": 0.0,
-  "as_of": "2026-12-11T05:02:37.859143-10:00"
+  "pnl_pct": 5.9,
+  "as_of": "2026-12-11T05:12:36.139803-10:00"
  },
  "2026-12-11_confirm_META_CALL_2026-12-11_672.5": {
-  "last": 3.0,
-  "last_time": "2026-12-11T04:47:59-10:00",
+  "last": 4.12,
+  "last_time": "2026-12-11T04:59:56-10:00",
   "high": null,
   "low": null,
   "source": "chain quote",
-  "pnl_pct": -8.5,
-  "as_of": "2026-12-11T05:02:37.859143-10:00"
+  "pnl_pct": 25.6,
+  "as_of": "2026-12-11T05:12:36.139803-10:00"
  },
  "2026-12-11_confirm_SLV_PUT_2026-12-11_38.5": {
-  "last": 0.11,
-  "last_time": "2026-12-11T04:49:09-10:00",
+  "last": 0.24,
+  "last_time": "2026-12-11T04:59:57-10:00",
   "high": null,
   "low": null,
   "source": "chain quote",
-  "pnl_pct": 0.0,
-  "as_of": "2026-12-11T05:02:37.859143-10:00"
+  "pnl_pct": 118.2,
+  "as_of": "2026-12-11T05:12:36.139803-10:00"
  },
  "2026-12-11_confirm_IONQ_PUT_2026-12-11_28": {
-  "last": 0.4,
-  "last_time": "2026-12-11T04:47:51-10:00",
+  "last": 0.47,
+  "last_time": "2026-12-11T04:59:59-10:00",
   "high": null,
   "low": null,
   "source": "chain quote",
-  "pnl_pct": -4.8,
-  "as_of": "2026-12-11T05:02:37.859143-10:00"
+  "pnl_pct": 11.9,
+  "as_of": "2026-12-11T05:12:36.139803-10:00"
+ },
+ "2026-12-11_rescan_MU_CALL_2026-12-11_740": {
+  "last": 4.35,
+  "last_time": "2026-12-11T05:00:29-10:00",
+  "high": null,
+  "low": null,
+  "source": "chain quote",
+  "pnl_pct": 22.5,
+  "as_of": "2026-12-11T05:12:36.139803-10:00"
+ },
+ "2026-12-11_rescan_WMT_CALL_2026-12-11_127": {
+  "last": 0.32,
+  "last_time": "2026-12-11T05:00:08-10:00",
+  "high": null,
+  "low": null,
+  "source": "chain quote",
+  "pnl_pct": -8.6,
+  "as_of": "2026-12-11T05:12:36.139803-10:00"
+ },
+ "2026-12-11_rescan_TSLA_CALL_2026-12-11_352.5": {
+  "last": 0.87,
+  "last_time": "2026-12-11T05:00:30-10:00",
+  "high": null,
+  "low": null,
+  "source": "chain quote",
+  "pnl_pct": 42.6,
+  "as_of": "2026-12-11T05:12:36.139803-10:00"
+ },
+ "2026-12-11_rescan_AMZN_CALL_2026-12-11_255": {
+  "last": 0.27,
+  "last_time": "2026-12-11T05:00:14-10:00",
+  "high": null,
+  "low": null,
+  "source": "chain quote",
+  "pnl_pct": -18.2,
+  "as_of": "2026-12-11T05:12:36.139803-10:00"
  },
  "_errors": {
-  "2026-12-11_confirm_GLD_PUT_2026-12-11_337": "bars returned but none after lock (4 rows)",
-  "2026-12-11_confirm_IBIT_PUT_2026-12-11_25.5": "bars returned but none after lock (4 rows)",
-  "2026-12-11_confirm_META_CALL_2026-12-11_672.5": "bars returned but none after lock (4 rows)",
-  "2026-12-11_confirm_SLV_PUT_2026-12-11_38.5": "bars returned but none after lock (4 rows)",
-  "2026-12-11_confirm_IONQ_PUT_2026-12-11_28": "bars returned but none after lock (4 rows)"
+  "2026-12-11_confirm_GLD_PUT_2026-12-11_337": "bars returned but none after lock (7 rows)",
+  "2026-12-11_confirm_IBIT_PUT_2026-12-11_25.5": "bars returned but none after lock (6 rows)",
+  "2026-12-11_confirm_META_CALL_2026-12-11_672.5": "bars returned but none after lock (6 rows)",
+  "2026-12-11_confirm_SLV_PUT_2026-12-11_38.5": "bars returned but none after lock (6 rows)",
+  "2026-12-11_confirm_IONQ_PUT_2026-12-11_28": "bars returned but none after lock (6 rows)",
+  "2026-12-11_rescan_MU_CALL_2026-12-11_740": "bars returned but none after lock (7 rows)",
+  "2026-12-11_rescan_WMT_CALL_2026-12-11_127": "bars returned but none after lock (7 rows)",
+  "2026-12-11_rescan_TSLA_CALL_2026-12-11_352.5": "bars returned but none after lock (7 rows)",
+  "2026-12-11_rescan_AMZN_CALL_2026-12-11_255": "bars returned but none after lock (7 rows)"
  }
 }
