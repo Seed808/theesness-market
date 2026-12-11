@@ -1,12 +1,14 @@
 {
  "2026-12-10_rescan_TNA_PUT_2026-12-11_47": {
   "last": 0.9,
-  "last_time": "2026-12-10T20:59:54.728000+00:00",
-  "high": 0.92,
-  "low": 0.68,
-  "source": "schwab last trade",
-  "underlying": 46.7951,
+  "last_time": "2026-12-10T10:59:54-10:00",
+  "high": null,
+  "low": null,
+  "source": "chain quote",
   "pnl_pct": 23.3,
-  "as_of": "2026-12-10T11:52:37.085877-10:00"
+  "as_of": "2026-12-10T19:44:59.483663-10:00"
+ },
+ "_errors": {
+  "2026-12-10_rescan_TNA_PUT_2026-12-11_47": "no 5m bars"
  }
 }
