@@ -1,14 +1,11 @@
 {
  "2026-12-11_rescan_GOOGL_CALL_2026-12-11_270": {
-  "last": 0.69,
-  "last_time": "2026-12-11T07:08:59-10:00",
-  "high": null,
-  "low": null,
-  "source": "chain quote",
-  "pnl_pct": 23.2,
-  "as_of": "2026-12-11T07:22:41.886400-10:00"
- },
- "_errors": {
-  "2026-12-11_rescan_GOOGL_CALL_2026-12-11_270": "bars returned but none after lock (32 rows)"
+  "last": 0.59,
+  "last_time": "2026-12-11T07:15:00-10:00",
+  "high": 0.8,
+  "low": 0.53,
+  "source": "yahoo 5m",
+  "pnl_pct": 5.4,
+  "as_of": "2026-12-11T07:32:56.252353-10:00"
  }
 }
