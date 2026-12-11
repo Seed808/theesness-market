@@ -1,14 +1,63 @@
 {
  "2026-12-10_rescan_TNA_PUT_2026-12-11_47": {
-  "last": 0.66,
-  "last_time": "2026-12-11T04:31:43-10:00",
+  "last": 0.9,
+  "last_time": "2026-12-11T04:45:00-10:00",
+  "high": 0.9,
+  "low": 0.63,
+  "source": "yahoo 5m",
+  "pnl_pct": 23.3,
+  "as_of": "2026-12-11T05:02:37.859143-10:00"
+ },
+ "2026-12-11_confirm_GLD_PUT_2026-12-11_337": {
+  "last": 0.56,
+  "last_time": "2026-12-11T04:49:28-10:00",
   "high": null,
   "low": null,
   "source": "chain quote",
-  "pnl_pct": -9.6,
-  "as_of": "2026-12-11T04:52:35.076960-10:00"
+  "pnl_pct": 43.6,
+  "as_of": "2026-12-11T05:02:37.859143-10:00"
+ },
+ "2026-12-11_confirm_IBIT_PUT_2026-12-11_25.5": {
+  "last": 0.17,
+  "last_time": "2026-12-11T04:49:18-10:00",
+  "high": null,
+  "low": null,
+  "source": "chain quote",
+  "pnl_pct": 0.0,
+  "as_of": "2026-12-11T05:02:37.859143-10:00"
+ },
+ "2026-12-11_confirm_META_CALL_2026-12-11_672.5": {
+  "last": 3.0,
+  "last_time": "2026-12-11T04:47:59-10:00",
+  "high": null,
+  "low": null,
+  "source": "chain quote",
+  "pnl_pct": -8.5,
+  "as_of": "2026-12-11T05:02:37.859143-10:00"
+ },
+ "2026-12-11_confirm_SLV_PUT_2026-12-11_38.5": {
+  "last": 0.11,
+  "last_time": "2026-12-11T04:49:09-10:00",
+  "high": null,
+  "low": null,
+  "source": "chain quote",
+  "pnl_pct": 0.0,
+  "as_of": "2026-12-11T05:02:37.859143-10:00"
+ },
+ "2026-12-11_confirm_IONQ_PUT_2026-12-11_28": {
+  "last": 0.4,
+  "last_time": "2026-12-11T04:47:51-10:00",
+  "high": null,
+  "low": null,
+  "source": "chain quote",
+  "pnl_pct": -4.8,
+  "as_of": "2026-12-11T05:02:37.859143-10:00"
  },
  "_errors": {
-  "2026-12-10_rescan_TNA_PUT_2026-12-11_47": "no 5m bars"
+  "2026-12-11_confirm_GLD_PUT_2026-12-11_337": "bars returned but none after lock (4 rows)",
+  "2026-12-11_confirm_IBIT_PUT_2026-12-11_25.5": "bars returned but none after lock (4 rows)",
+  "2026-12-11_confirm_META_CALL_2026-12-11_672.5": "bars returned but none after lock (4 rows)",
+  "2026-12-11_confirm_SLV_PUT_2026-12-11_38.5": "bars returned but none after lock (4 rows)",
+  "2026-12-11_confirm_IONQ_PUT_2026-12-11_28": "bars returned but none after lock (4 rows)"
  }
 }
