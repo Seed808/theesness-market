@@ -19,7 +19,12 @@
    "at": "2026-12-11T05:02:37.859143-10:00"
   }
  },
- "pending": null,
+ "pending": {
+  "regime": "CHOP",
+  "clean": false,
+  "why": "SPY +0.14% from VWAP, 15m flat; QQQ +0.18% from VWAP, 15m flat",
+  "at": "2026-12-11T09:02:33.187991-10:00"
+ },
  "history": [
   {
    "regime": "BEAR",
@@ -44,9 +49,9 @@
   }
  ],
  "last_reading": {
-  "regime": "BULL",
-  "clean": true,
-  "why": "ES green (+0.85%), NQ green (+1.71%), YM green (+0.31%); ES+YM green \u2192 NO put setups",
-  "at": "2026-12-11T08:52:31.641899-10:00"
+  "regime": "CHOP",
+  "clean": false,
+  "why": "SPY +0.14% from VWAP, 15m flat; QQQ +0.18% from VWAP, 15m flat",
+  "at": "2026-12-11T09:02:33.187991-10:00"
  }
 }
