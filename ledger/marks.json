@@ -1,23 +1,33 @@
 {
  "2026-12-11_rescan_ORCL_CALL_2026-12-11_98.5": {
-  "last": 0.5,
-  "last_time": "2026-12-11T07:45:00-10:00",
+  "last": 0.54,
+  "last_time": "2026-12-11T07:55:00-10:00",
   "high": 0.63,
   "low": 0.5,
   "source": "yahoo 5m",
-  "pnl_pct": 38.9,
-  "as_of": "2026-12-11T08:02:37.271427-10:00"
+  "pnl_pct": 50.0,
+  "as_of": "2026-12-11T08:12:44.841934-10:00"
  },
  "2026-12-11_rescan_SPX_CALL_2026-12-11_7125": {
   "last": 5.2,
-  "last_time": "2026-12-11T07:49:22-10:00",
+  "last_time": "2026-12-11T07:58:57-10:00",
   "high": null,
   "low": null,
   "source": "chain quote",
   "pnl_pct": -8.0,
-  "as_of": "2026-12-11T08:02:37.271427-10:00"
+  "as_of": "2026-12-11T08:12:44.841934-10:00"
+ },
+ "2026-12-11_rescan_AAPL_CALL_2026-12-11_345": {
+  "last": 0.11,
+  "last_time": "2026-12-11T07:58:51-10:00",
+  "high": null,
+  "low": null,
+  "source": "chain quote",
+  "pnl_pct": -8.3,
+  "as_of": "2026-12-11T08:12:44.841934-10:00"
  },
  "_errors": {
-  "2026-12-11_rescan_SPX_CALL_2026-12-11_7125": "bars returned but none after lock (40 rows)"
+  "2026-12-11_rescan_SPX_CALL_2026-12-11_7125": "bars returned but none after lock (42 rows)",
+  "2026-12-11_rescan_AAPL_CALL_2026-12-11_345": "bars returned but none after lock (42 rows)"
  }
 }
