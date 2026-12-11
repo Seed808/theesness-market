@@ -1,9 +1,9 @@
 {
- "built_for": "2026-12-10",
- "built_at": "2026-12-10T11:22:38.094446-10:00",
+ "built_for": "2026-12-11",
+ "built_at": "2026-12-11T11:22:38.990052-10:00",
  "range": [
-  "2026-10-01",
-  "2026-12-10"
+  "2026-10-02",
+  "2026-12-11"
  ],
  "params": {
   "move_pct": 0.3,
@@ -12,7 +12,7 @@
   "flat_band_pct": 0.1,
   "vix_confirm_pct": 2.0
  },
- "unscored_days": 12,
+ "unscored_days": 13,
  "vix_premarket_bar_days": 50,
  "summary": [
   {
@@ -109,22 +109,48 @@
    "regime": "BULL",
    "clean": false,
    "SPY": {
-    "days": 6,
+    "days": 5,
     "win": 3,
-    "loss": 1,
+    "loss": 0,
     "none": 2,
-    "win_pct": 75.0
+    "win_pct": 100.0
    },
    "QQQ": {
-    "days": 6,
+    "days": 5,
     "win": 3,
-    "loss": 2,
+    "loss": 1,
     "none": 1,
-    "win_pct": 60.0
+    "win_pct": 75.0
    }
   }
  ],
  "days": [
+  {
+   "date": "2026-12-11",
+   "regime": "MIXED",
+   "favored": null,
+   "clean": false,
+   "vix_confirms": false,
+   "index_confirms": false,
+   "chg": {
+    "ES": -0.07,
+    "NQ": 0.12,
+    "YM": -0.12,
+    "VIX": -0.53,
+    "SPY": -0.01,
+    "QQQ": 0.17
+   },
+   "premarket_bar": {
+    "ES": true,
+    "NQ": true,
+    "YM": true,
+    "VIX": true,
+    "SPY": true,
+    "QQQ": true
+   },
+   "SPY": "\u2014",
+   "QQQ": "\u2014"
+  },
   {
    "date": "2026-12-10",
    "regime": "BEAR",
@@ -1398,32 +1424,6 @@
    },
    "SPY": "LOSS",
    "QQQ": "WIN"
-  },
-  {
-   "date": "2026-10-01",
-   "regime": "BULL",
-   "favored": "C",
-   "clean": false,
-   "vix_confirms": false,
-   "index_confirms": true,
-   "chg": {
-    "ES": 0.23,
-    "NQ": 0.38,
-    "YM": 0.2,
-    "VIX": 0.61,
-    "SPY": 0.26,
-    "QQQ": 0.44
-   },
-   "premarket_bar": {
-    "ES": true,
-    "NQ": true,
-    "YM": true,
-    "VIX": true,
-    "SPY": true,
-    "QQQ": true
-   },
-   "SPY": "LOSS",
-   "QQQ": "LOSS"
   }
  ]
 }

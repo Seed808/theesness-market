@@ -26,7 +26,7 @@
    "liq_fails": 0
   }
  },
- "last_run": "2026-12-10",
+ "last_run": "2026-12-11",
  "log": [
   {
    "on": "2026-11-16",
@@ -133,8 +133,8 @@
    "why": "avg volume 516,535 < 1,000,000"
   },
   "CSCO": {
-   "on": "2026-12-10",
-   "why": "calls: OI 433 < 500; puts: OI 311 < 500"
+   "on": "2026-12-11",
+   "why": "no option chain"
   },
   "F": {
    "on": "2026-12-01",
@@ -145,16 +145,16 @@
    "why": "puts: OI 456 < 500"
   },
   "KO": {
-   "on": "2026-12-10",
-   "why": "calls: spread 47.1% > 10.0%; puts: spread 20.2% > 10.0%"
+   "on": "2026-12-11",
+   "why": "no option chain"
   },
   "T": {
-   "on": "2026-12-10",
-   "why": "calls: spread 30.8% > 10.0%; puts: spread 166.7% > 10.0%"
+   "on": "2026-12-11",
+   "why": "no option chain"
   },
   "DIS": {
-   "on": "2026-12-10",
-   "why": "calls: OI 443 < 500; puts: spread 60.9% > 10.0%"
+   "on": "2026-12-11",
+   "why": "no option chain"
   },
   "POLA": {
    "on": "2026-11-20",
@@ -181,8 +181,8 @@
    "why": "no 0DTE expiry (Friday/pre-holiday rule)"
   },
   "NKE": {
-   "on": "2026-12-10",
-   "why": "calls: spread 22.2% > 10.0%; puts: spread 11.3% > 10.0%"
+   "on": "2026-12-11",
+   "why": "no option chain"
   },
   "GMM": {
    "on": "2026-11-20",
@@ -197,8 +197,8 @@
    "why": "no option chain"
   },
   "PFE": {
-   "on": "2026-12-10",
-   "why": "calls: spread 66.7% > 10.0%; puts: spread 25.0% > 10.0%"
+   "on": "2026-12-11",
+   "why": "no option chain"
   },
   "MMM": {
    "on": "2026-11-25",
@@ -289,8 +289,8 @@
    "why": "no expiry between tomorrow and Fri 12/11"
   },
   "INV": {
-   "on": "2026-12-10",
-   "why": "no 0DTE expiry (Friday/pre-holiday rule)"
+   "on": "2026-12-11",
+   "why": "no option chain"
   },
   "SRTM": {
    "on": "2026-12-07",
@@ -305,47 +305,47 @@
    "why": "avg volume 879,873 < 1,000,000"
   },
   "AMOD": {
-   "on": "2026-12-10",
+   "on": "2026-12-11",
    "why": "no option chain"
   },
   "FFAI": {
-   "on": "2026-12-10",
+   "on": "2026-12-11",
    "why": "no option chain"
   },
   "IBM": {
-   "on": "2026-12-10",
-   "why": "calls: spread 41.8% > 10.0%; puts: OI 229 < 500"
+   "on": "2026-12-11",
+   "why": "no option chain"
   },
   "CMCSA": {
-   "on": "2026-12-10",
-   "why": "calls: spread 104.3% > 10.0%; puts: OI 273 < 500"
+   "on": "2026-12-11",
+   "why": "no option chain"
   },
   "WFF": {
-   "on": "2026-12-10",
+   "on": "2026-12-11",
    "why": "no option chain"
   },
   "AUID": {
-   "on": "2026-12-10",
+   "on": "2026-12-11",
    "why": "no option chain"
   },
   "ZCMD": {
-   "on": "2026-12-10",
+   "on": "2026-12-11",
    "why": "no option chain"
   },
   "FAMI": {
-   "on": "2026-12-10",
+   "on": "2026-12-11",
    "why": "no option chain"
   },
   "RKT": {
-   "on": "2026-12-10",
-   "why": "calls: spread 37.0% > 10.0%; puts: spread 82.4% > 10.0%"
+   "on": "2026-12-11",
+   "why": "no option chain"
   },
   "OLOX": {
-   "on": "2026-12-10",
+   "on": "2026-12-11",
    "why": "no option chain"
   },
   "RUBI": {
-   "on": "2026-12-10",
+   "on": "2026-12-11",
    "why": "no option chain"
   }
  }
