@@ -1,9 +1,9 @@
 {
- "built_for": "2026-12-11",
- "built_at": "2026-12-11T11:22:38.990052-10:00",
+ "built_for": "2026-12-14",
+ "built_at": "2026-12-14T11:22:31.443859-10:00",
  "range": [
-  "2026-10-02",
-  "2026-12-11"
+  "2026-10-05",
+  "2026-12-14"
  ],
  "params": {
   "move_pct": 0.3,
@@ -91,40 +91,66 @@
    "regime": "BULL",
    "clean": true,
    "SPY": {
-    "days": 10,
+    "days": 9,
     "win": 6,
-    "loss": 4,
-    "none": 0,
-    "win_pct": 60.0
-   },
-   "QQQ": {
-    "days": 10,
-    "win": 7,
     "loss": 3,
     "none": 0,
-    "win_pct": 70.0
+    "win_pct": 66.7
+   },
+   "QQQ": {
+    "days": 9,
+    "win": 6,
+    "loss": 3,
+    "none": 0,
+    "win_pct": 66.7
    }
   },
   {
    "regime": "BULL",
    "clean": false,
    "SPY": {
-    "days": 5,
-    "win": 3,
-    "loss": 0,
-    "none": 2,
-    "win_pct": 100.0
-   },
-   "QQQ": {
-    "days": 5,
+    "days": 6,
     "win": 3,
     "loss": 1,
-    "none": 1,
+    "none": 2,
     "win_pct": 75.0
+   },
+   "QQQ": {
+    "days": 6,
+    "win": 4,
+    "loss": 1,
+    "none": 1,
+    "win_pct": 80.0
    }
   }
  ],
  "days": [
+  {
+   "date": "2026-12-14",
+   "regime": "BULL",
+   "favored": "C",
+   "clean": false,
+   "vix_confirms": false,
+   "index_confirms": true,
+   "chg": {
+    "ES": 1.21,
+    "NQ": 0.19,
+    "YM": 1.14,
+    "VIX": 0.47,
+    "SPY": 0.34,
+    "QQQ": 0.2
+   },
+   "premarket_bar": {
+    "ES": true,
+    "NQ": true,
+    "YM": true,
+    "VIX": true,
+    "SPY": true,
+    "QQQ": true
+   },
+   "SPY": "LOSS",
+   "QQQ": "WIN"
+  },
   {
    "date": "2026-12-11",
    "regime": "MIXED",
@@ -1398,32 +1424,6 @@
    },
    "SPY": "LOSS",
    "QQQ": "LOSS"
-  },
-  {
-   "date": "2026-10-02",
-   "regime": "BULL",
-   "favored": "C",
-   "clean": true,
-   "vix_confirms": true,
-   "index_confirms": true,
-   "chg": {
-    "ES": 0.95,
-    "NQ": 1.33,
-    "YM": 1.03,
-    "VIX": -5.25,
-    "SPY": 0.96,
-    "QQQ": 1.32
-   },
-   "premarket_bar": {
-    "ES": true,
-    "NQ": true,
-    "YM": true,
-    "VIX": true,
-    "SPY": true,
-    "QQQ": true
-   },
-   "SPY": "LOSS",
-   "QQQ": "WIN"
   }
  ]
 }
