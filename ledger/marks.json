@@ -1,54 +1,54 @@
 {
  "2026-12-15_rescan_COIN_PUT_2026-12-18_91": {
-  "last": 2.68,
-  "last_time": "2026-12-15T05:08:48-10:00",
+  "last": 3.17,
+  "last_time": "2026-12-15T05:14:38-10:00",
   "high": null,
   "low": null,
   "source": "chain quote",
-  "pnl_pct": -2.9,
-  "as_of": "2026-12-15T05:22:39.773806-10:00"
+  "pnl_pct": 14.9,
+  "as_of": "2026-12-15T05:30:14.280988-10:00"
  },
  "2026-12-15_rescan_SPCX_CALL_2026-12-18_150": {
-  "last": 2.81,
-  "last_time": "2026-12-15T05:08:49-10:00",
+  "last": 2.84,
+  "last_time": "2026-12-15T05:14:52-10:00",
   "high": null,
   "low": null,
   "source": "chain quote",
-  "pnl_pct": 0.0,
-  "as_of": "2026-12-15T05:22:39.773806-10:00"
+  "pnl_pct": 1.1,
+  "as_of": "2026-12-15T05:30:14.280988-10:00"
  },
  "2026-12-15_rescan_SPX_PUT_2026-12-18_6980": {
-  "last": 70.0,
-  "last_time": "2026-12-15T05:07:13-10:00",
+  "last": 81.85,
+  "last_time": "2026-12-15T05:14:12-10:00",
   "high": null,
   "low": null,
   "source": "chain quote",
-  "pnl_pct": 2.2,
-  "as_of": "2026-12-15T05:22:39.773806-10:00"
+  "pnl_pct": 19.5,
+  "as_of": "2026-12-15T05:30:14.280988-10:00"
  },
  "2026-12-15_rescan_XLF_PUT_2026-12-18_53": {
-  "last": 0.41,
-  "last_time": "2026-12-15T05:08:57-10:00",
+  "last": 0.46,
+  "last_time": "2026-12-15T05:13:02-10:00",
   "high": null,
   "low": null,
   "source": "chain quote",
-  "pnl_pct": 2.5,
-  "as_of": "2026-12-15T05:22:39.773806-10:00"
+  "pnl_pct": 15.0,
+  "as_of": "2026-12-15T05:30:14.280988-10:00"
  },
  "2026-12-15_rescan_CRWV_CALL_2026-12-18_41": {
-  "last": 1.81,
-  "last_time": "2026-12-15T05:07:22-10:00",
+  "last": 1.75,
+  "last_time": "2026-12-15T05:11:22-10:00",
   "high": null,
   "low": null,
   "source": "chain quote",
-  "pnl_pct": 0.0,
-  "as_of": "2026-12-15T05:22:39.773806-10:00"
+  "pnl_pct": -3.3,
+  "as_of": "2026-12-15T05:30:14.280988-10:00"
  },
  "_errors": {
-  "2026-12-15_rescan_COIN_PUT_2026-12-18_91": "bars returned but none after lock (7 rows)",
-  "2026-12-15_rescan_SPCX_CALL_2026-12-18_150": "bars returned but none after lock (8 rows)",
-  "2026-12-15_rescan_SPX_PUT_2026-12-18_6980": "bars returned but none after lock (6 rows)",
-  "2026-12-15_rescan_XLF_PUT_2026-12-18_53": "bars returned but none after lock (8 rows)",
-  "2026-12-15_rescan_CRWV_CALL_2026-12-18_41": "bars returned but none after lock (8 rows)"
+  "2026-12-15_rescan_COIN_PUT_2026-12-18_91": "bars returned but none after lock (8 rows)",
+  "2026-12-15_rescan_SPCX_CALL_2026-12-18_150": "bars returned but none after lock (9 rows)",
+  "2026-12-15_rescan_SPX_PUT_2026-12-18_6980": "bars returned but none after lock (7 rows)",
+  "2026-12-15_rescan_XLF_PUT_2026-12-18_53": "bars returned but none after lock (9 rows)",
+  "2026-12-15_rescan_CRWV_CALL_2026-12-18_41": "bars returned but none after lock (9 rows)"
  }
 }
