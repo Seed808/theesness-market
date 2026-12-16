@@ -6,27 +6,27 @@
   "low": 3.18,
   "source": "yahoo 5m",
   "pnl_pct": 118.9,
-  "as_of": "2026-12-16T07:42:31.667119-10:00"
+  "as_of": "2026-12-16T07:52:33.031114-10:00"
  },
  "2026-12-16_rescan_SMCI_CALL_2026-12-18_22.5": {
-  "last": 0.56,
-  "last_time": "2026-12-16T07:25:00-10:00",
+  "last": 0.59,
+  "last_time": "2026-12-16T07:35:00-10:00",
   "high": 0.62,
   "low": 0.53,
   "source": "yahoo 5m",
-  "pnl_pct": 9.8,
-  "as_of": "2026-12-16T07:42:31.667119-10:00"
+  "pnl_pct": 15.7,
+  "as_of": "2026-12-16T07:52:33.031114-10:00"
  },
  "2026-12-16_rescan_SOXL_CALL_2026-12-18_34": {
-  "last": 2.27,
-  "last_time": "2026-12-16T07:28:47-10:00",
+  "last": 2.38,
+  "last_time": "2026-12-16T07:38:20-10:00",
   "high": null,
   "low": null,
   "source": "chain quote",
-  "pnl_pct": -6.2,
-  "as_of": "2026-12-16T07:42:31.667119-10:00"
+  "pnl_pct": -1.7,
+  "as_of": "2026-12-16T07:52:33.031114-10:00"
  },
  "_errors": {
-  "2026-12-16_rescan_SOXL_CALL_2026-12-18_34": "bars returned but none after lock (36 rows)"
+  "2026-12-16_rescan_SOXL_CALL_2026-12-18_34": "bars returned but none after lock (38 rows)"
  }
 }
