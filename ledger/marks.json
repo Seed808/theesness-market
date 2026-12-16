@@ -1,42 +1,72 @@
 {
  "2026-12-15_rescan_MSTR_PUT_2026-12-18_57": {
-  "last": 3.73,
-  "last_time": "2026-12-16T04:45:00-10:00",
-  "high": 3.73,
+  "last": 4.3,
+  "last_time": "2026-12-16T04:55:00-10:00",
+  "high": 4.3,
   "low": 3.18,
   "source": "yahoo 5m",
-  "pnl_pct": 60.1,
-  "as_of": "2026-12-16T05:02:36.544378-10:00"
+  "pnl_pct": 84.5,
+  "as_of": "2026-12-16T05:12:38.649860-10:00"
  },
  "2026-12-15_rescan_CVNA_PUT_2026-12-18_76": {
-  "last": 1.46,
-  "last_time": "2026-12-16T04:45:00-10:00",
-  "high": 1.5,
+  "last": 1.6,
+  "last_time": "2026-12-16T04:50:00-10:00",
+  "high": 1.6,
   "low": 1.33,
   "source": "yahoo 5m",
-  "pnl_pct": -2.7,
-  "as_of": "2026-12-16T05:02:36.544378-10:00"
+  "pnl_pct": 6.7,
+  "as_of": "2026-12-16T05:12:38.649860-10:00"
  },
  "2026-12-16_confirm_NFLX_CALL_2026-12-18_59": {
-  "last": 0.79,
-  "last_time": "2026-12-16T04:49:23-10:00",
+  "last": 0.78,
+  "last_time": "2026-12-16T04:58:20-10:00",
   "high": null,
   "low": null,
   "source": "chain quote",
-  "pnl_pct": -3.7,
-  "as_of": "2026-12-16T05:02:36.544378-10:00"
+  "pnl_pct": -4.9,
+  "as_of": "2026-12-16T05:12:38.649860-10:00"
  },
  "2026-12-16_confirm_SNDK_CALL_2026-12-18_91.25": {
-  "last": 3.0,
-  "last_time": "2026-12-16T04:49:15-10:00",
+  "last": 2.85,
+  "last_time": "2026-12-16T04:57:23-10:00",
+  "high": null,
+  "low": null,
+  "source": "chain quote",
+  "pnl_pct": -5.0,
+  "as_of": "2026-12-16T05:12:38.649860-10:00"
+ },
+ "2026-12-16_rescan_PANW_CALL_2026-12-18_460": {
+  "last": 6.42,
+  "last_time": "2026-12-16T04:57:01-10:00",
+  "high": null,
+  "low": null,
+  "source": "chain quote",
+  "pnl_pct": 5.8,
+  "as_of": "2026-12-16T05:12:38.649860-10:00"
+ },
+ "2026-12-16_rescan_PLTR_CALL_2026-12-18_182.5": {
+  "last": 2.49,
+  "last_time": "2026-12-16T04:57:54-10:00",
   "high": null,
   "low": null,
   "source": "chain quote",
   "pnl_pct": 0.0,
-  "as_of": "2026-12-16T05:02:36.544378-10:00"
+  "as_of": "2026-12-16T05:12:38.649860-10:00"
+ },
+ "2026-12-16_rescan_CRWV_CALL_2026-12-18_46": {
+  "last": 1.06,
+  "last_time": "2026-12-16T04:57:32-10:00",
+  "high": null,
+  "low": null,
+  "source": "chain quote",
+  "pnl_pct": 0.0,
+  "as_of": "2026-12-16T05:12:38.649860-10:00"
  },
  "_errors": {
-  "2026-12-16_confirm_NFLX_CALL_2026-12-18_59": "bars returned but none after lock (4 rows)",
-  "2026-12-16_confirm_SNDK_CALL_2026-12-18_91.25": "bars returned but none after lock (4 rows)"
+  "2026-12-16_confirm_NFLX_CALL_2026-12-18_59": "bars returned but none after lock (6 rows)",
+  "2026-12-16_confirm_SNDK_CALL_2026-12-18_91.25": "bars returned but none after lock (6 rows)",
+  "2026-12-16_rescan_PANW_CALL_2026-12-18_460": "bars returned but none after lock (5 rows)",
+  "2026-12-16_rescan_PLTR_CALL_2026-12-18_182.5": "bars returned but none after lock (6 rows)",
+  "2026-12-16_rescan_CRWV_CALL_2026-12-18_46": "bars returned but none after lock (6 rows)"
  }
 }
