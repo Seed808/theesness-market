@@ -1,23 +1,20 @@
 {
  "2026-12-15_rescan_MSTR_PUT_2026-12-18_57": {
-  "last": 5.2,
-  "last_time": "2026-12-16T06:45:00-10:00",
+  "last": 5.1,
+  "last_time": "2026-12-16T06:50:00-10:00",
   "high": 5.75,
   "low": 3.18,
   "source": "yahoo 5m",
-  "pnl_pct": 123.2,
-  "as_of": "2026-12-16T07:02:34.765415-10:00"
+  "pnl_pct": 118.9,
+  "as_of": "2026-12-16T07:12:46.645431-10:00"
  },
  "2026-12-16_rescan_SMCI_CALL_2026-12-18_22.5": {
-  "last": 0.65,
-  "last_time": "2026-12-16T06:48:20-10:00",
-  "high": null,
-  "low": null,
-  "source": "chain quote",
-  "pnl_pct": 27.5,
-  "as_of": "2026-12-16T07:02:34.765415-10:00"
- },
- "_errors": {
-  "2026-12-16_rescan_SMCI_CALL_2026-12-18_22.5": "bars returned but none after lock (28 rows)"
+  "last": 0.53,
+  "last_time": "2026-12-16T06:55:00-10:00",
+  "high": 0.53,
+  "low": 0.53,
+  "source": "yahoo 5m",
+  "pnl_pct": 3.9,
+  "as_of": "2026-12-16T07:12:46.645431-10:00"
  }
 }
