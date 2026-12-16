@@ -1,0 +1,26 @@
+{
+ "checks": {
+  "premarket": {
+   "regime": "BULL",
+   "clean": true,
+   "favored": "C",
+   "at": "2026-12-16T04:12:42.235304-10:00"
+  }
+ },
+ "pending": null,
+ "history": [
+  {
+   "regime": "BULL",
+   "clean": true,
+   "why": "ES green (+1.50%), NQ green (+2.49%), YM green (+0.80%); ES+YM green \u2192 NO put setups",
+   "at": "2026-12-16T04:12:42.235304-10:00",
+   "source": "pre-market read"
+  }
+ ],
+ "last_reading": {
+  "regime": "BULL",
+  "clean": true,
+  "why": "ES green (+1.50%), NQ green (+2.49%), YM green (+0.80%); ES+YM green \u2192 NO put setups",
+  "at": "2026-12-16T04:12:42.235304-10:00"
+ }
+}
