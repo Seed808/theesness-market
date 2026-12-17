@@ -1,6 +1,6 @@
 {
 "SPY": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -46,9 +46,14 @@
 ]
 },
 "QQQ": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-12-17T01:30:00-10:00",
+"Macro Insights: Seeking Alpha Analysts Share Their Outlook For 2027",
+"finnhub/SeekingAlpha"
+],
 [
 "2026-12-16T23:57:00-10:00",
 "S&P 500's 4-Month Slide Sparks a Safety Rush, But Semiconductor ETFs Have a Different Story to Tell",
@@ -83,18 +88,18 @@
 "2026-12-16T23:00:00-10:00",
 "Forget Nvidia: A Better Way To Aggressively Ride A Tech Rebound",
 "finnhub/SeekingAlpha"
-],
-[
-"2026-12-16T22:56:46-10:00",
-"The Tide Is Turning For A Santa Claus Rally",
-"finnhub/SeekingAlpha"
 ]
 ]
 },
 "IWM": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-12-17T01:30:00-10:00",
+"Macro Insights: Seeking Alpha Analysts Share Their Outlook For 2027",
+"finnhub/SeekingAlpha"
+],
 [
 "2026-12-16T23:26:10-10:00",
 "U.S. Financials 2027 Outlook: Higher Rates, AI Tailwinds, But Risks Are Rising",
@@ -129,18 +134,18 @@
 "2026-12-16T20:20:00-10:00",
 "U.S. Flash PMI Signals Abrupt Economic Slowdown As Manufacturing Output Contracts",
 "finnhub/SeekingAlpha"
-],
-[
-"2026-12-16T17:23:00-10:00",
-"Was Last Week's Flirt With A Market Correction Just A Pause En Route To Bear Market?",
-"finnhub/SeekingAlpha"
 ]
 ]
 },
 "DIA": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-12-17T01:30:00-10:00",
+"Macro Insights: Seeking Alpha Analysts Share Their Outlook For 2027",
+"finnhub/SeekingAlpha"
+],
 [
 "2026-12-16T23:37:42-10:00",
 "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Futures Rise as Trump Expands White House AI Accord \u2014 MU, LEN, NKE, XOM in Focus (UPDATED)",
@@ -175,18 +180,18 @@
 "2026-12-16T21:39:38-10:00",
 "Reported Earlier, 'Global M&A Value Surges to $5.6 Trillion in 2026, Driven by AI Megadeals; The dollar value of mergers and acquisitions rose 9% from 2025' - W",
 "finnhub/Benzinga"
-],
-[
-"2026-12-16T21:15:00-10:00",
-"2027 Market Outlook: Nobody Is Coming To Save Wall Street",
-"finnhub/SeekingAlpha"
 ]
 ]
 },
 "SPX": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-12-17T01:30:00-10:00",
+"Macro Insights: Seeking Alpha Analysts Share Their Outlook For 2027",
+"finnhub/SeekingAlpha"
+],
 [
 "2026-12-16T23:26:10-10:00",
 "U.S. Financials 2027 Outlook: Higher Rates, AI Tailwinds, But Risks Are Rising",
@@ -221,16 +226,11 @@
 "2026-12-16T20:51:27-10:00",
 "2027 Market Outlook: Technology Will Lead, But Selectivity Will Be Key",
 "finnhub/SeekingAlpha"
-],
-[
-"2026-12-16T09:46:31-10:00",
-"The Dallas Federal Reserve Energy Survey Oil And Gas Outlook Fourth Quarter Results",
-"finnhub/SeekingAlpha"
 ]
 ]
 },
 "TQQQ": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -251,7 +251,7 @@
 ]
 },
 "SMH": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -297,7 +297,7 @@
 ]
 },
 "SOXL": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -308,7 +308,7 @@
 ]
 },
 "XLF": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -354,7 +354,7 @@
 ]
 },
 "XLE": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -400,9 +400,14 @@
 ]
 },
 "GLD": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-12-17T01:30:00-10:00",
+"Macro Insights: Seeking Alpha Analysts Share Their Outlook For 2027",
+"finnhub/SeekingAlpha"
+],
 [
 "2026-12-17T00:10:32-10:00",
 "Gold: The Bears Haven't Won Yet",
@@ -437,16 +442,11 @@
 "2026-12-16T15:41:00-10:00",
 "A 65-Year-Old Retiree Has $250,000 in Gold. Her Fund Charges $1,000 a Year, and Over Gold\u2019s Last 20 Years a Cheaper Fund Would Have Left Her $86,000 More",
 "finnhub/Yahoo"
-],
-[
-"2026-12-16T14:08:00-10:00",
-"On Aug. 15, 1971, Gold\u2019s Official Price Was $35 an Ounce. A 22-Year-Old Ray Dalio Was on the Stock Exchange Floor the Next Morning. Gold Has Since Risen More Th",
-"finnhub/Yahoo"
 ]
 ]
 },
 "SLV": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -467,7 +467,7 @@
 ]
 },
 "TLT": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -513,7 +513,7 @@
 ]
 },
 "IBIT": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -559,7 +559,7 @@
 ]
 },
 "TNA": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -570,12 +570,12 @@
 ]
 },
 "UVXY": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": []
 },
 "AAPL": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -621,7 +621,7 @@
 ]
 },
 "AMAT": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -667,7 +667,7 @@
 ]
 },
 "AMD": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -713,7 +713,7 @@
 ]
 },
 "AMZN": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -759,7 +759,7 @@
 ]
 },
 "APLD": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -805,7 +805,7 @@
 ]
 },
 "APP": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -851,7 +851,7 @@
 ]
 },
 "ASTS": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -897,7 +897,7 @@
 ]
 },
 "AVGO": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -943,7 +943,7 @@
 ]
 },
 "BA": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -989,7 +989,7 @@
 ]
 },
 "BAC": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1035,12 +1035,12 @@
 ]
 },
 "BILI": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": []
 },
 "CIFR": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1086,7 +1086,7 @@
 ]
 },
 "COIN": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1132,7 +1132,7 @@
 ]
 },
 "CRM": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1178,7 +1178,7 @@
 ]
 },
 "CRWV": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1224,7 +1224,7 @@
 ]
 },
 "CVNA": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1270,7 +1270,7 @@
 ]
 },
 "DKNG": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1301,7 +1301,7 @@
 ]
 },
 "GOOGL": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1347,7 +1347,7 @@
 ]
 },
 "HOOD": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1393,7 +1393,7 @@
 ]
 },
 "INTC": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1439,7 +1439,7 @@
 ]
 },
 "IONQ": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1485,7 +1485,7 @@
 ]
 },
 "IREN": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1531,7 +1531,7 @@
 ]
 },
 "JPM": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1577,7 +1577,7 @@
 ]
 },
 "MARA": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1608,7 +1608,7 @@
 ]
 },
 "META": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1654,7 +1654,7 @@
 ]
 },
 "MSFT": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1700,7 +1700,7 @@
 ]
 },
 "MSTR": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1746,7 +1746,7 @@
 ]
 },
 "MU": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1792,7 +1792,7 @@
 ]
 },
 "NFLX": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1838,7 +1838,7 @@
 ]
 },
 "NVDA": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1884,7 +1884,7 @@
 ]
 },
 "OKLO": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1930,7 +1930,7 @@
 ]
 },
 "ORCL": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1976,7 +1976,7 @@
 ]
 },
 "PLTR": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2022,7 +2022,7 @@
 ]
 },
 "PLUG": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2053,7 +2053,7 @@
 ]
 },
 "PYPL": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2099,7 +2099,7 @@
 ]
 },
 "QCOM": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2145,7 +2145,7 @@
 ]
 },
 "RKLB": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2191,7 +2191,7 @@
 ]
 },
 "SHOP": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2237,7 +2237,7 @@
 ]
 },
 "SMCI": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2283,7 +2283,7 @@
 ]
 },
 "SOFI": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2329,7 +2329,7 @@
 ]
 },
 "TSLA": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2375,7 +2375,7 @@
 ]
 },
 "TSM": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2421,7 +2421,7 @@
 ]
 },
 "UBER": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2467,7 +2467,7 @@
 ]
 },
 "WMT": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2513,7 +2513,7 @@
 ]
 },
 "XOM": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2530,6 +2530,11 @@
 "2026-12-17T03:31:44-10:00",
 "XLE Looks Cheap Against Stocks, But Pricey Against Oil",
 "finnhub/Yahoo"
+],
+[
+"2026-12-17T01:07:22-10:00",
+"ExxonMobil: The War Premium Is Dissipating",
+"finnhub/SeekingAlpha"
 ],
 [
 "2026-12-16T23:37:42-10:00",
@@ -2550,16 +2555,11 @@
 "2026-12-16T21:50:33-10:00",
 "ExxonMobil Expands LNG Portfolio With Major Papua New Guinea Project",
 "finnhub/Benzinga"
-],
-[
-"2026-12-16T21:35:02-10:00",
-"Chevron Moves to Tap One of the World's Biggest Oilfields",
-"finnhub/Benzinga"
 ]
 ]
 },
 "CRWD": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2605,7 +2605,7 @@
 ]
 },
 "PANW": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2651,7 +2651,7 @@
 ]
 },
 "ZS": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2697,7 +2697,7 @@
 ]
 },
 "FTNT": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2743,7 +2743,7 @@
 ]
 },
 "NET": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2789,7 +2789,7 @@
 ]
 },
 "ANT": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2835,7 +2835,7 @@
 ]
 },
 "HD": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2881,7 +2881,7 @@
 ]
 },
 "MRVL": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2927,7 +2927,7 @@
 ]
 },
 "SNDK": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2973,7 +2973,7 @@
 ]
 },
 "SPCX": {
-"fetched": "2026-12-17T06:22:43.900045-10:00",
+"fetched": "2026-12-17T07:32:31.245680-10:00",
 "src": "finnhub",
 "items": [
 [
