@@ -1,0 +1,36 @@
+{
+ "trade_date": "2026-12-17",
+ "ran_at": "2026-12-17T04:32:42.188869-10:00",
+ "cards": {
+  "2026-12-17_premarket_AMD_CALL_2026-12-18_480": {
+   "price": 8.57,
+   "time": "2026-12-16T10:59:51-10:00",
+   "source": "chain quote",
+   "underlying": null
+  },
+  "2026-12-17_premarket_META_CALL_2026-12-18_702.5": {
+   "price": 5.1,
+   "time": "2026-12-16T10:58:59-10:00",
+   "source": "chain quote",
+   "underlying": null
+  },
+  "2026-12-17_premarket_AAPL_CALL_2026-12-18_330": {
+   "price": 1.95,
+   "time": "2026-12-16T10:59:58-10:00",
+   "source": "chain quote",
+   "underlying": null
+  },
+  "2026-12-17_premarket_NVDA_CALL_2026-12-18_131": {
+   "price": 2.42,
+   "time": "2026-12-16T10:59:59-10:00",
+   "source": "chain quote",
+   "underlying": null
+  },
+  "2026-12-17_premarket_QQQ_CALL_2026-12-18_650": {
+   "price": 5.72,
+   "time": "2026-12-16T11:14:57-10:00",
+   "source": "chain quote",
+   "underlying": null
+  }
+ }
+}
