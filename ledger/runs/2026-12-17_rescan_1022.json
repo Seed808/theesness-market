@@ -1,0 +1,100 @@
+{
+ "trade_date": "2026-12-17",
+ "mode": "rescan",
+ "ran_at": "2026-12-17T10:22:46.450748-10:00",
+ "test": false,
+ "open_hst": "2026-12-17T04:30:00-10:00",
+ "close_hst": "2026-12-17T11:00:00-10:00",
+ "early_close": false,
+ "bias": {
+  "regime": "BULL",
+  "favored": "C",
+  "clean": true,
+  "notes": [
+   "ES green (+4.10%), NQ green (+5.34%), YM green (+2.88%)",
+   "ES+YM green \u2192 NO put setups",
+   "VIX 20.18 (-15.10%) \u2192 confirms",
+   "SPY green (+3.15%), QQQ green (+4.23%) \u2192 confirms"
+  ]
+ },
+ "quotes": {
+  "ES": {
+   "last": 7258.0,
+   "prev_close": 6972.25,
+   "chg_pct": 4.098390046254796,
+   "source": "delayed"
+  },
+  "NQ": {
+   "last": 27652.0,
+   "prev_close": 26249.0,
+   "chg_pct": 5.3449655224960955,
+   "source": "delayed"
+  },
+  "YM": {
+   "last": 49318.0,
+   "prev_close": 47936.0,
+   "chg_pct": 2.8830106809078773,
+   "source": "delayed"
+  },
+  "VIX": {
+   "last": 20.18000030517578,
+   "prev_close": 23.770000457763672,
+   "chg_pct": -15.103071449101876,
+   "source": "delayed"
+  },
+  "SPY": {
+   "last": 718.0800170898438,
+   "prev_close": 696.1500244140625,
+   "chg_pct": 3.150181987602363,
+   "source": "delayed"
+  },
+  "QQQ": {
+   "last": 665.9400024414062,
+   "prev_close": 638.9400024414062,
+   "chg_pct": 4.225748880463315,
+   "source": "delayed"
+  }
+ },
+ "flags": [
+  "THURSDAY: reassess all open contracts by 10:00 AM HST (1 hour before the close)",
+  "Amateur hour until 05:00 AM; institutional 05:00\u201305:30 AM HST",
+  "No damaged contracts overnight. No earnings holds overnight.",
+  "No new cards from 9:00 AM HST (last 2 hours before the close)"
+ ],
+ "headlines": [],
+ "data_note": "data ~15 min delayed (Yahoo)",
+ "cards": [],
+ "passing": 0,
+ "rejected": 0,
+ "rejections": [],
+ "rotation": {
+  "rel": {
+   "XLK": 2.36,
+   "XLF": -1.23,
+   "XLE": -0.52,
+   "XLV": -2.51,
+   "XLY": -1.51,
+   "XLP": -2.88,
+   "XLI": -1.02,
+   "XLB": -2.2,
+   "XLU": -1.54,
+   "XLRE": -2.1,
+   "XLC": -1.07,
+   "CIBR": -0.08,
+   "SMH": 4.6,
+   "IGV": 0.29,
+   "QTUM": 2.24,
+   "XBI": -0.41,
+   "KRE": -1.61,
+   "ITB": -3.41,
+   "GDX": -0.91,
+   "IBIT": 2.02
+  },
+  "active": {
+   "XLV": "lag",
+   "XLP": "lag",
+   "SMH": "lead",
+   "ITB": "lag"
+  }
+ }
+}
