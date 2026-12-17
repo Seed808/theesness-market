@@ -1,0 +1,159 @@
+{
+ "trade_date": "2026-12-17",
+ "mode": "rescan",
+ "ran_at": "2026-12-17T07:02:33.864010-10:00",
+ "test": false,
+ "open_hst": "2026-12-17T04:30:00-10:00",
+ "close_hst": "2026-12-17T11:00:00-10:00",
+ "early_close": false,
+ "bias": {
+  "regime": "BULL",
+  "favored": "C",
+  "clean": true,
+  "notes": [
+   "ES green (+3.71%), NQ green (+4.89%), YM green (+2.69%)",
+   "ES+YM green \u2192 NO put setups",
+   "VIX 20.86 (-12.24%) \u2192 confirms",
+   "SPY green (+2.83%), QQQ green (+3.83%) \u2192 confirms"
+  ]
+ },
+ "quotes": {
+  "ES": {
+   "last": 7231.25,
+   "prev_close": 6972.25,
+   "chg_pct": 3.7147262361504536,
+   "source": "delayed"
+  },
+  "NQ": {
+   "last": 27531.75,
+   "prev_close": 26249.0,
+   "chg_pct": 4.886852832488857,
+   "source": "delayed"
+  },
+  "YM": {
+   "last": 49225.0,
+   "prev_close": 47936.0,
+   "chg_pct": 2.689002002670227,
+   "source": "delayed"
+  },
+  "VIX": {
+   "last": 20.860000610351562,
+   "prev_close": 23.770000457763672,
+   "chg_pct": -12.242321377245307,
+   "source": "delayed"
+  },
+  "SPY": {
+   "last": 715.864990234375,
+   "prev_close": 696.1500244140625,
+   "chg_pct": 2.8319995875754294,
+   "source": "delayed"
+  },
+  "QQQ": {
+   "last": 663.3997192382812,
+   "prev_close": 638.9400024414062,
+   "chg_pct": 3.8281711433646026,
+   "source": "delayed"
+  }
+ },
+ "flags": [
+  "THURSDAY: reassess all open contracts by 10:00 AM HST (1 hour before the close)",
+  "Amateur hour until 05:00 AM; institutional 05:00\u201305:30 AM HST",
+  "No damaged contracts overnight. No earnings holds overnight.",
+  "No new cards from 9:00 AM HST (last 2 hours before the close)"
+ ],
+ "headlines": [],
+ "data_note": "data ~15 min delayed (Yahoo)",
+ "cards": [],
+ "passing": 12,
+ "rejected": 59,
+ "rejections": [
+  "QQQ C: trend not aligned (1m flat/5m up/15m up)",
+  "IWM C: trend not aligned (1m flat/5m up/15m up)",
+  "DIA C: OI 52 < 500",
+  "XLF C: spread 40.0% > 10.0%",
+  "XLE C: spread 42.4% > 10.0%",
+  "GLD C: call into resistance (PMH)",
+  "SLV C: trend not aligned (1m up/5m flat/15m flat)",
+  "TLT C: spread 18.2% > 10.0%, trend not aligned (1m flat/5m down/15m down), call into resistance (PML)",
+  "IBIT C: first 5-min candle does not confirm",
+  "TNA C: OI None < 500, trend not aligned (1m down/5m up/15m up)",
+  "UVXY C: OI None < 500, first 5-min candle does not confirm, trend not aligned (1m flat/5m down/15m down)",
+  "AAPL C: first 5-min candle does not confirm, trend not aligned (1m flat/5m up/15m up), call into resistance (PMH)",
+  "AMZN C: first 5-min candle does not confirm",
+  "APLD C: trend not aligned (1m flat/5m flat/15m flat), call into resistance (PMH)",
+  "APP C: first 5-min candle does not confirm, trend not aligned (1m down/5m flat/15m flat), call into resistance (PML)",
+  "ASTS C: spread 26.4% > 10.0%, trend not aligned (1m down/5m flat/15m flat)",
+  "BA C: OI 343 < 500, first 5-min candle does not confirm, trend not aligned (1m flat/5m up/15m up)",
+  "BAC C: first 5-min candle does not confirm",
+  "BILI C: spread 120.0% > 10.0%, trend not aligned (1m down/5m flat/15m flat)",
+  "CIFR C: trend not aligned (1m down/5m flat/15m flat)",
+  "COIN C: OI None < 500, first 5-min candle does not confirm",
+  "CRM C: OI 262 < 500, first 5-min candle does not confirm, trend not aligned (1m down/5m down/15m down)",
+  "CRWV C: trend not aligned (1m down/5m flat/15m flat)",
+  "CVNA C: OI 174 < 500, call into resistance (PMH)",
+  "DKNG C: OI 289 < 500",
+  "GOOGL C: trend not aligned (1m down/5m flat/15m up)",
+  "HOOD C: first 5-min candle does not confirm",
+  "IONQ C: OI None < 500, trend not aligned (1m down/5m flat/15m up)",
+  "IREN C: spread 17.1% > 10.0%",
+  "JPM C: first 5-min candle does not confirm",
+  "MARA C: spread 13.3% > 10.0%, trend not aligned (1m down/5m down/15m flat)",
+  "META C: first 5-min candle does not confirm, trend not aligned (1m flat/5m up/15m up)",
+  "MSFT C: trend not aligned (1m down/5m up/15m up)",
+  "MSTR C: OI 140 < 500, first 5-min candle does not confirm",
+  "MU C: earnings today, expiry later (no overnight earnings hold)",
+  "NFLX C: first 5-min candle does not confirm, trend not aligned (1m up/5m up/15m flat), call into resistance (PDH)",
+  "NVDA C: first 5-min candle does not confirm, trend not aligned (1m flat/5m up/15m up)",
+  "OKLO C: spread 10.5% > 10.0%, first 5-min candle does not confirm, trend not aligned (1m down/5m down/15m flat)",
+  "ORCL C: trend not aligned (1m down/5m flat/15m up)",
+  "PLTR C: trend not aligned (1m down/5m up/15m up)",
+  "PLUG C: no bid, first 5-min candle does not confirm",
+  "PYPL C: spread 66.7% > 10.0%, trend not aligned (1m down/5m flat/15m flat)",
+  "QCOM C: spread 21.6% > 10.0%, trend not aligned (1m down/5m up/15m up)",
+  "RKLB C: trend not aligned (1m flat/5m flat/15m flat)",
+  "SHOP C: OI 203 < 500, trend not aligned (1m up/5m up/15m flat)",
+  "SOFI C: spread 18.2% > 10.0%, first 5-min candle does not confirm",
+  "TSLA C: trend not aligned (1m down/5m flat/15m up)",
+  "TSM C: trend not aligned (1m down/5m flat/15m up)",
+  "UBER C: spread 12.9% > 10.0%, first 5-min candle does not confirm, trend not aligned (1m flat/5m up/15m up)",
+  "WMT C: trend not aligned (1m flat/5m up/15m up)",
+  "CRWD C: OI 319 < 500, trend not aligned (1m down/5m flat/15m up)",
+  "PANW C: OI None < 500, first 5-min candle does not confirm, trend not aligned (1m up/5m up/15m flat), call into resistance (PML)",
+  "ZS C: spread 20.7% > 10.0%, trend not aligned (1m flat/5m up/15m up), call into resistance (PMH)",
+  "FTNT C: spread 23.7% > 10.0%, first 5-min candle does not confirm, call into resistance (PMH)",
+  "NET C: spread 24.1% > 10.0%, trend not aligned (1m down/5m flat/15m flat), call into resistance (VWAP)",
+  "ANT C: first 5-min candle does not confirm, trend not aligned (1m flat/5m up/15m flat)",
+  "HD C: OI 0 < 500, trend not aligned (1m up/5m up/15m flat), call into resistance (PMH)",
+  "SNDK C: first 5-min candle does not confirm",
+  "SPCX C: trend not aligned (1m down/5m flat/15m flat), call into resistance (PMH)"
+ ],
+ "rotation": {
+  "rel": {
+   "XLK": 2.01,
+   "XLF": -1.19,
+   "XLE": -0.42,
+   "XLV": -2.09,
+   "XLY": -1.23,
+   "XLP": -2.72,
+   "XLI": -0.75,
+   "XLB": -2.03,
+   "XLU": -1.52,
+   "XLRE": -1.95,
+   "XLC": -0.9,
+   "CIBR": -0.68,
+   "SMH": 4.07,
+   "IGV": -0.14,
+   "QTUM": 1.59,
+   "XBI": 0.33,
+   "KRE": -1.24,
+   "ITB": -2.94,
+   "GDX": -1.17,
+   "IBIT": 2.05
+  },
+  "active": {
+   "XLP": "lag",
+   "SMH": "lead",
+   "ITB": "lag"
+  }
+ }
+}
