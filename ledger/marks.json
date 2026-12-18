@@ -1,14 +1,14 @@
 {
  "2026-12-18_rescan_ASTS_CALL_2026-12-18_26.5": {
-  "last": 0.25,
-  "last_time": "2026-12-18T08:38:01-10:00",
+  "last": 0.19,
+  "last_time": "2026-12-18T08:43:54-10:00",
   "high": null,
   "low": null,
   "source": "chain quote",
-  "pnl_pct": 19.0,
-  "as_of": "2026-12-18T08:52:39.325236-10:00"
+  "pnl_pct": -9.5,
+  "as_of": "2026-12-18T09:02:38.320561-10:00"
  },
  "_errors": {
-  "2026-12-18_rescan_ASTS_CALL_2026-12-18_26.5": "bars returned but none after lock (39 rows)"
+  "2026-12-18_rescan_ASTS_CALL_2026-12-18_26.5": "bars returned but none after lock (40 rows)"
  }
 }
