@@ -1,11 +1,24 @@
 {
- "2026-12-18_rescan_AMD_CALL_2026-12-18_505": {
-  "last": 3.08,
-  "last_time": "2026-12-18T06:15:00-10:00",
-  "high": 3.2,
-  "low": 2.8,
-  "source": "yahoo 5m",
-  "pnl_pct": -3.8,
-  "as_of": "2026-12-18T06:32:40.798237-10:00"
+ "2026-12-18_rescan_INTC_CALL_2026-12-18_58": {
+  "last": 0.17,
+  "last_time": "2026-12-18T06:28:39-10:00",
+  "high": null,
+  "low": null,
+  "source": "chain quote",
+  "pnl_pct": 0.0,
+  "as_of": "2026-12-18T06:42:38.776141-10:00"
+ },
+ "2026-12-18_rescan_RKLB_CALL_2026-12-18_58": {
+  "last": 0.21,
+  "last_time": "2026-12-18T06:26:58-10:00",
+  "high": null,
+  "low": null,
+  "source": "chain quote",
+  "pnl_pct": 0.0,
+  "as_of": "2026-12-18T06:42:38.776141-10:00"
+ },
+ "_errors": {
+  "2026-12-18_rescan_INTC_CALL_2026-12-18_58": "bars returned but none after lock (24 rows)",
+  "2026-12-18_rescan_RKLB_CALL_2026-12-18_58": "bars returned but none after lock (23 rows)"
  }
 }
