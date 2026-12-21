@@ -1,99 +1,118 @@
 {
  "2026-12-21_rescan_GOOGL_CALL_2026-12-24_300": {
-  "last": 2.25,
-  "last_time": "2026-12-21T05:45:00-10:00",
-  "high": 2.25,
+  "last": 2.31,
+  "last_time": "2026-12-21T05:55:00-10:00",
+  "high": 2.31,
   "low": 1.9,
   "source": "yahoo 5m",
-  "pnl_pct": 52.0,
-  "as_of": "2026-12-21T06:02:39.077068-10:00"
+  "pnl_pct": 56.1,
+  "as_of": "2026-12-21T06:12:48.767061-10:00"
  },
  "2026-12-21_rescan_SPX_CALL_2026-12-24_7350": {
-  "last": 41.9,
-  "last_time": "2026-12-21T05:45:00-10:00",
-  "high": 41.9,
+  "last": 44.78,
+  "last_time": "2026-12-21T05:55:00-10:00",
+  "high": 45.0,
   "low": 34.9,
   "source": "yahoo 5m",
-  "pnl_pct": 20.2,
-  "as_of": "2026-12-21T06:02:39.077068-10:00"
+  "pnl_pct": 28.5,
+  "as_of": "2026-12-21T06:12:48.767061-10:00"
  },
  "2026-12-21_rescan_COIN_CALL_2026-12-24_97": {
-  "last": 2.94,
-  "last_time": "2026-12-21T05:45:00-10:00",
-  "high": 2.94,
+  "last": 3.05,
+  "last_time": "2026-12-21T05:55:00-10:00",
+  "high": 3.5,
   "low": 2.42,
   "source": "yahoo 5m",
-  "pnl_pct": 5.8,
-  "as_of": "2026-12-21T06:02:39.077068-10:00"
+  "pnl_pct": 9.7,
+  "as_of": "2026-12-21T06:12:48.767061-10:00"
  },
  "2026-12-21_rescan_RKLB_CALL_2026-12-24_63": {
-  "last": 1.35,
-  "last_time": "2026-12-21T05:45:00-10:00",
+  "last": 1.41,
+  "last_time": "2026-12-21T05:55:00-10:00",
   "high": 1.48,
-  "low": 1.35,
+  "low": 1.33,
   "source": "yahoo 5m",
-  "pnl_pct": -8.8,
-  "as_of": "2026-12-21T06:02:39.077068-10:00"
+  "pnl_pct": -4.7,
+  "as_of": "2026-12-21T06:12:48.767061-10:00"
  },
  "2026-12-21_rescan_MSTR_CALL_2026-12-24_60": {
-  "last": 2.05,
-  "last_time": "2026-12-21T05:45:00-10:00",
-  "high": 2.05,
-  "low": 1.91,
+  "last": 2.01,
+  "last_time": "2026-12-21T05:55:00-10:00",
+  "high": 2.16,
+  "low": 1.89,
   "source": "yahoo 5m",
-  "pnl_pct": 3.5,
-  "as_of": "2026-12-21T06:02:39.077068-10:00"
+  "pnl_pct": 1.5,
+  "as_of": "2026-12-21T06:12:48.767061-10:00"
  },
  "2026-12-21_rescan_SPY_CALL_2026-12-24_733": {
-  "last": 3.66,
-  "last_time": "2026-12-21T05:49:17-10:00",
-  "high": null,
-  "low": null,
-  "source": "chain quote",
-  "pnl_pct": 18.8,
-  "as_of": "2026-12-21T06:02:39.077068-10:00"
+  "last": 3.8,
+  "last_time": "2026-12-21T05:55:00-10:00",
+  "high": 3.8,
+  "low": 3.72,
+  "source": "yahoo 5m",
+  "pnl_pct": 23.4,
+  "as_of": "2026-12-21T06:12:48.767061-10:00"
  },
  "2026-12-21_rescan_HOOD_CALL_2026-12-24_76": {
-  "last": 1.14,
-  "last_time": "2026-12-21T05:49:15-10:00",
+  "last": 1.38,
+  "last_time": "2026-12-21T05:58:56-10:00",
   "high": null,
   "low": null,
   "source": "chain quote",
-  "pnl_pct": 8.6,
-  "as_of": "2026-12-21T06:02:39.077068-10:00"
+  "pnl_pct": 31.4,
+  "as_of": "2026-12-21T06:12:48.767061-10:00"
  },
  "2026-12-21_rescan_SMCI_CALL_2026-12-24_27": {
-  "last": 0.48,
-  "last_time": "2026-12-21T05:48:14-10:00",
+  "last": 0.47,
+  "last_time": "2026-12-21T05:58:30-10:00",
+  "high": null,
+  "low": null,
+  "source": "chain quote",
+  "pnl_pct": -2.1,
+  "as_of": "2026-12-21T06:12:48.767061-10:00"
+ },
+ "2026-12-21_rescan_DIA_CALL_2026-12-24_500": {
+  "last": 1.69,
+  "last_time": "2026-12-21T05:56:35-10:00",
+  "high": null,
+  "low": null,
+  "source": "chain quote",
+  "pnl_pct": 20.7,
+  "as_of": "2026-12-21T06:12:48.767061-10:00"
+ },
+ "2026-12-21_rescan_UBER_CALL_2026-12-24_61": {
+  "last": 0.59,
+  "last_time": "2026-12-21T05:58:50-10:00",
+  "high": null,
+  "low": null,
+  "source": "chain quote",
+  "pnl_pct": 7.3,
+  "as_of": "2026-12-21T06:12:48.767061-10:00"
+ },
+ "2026-12-21_rescan_BAC_CALL_2026-12-24_47": {
+  "last": 0.36,
+  "last_time": "2026-12-21T05:58:25-10:00",
   "high": null,
   "low": null,
   "source": "chain quote",
   "pnl_pct": 0.0,
-  "as_of": "2026-12-21T06:02:39.077068-10:00"
+  "as_of": "2026-12-21T06:12:48.767061-10:00"
  },
- "2026-12-21_rescan_DIA_CALL_2026-12-24_500": {
-  "last": 1.39,
-  "last_time": "2026-12-21T05:48:12-10:00",
+ "2026-12-21_rescan_BA_CALL_2026-12-24_162.5": {
+  "last": 0.97,
+  "last_time": "2026-12-21T05:58:45-10:00",
   "high": null,
   "low": null,
   "source": "chain quote",
-  "pnl_pct": -0.7,
-  "as_of": "2026-12-21T06:02:39.077068-10:00"
- },
- "2026-12-21_rescan_UBER_CALL_2026-12-24_61": {
-  "last": 0.54,
-  "last_time": "2026-12-21T05:48:19-10:00",
-  "high": null,
-  "low": null,
-  "source": "chain quote",
-  "pnl_pct": -1.8,
-  "as_of": "2026-12-21T06:02:39.077068-10:00"
+  "pnl_pct": 2.1,
+  "as_of": "2026-12-21T06:12:48.767061-10:00"
  },
  "_errors": {
-  "2026-12-21_rescan_SPY_CALL_2026-12-24_733": "bars returned but none after lock (16 rows)",
-  "2026-12-21_rescan_HOOD_CALL_2026-12-24_76": "bars returned but none after lock (16 rows)",
-  "2026-12-21_rescan_SMCI_CALL_2026-12-24_27": "bars returned but none after lock (16 rows)",
-  "2026-12-21_rescan_DIA_CALL_2026-12-24_500": "bars returned but none after lock (14 rows)",
-  "2026-12-21_rescan_UBER_CALL_2026-12-24_61": "bars returned but none after lock (16 rows)"
+  "2026-12-21_rescan_HOOD_CALL_2026-12-24_76": "bars returned but none after lock (18 rows)",
+  "2026-12-21_rescan_SMCI_CALL_2026-12-24_27": "bars returned but none after lock (18 rows)",
+  "2026-12-21_rescan_DIA_CALL_2026-12-24_500": "bars returned but none after lock (16 rows)",
+  "2026-12-21_rescan_UBER_CALL_2026-12-24_61": "bars returned but none after lock (18 rows)",
+  "2026-12-21_rescan_BAC_CALL_2026-12-24_47": "bars returned but none after lock (17 rows)",
+  "2026-12-21_rescan_BA_CALL_2026-12-24_162.5": "bars returned but none after lock (18 rows)"
  }
 }
