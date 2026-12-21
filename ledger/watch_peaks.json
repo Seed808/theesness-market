@@ -6680,16 +6680,8 @@
   "final": true
  },
  "2026-12-15_watch-premarket_SPX_CALL_2026-12-18_6990": {
-  "source": "yahoo 5m",
-  "as_of": "2026-12-17T14:49:04.400837-10:00",
-  "t1_at": "2026-12-17T04:30:00-10:00",
-  "t2_at": "2026-12-17T04:30:00-10:00",
-  "peak_pct": 200.9,
-  "peak_at": "2026-12-17T09:15:00-10:00",
-  "last": 189.86,
-  "last_pct": 200.9,
-  "last_time": "2026-12-17T09:15:00-10:00",
-  "final": false
+  "final": true,
+  "no_prices": true
  },
  "2026-12-16_watch-preopen_ORCL_CALL_2026-12-18_114": {
   "source": "yahoo 5m",
@@ -6706,16 +6698,8 @@
   "final": true
  },
  "2026-12-16_watch-preopen_SPX_CALL_2026-12-18_6900": {
-  "source": "yahoo 5m",
-  "as_of": "2026-12-17T14:49:04.400837-10:00",
-  "t1_at": "2026-12-17T04:30:00-10:00",
-  "t2_at": "2026-12-17T04:30:00-10:00",
-  "peak_pct": 332.4,
-  "peak_at": "2026-12-17T10:55:00-10:00",
-  "last": 291.72,
-  "last_pct": 332.4,
-  "last_time": "2026-12-17T10:55:00-10:00",
-  "final": false
+  "final": true,
+  "no_prices": true
  },
  "2026-12-16_watch-preopen_AMZN_CALL_2026-12-18_252.5": {
   "source": "yahoo 5m",
@@ -6746,16 +6730,8 @@
   "final": true
  },
  "2026-12-16_watch-firstcandle_SPX_CALL_2026-12-18_6900": {
-  "source": "yahoo 5m",
-  "as_of": "2026-12-17T14:49:04.400837-10:00",
-  "t1_at": "2026-12-17T04:30:00-10:00",
-  "t2_at": "2026-12-17T04:30:00-10:00",
-  "peak_pct": 354.5,
-  "peak_at": "2026-12-17T10:55:00-10:00",
-  "last": 291.72,
-  "last_pct": 354.5,
-  "last_time": "2026-12-17T10:55:00-10:00",
-  "final": false
+  "final": true,
+  "no_prices": true
  },
  "2026-12-16_watch-firstcandle_AMZN_CALL_2026-12-18_252.5": {
   "source": "yahoo 5m",
@@ -6786,16 +6762,8 @@
   "final": true
  },
  "2026-12-16_watch-premarket_SPX_CALL_2026-12-18_6900": {
-  "source": "yahoo 5m",
-  "as_of": "2026-12-17T14:49:04.400837-10:00",
-  "t1_at": "2026-12-17T04:30:00-10:00",
-  "t2_at": "2026-12-17T04:30:00-10:00",
-  "peak_pct": 361.2,
-  "peak_at": "2026-12-17T10:55:00-10:00",
-  "last": 291.72,
-  "last_pct": 361.2,
-  "last_time": "2026-12-17T10:55:00-10:00",
-  "final": false
+  "final": true,
+  "no_prices": true
  },
  "2026-12-16_watch-premarket_AMZN_CALL_2026-12-18_252.5": {
   "source": "yahoo 5m",
