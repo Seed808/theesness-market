@@ -1,0 +1,97 @@
+{
+ "trade_date": "2026-12-22",
+ "mode": "rescan",
+ "ran_at": "2026-12-22T09:42:38.750006-10:00",
+ "test": false,
+ "open_hst": "2026-12-22T04:30:00-10:00",
+ "close_hst": "2026-12-22T11:00:00-10:00",
+ "early_close": false,
+ "bias": {
+  "regime": "BEAR",
+  "favored": "P",
+  "clean": true,
+  "notes": [
+   "ES red (-0.55%), NQ red (-1.47%), YM red (-0.19%)",
+   "ES+YM red \u2192 broad bear, puts favored",
+   "VIX 17.45 (+2.65%) \u2192 confirms",
+   "SPY red (-0.51%), QQQ red (-1.41%) \u2192 confirms"
+  ]
+ },
+ "quotes": {
+  "ES": {
+   "last": 7373.75,
+   "prev_close": 7414.75,
+   "chg_pct": -0.5529518864425639,
+   "source": "delayed"
+  },
+  "NQ": {
+   "last": 27762.5,
+   "prev_close": 28177.5,
+   "chg_pct": -1.4728063170969745,
+   "source": "delayed"
+  },
+  "YM": {
+   "last": 50110.0,
+   "prev_close": 50207.0,
+   "chg_pct": -0.19320015137331448,
+   "source": "delayed"
+  },
+  "VIX": {
+   "last": 17.450000762939453,
+   "prev_close": 17.0,
+   "chg_pct": 2.6470633114085476,
+   "source": "delayed"
+  },
+  "SPY": {
+   "last": 727.77001953125,
+   "prev_close": 731.47998046875,
+   "chg_pct": -0.5071855739814735,
+   "source": "delayed"
+  },
+  "QQQ": {
+   "last": 668.4000244140625,
+   "prev_close": 677.989990234375,
+   "chg_pct": -1.4144701187988535,
+   "source": "delayed"
+  }
+ },
+ "flags": [
+  "Amateur hour until 05:00 AM; institutional 05:00\u201305:30 AM HST",
+  "No damaged contracts overnight. No earnings holds overnight.",
+  "No new cards from 9:00 AM HST (last 2 hours before the close)"
+ ],
+ "headlines": [],
+ "data_note": "data ~15 min delayed (Yahoo)",
+ "cards": [],
+ "passing": 0,
+ "rejected": 0,
+ "rejections": [],
+ "rotation": {
+  "rel": {
+   "XLK": -1.87,
+   "XLF": 0.75,
+   "XLE": 2.07,
+   "XLV": 0.74,
+   "XLY": 0.79,
+   "XLP": 1.0,
+   "XLI": 0.17,
+   "XLB": 0.6,
+   "XLU": 0.71,
+   "XLRE": 0.88,
+   "XLC": 1.24,
+   "CIBR": -0.64,
+   "SMH": -4.14,
+   "IGV": -0.89,
+   "QTUM": -2.8,
+   "XBI": -0.58,
+   "KRE": -0.06,
+   "ITB": 0.83,
+   "GDX": 0.21,
+   "IBIT": 1.89
+  },
+  "active": {
+   "SMH": "lag",
+   "QTUM": "lag"
+  }
+ }
+}
