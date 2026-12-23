@@ -6,27 +6,27 @@
   "low": 2.0,
   "source": "yahoo 5m",
   "pnl_pct": 69.7,
-  "as_of": "2026-12-23T08:52:53.124777-10:00"
+  "as_of": "2026-12-23T08:55:52.881097-10:00"
  },
  "2026-12-23_rescan_SNDK_CALL_2026-12-24_87.5": {
-  "last": 0.72,
-  "last_time": "2026-12-23T08:15:00-10:00",
+  "last": 0.7,
+  "last_time": "2026-12-23T08:35:00-10:00",
   "high": 0.8,
-  "low": 0.72,
+  "low": 0.7,
   "source": "yahoo 5m",
-  "pnl_pct": 0.0,
-  "as_of": "2026-12-23T08:52:53.124777-10:00"
+  "pnl_pct": -2.8,
+  "as_of": "2026-12-23T08:55:52.881097-10:00"
  },
  "2026-12-23_rescan_AAPL_CALL_2026-12-24_345": {
-  "last": 0.38,
-  "last_time": "2026-12-23T08:39:14-10:00",
+  "last": 0.4,
+  "last_time": "2026-12-23T08:40:52-10:00",
   "high": null,
   "low": null,
   "source": "chain quote",
-  "pnl_pct": 11.8,
-  "as_of": "2026-12-23T08:52:53.124777-10:00"
+  "pnl_pct": 17.6,
+  "as_of": "2026-12-23T08:55:52.881097-10:00"
  },
  "_errors": {
-  "2026-12-23_rescan_AAPL_CALL_2026-12-24_345": "bars returned but none after lock (50 rows)"
+  "2026-12-23_rescan_AAPL_CALL_2026-12-24_345": "bars returned but none after lock (51 rows)"
  }
 }
