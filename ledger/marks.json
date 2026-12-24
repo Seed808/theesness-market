@@ -1,94 +1,71 @@
 {
- "2026-12-24_confirm_NVDA_CALL_2026-12-24_143": {
-  "last": 0.58,
-  "last_time": "2026-12-24T04:59:41-10:00",
-  "high": null,
-  "low": null,
-  "source": "chain quote",
-  "pnl_pct": -15.9,
-  "as_of": "2026-12-24T05:12:39.878348-10:00"
- },
- "2026-12-24_confirm_ANT_CALL_2026-12-24_160": {
-  "last": 0.75,
-  "last_time": "2026-12-24T04:59:42-10:00",
-  "high": null,
-  "low": null,
-  "source": "chain quote",
-  "pnl_pct": -48.3,
-  "as_of": "2026-12-24T05:12:39.878348-10:00"
- },
  "2026-12-24_confirm_QQQ_CALL_2026-12-24_683": {
-  "last": 0.71,
-  "last_time": "2026-12-24T04:59:43-10:00",
-  "high": null,
-  "low": null,
-  "source": "chain quote",
-  "pnl_pct": 18.3,
-  "as_of": "2026-12-24T05:12:39.878348-10:00"
+  "last": 0.72,
+  "last_time": "2026-12-24T05:05:00-10:00",
+  "high": 0.95,
+  "low": 0.72,
+  "source": "yahoo 5m",
+  "pnl_pct": 20.0,
+  "as_of": "2026-12-24T05:22:52.448313-10:00"
  },
  "2026-12-24_confirm_SPY_CALL_2026-12-24_740": {
-  "last": 0.34,
-  "last_time": "2026-12-24T04:59:43-10:00",
-  "high": null,
-  "low": null,
-  "source": "chain quote",
-  "pnl_pct": 6.3,
-  "as_of": "2026-12-24T05:12:39.878348-10:00"
+  "last": 0.42,
+  "last_time": "2026-12-24T05:05:00-10:00",
+  "high": 0.58,
+  "low": 0.41,
+  "source": "yahoo 5m",
+  "pnl_pct": 31.2,
+  "as_of": "2026-12-24T05:22:52.448313-10:00"
  },
  "2026-12-24_confirm_TQQQ_CALL_2026-12-24_55": {
   "last": 0.2,
-  "last_time": "2026-12-24T04:59:30-10:00",
-  "high": null,
-  "low": null,
-  "source": "chain quote",
+  "last_time": "2026-12-24T05:05:00-10:00",
+  "high": 0.24,
+  "low": 0.2,
+  "source": "yahoo 5m",
   "pnl_pct": 33.3,
-  "as_of": "2026-12-24T05:12:39.878348-10:00"
+  "as_of": "2026-12-24T05:22:52.448313-10:00"
  },
  "2026-12-24_rescan_CRWV_CALL_2026-12-24_57": {
-  "last": 0.46,
-  "last_time": "2026-12-24T04:59:15-10:00",
+  "last": 0.3,
+  "last_time": "2026-12-24T05:08:50-10:00",
   "high": null,
   "low": null,
   "source": "chain quote",
-  "pnl_pct": -6.1,
-  "as_of": "2026-12-24T05:12:39.878348-10:00"
+  "pnl_pct": -38.8,
+  "as_of": "2026-12-24T05:22:52.448313-10:00"
  },
  "2026-12-24_rescan_GOOGL_CALL_2026-12-24_292.5": {
-  "last": 0.51,
-  "last_time": "2026-12-24T04:59:39-10:00",
+  "last": 0.53,
+  "last_time": "2026-12-24T05:09:20-10:00",
   "high": null,
   "low": null,
   "source": "chain quote",
-  "pnl_pct": 10.9,
-  "as_of": "2026-12-24T05:12:39.878348-10:00"
+  "pnl_pct": 15.2,
+  "as_of": "2026-12-24T05:22:52.448313-10:00"
  },
  "2026-12-24_rescan_SOXL_CALL_2026-12-24_41": {
-  "last": 0.27,
-  "last_time": "2026-12-24T04:59:19-10:00",
+  "last": 0.18,
+  "last_time": "2026-12-24T05:09:07-10:00",
   "high": null,
   "low": null,
   "source": "chain quote",
-  "pnl_pct": 3.8,
-  "as_of": "2026-12-24T05:12:39.878348-10:00"
+  "pnl_pct": -30.8,
+  "as_of": "2026-12-24T05:22:52.448313-10:00"
  },
  "2026-12-24_rescan_SPX_CALL_2026-12-24_7425": {
-  "last": 5.35,
-  "last_time": "2026-12-24T04:59:45-10:00",
+  "last": 7.25,
+  "last_time": "2026-12-24T05:09:26-10:00",
   "high": null,
   "low": null,
   "source": "chain quote",
-  "pnl_pct": 0.0,
-  "as_of": "2026-12-24T05:12:39.878348-10:00"
+  "pnl_pct": 35.5,
+  "as_of": "2026-12-24T05:22:52.448313-10:00"
  },
  "_errors": {
-  "2026-12-24_confirm_NVDA_CALL_2026-12-24_143": "bars returned but none after lock (6 rows)",
-  "2026-12-24_confirm_ANT_CALL_2026-12-24_160": "bars returned but none after lock (6 rows)",
-  "2026-12-24_confirm_QQQ_CALL_2026-12-24_683": "bars returned but none after lock (6 rows)",
-  "2026-12-24_confirm_SPY_CALL_2026-12-24_740": "bars returned but none after lock (6 rows)",
-  "2026-12-24_confirm_TQQQ_CALL_2026-12-24_55": "bars returned but none after lock (6 rows)",
-  "2026-12-24_rescan_CRWV_CALL_2026-12-24_57": "bars returned but none after lock (6 rows)",
-  "2026-12-24_rescan_GOOGL_CALL_2026-12-24_292.5": "bars returned but none after lock (6 rows)",
-  "2026-12-24_rescan_SOXL_CALL_2026-12-24_41": "bars returned but none after lock (6 rows)",
-  "2026-12-24_rescan_SPX_CALL_2026-12-24_7425": "bars returned but none after lock (6 rows)"
+  "2026-12-24_rescan_CRWV_CALL_2026-12-24_57": "bars returned but none after lock (8 rows)",
+  "2026-12-24_rescan_GOOGL_CALL_2026-12-24_292.5": "bars returned but none after lock (8 rows)",
+  "2026-12-24_rescan_SOXL_CALL_2026-12-24_41": "bars returned but none after lock (8 rows)",
+  "2026-12-24_rescan_SPX_CALL_2026-12-24_7425": "bars returned but none after lock (8 rows)"
  }
 }
