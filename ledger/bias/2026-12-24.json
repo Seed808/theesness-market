@@ -11,6 +11,12 @@
    "clean": false,
    "favored": "C",
    "at": "2026-12-24T04:45:00.538866-10:00"
+  },
+  "confirm": {
+   "regime": "BULL",
+   "clean": true,
+   "favored": "C",
+   "at": "2026-12-24T05:02:38.259506-10:00"
   }
  },
  "pending": null,
@@ -25,8 +31,8 @@
  ],
  "last_reading": {
   "regime": "BULL",
-  "clean": false,
-  "why": "ES green (+0.18%), NQ flat (+0.03%), YM green (+0.32%); ES+YM green \u2192 NO put setups",
-  "at": "2026-12-24T04:12:39.854050-10:00"
+  "clean": true,
+  "why": "ES green (+0.52%), NQ green (+0.64%), YM green (+0.51%); ES+YM green \u2192 NO put setups",
+  "at": "2026-12-24T05:02:38.259506-10:00"
  }
 }
