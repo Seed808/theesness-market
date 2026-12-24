@@ -1,9 +1,9 @@
 {
- "built_for": "2026-12-23",
- "built_at": "2026-12-23T11:22:39.402624-10:00",
+ "built_for": "2026-12-24",
+ "built_at": "2026-12-24T08:22:34.527082-10:00",
  "range": [
-  "2026-10-14",
-  "2026-12-23"
+  "2026-10-15",
+  "2026-12-24"
  ],
  "params": {
   "move_pct": 0.3,
@@ -19,15 +19,15 @@
    "regime": "BEAR",
    "clean": true,
    "SPY": {
-    "days": 11,
-    "win": 9,
+    "days": 10,
+    "win": 8,
     "loss": 2,
     "none": 0,
-    "win_pct": 81.8
+    "win_pct": 80.0
    },
    "QQQ": {
-    "days": 11,
-    "win": 11,
+    "days": 10,
+    "win": 10,
     "loss": 0,
     "none": 0,
     "win_pct": 100.0
@@ -109,36 +109,62 @@
    "regime": "BULL",
    "clean": false,
    "SPY": {
-    "days": 7,
+    "days": 8,
     "win": 5,
     "loss": 1,
-    "none": 1,
+    "none": 2,
     "win_pct": 83.3
    },
    "QQQ": {
-    "days": 7,
+    "days": 8,
     "win": 6,
     "loss": 1,
-    "none": 0,
+    "none": 1,
     "win_pct": 85.7
    }
   }
  ],
  "days": [
   {
+   "date": "2026-12-24",
+   "regime": "BULL",
+   "favored": "C",
+   "clean": false,
+   "vix_confirms": false,
+   "index_confirms": true,
+   "chg": {
+    "ES": 0.18,
+    "NQ": 0.03,
+    "YM": 0.32,
+    "VIX": -1.47,
+    "SPY": 0.34,
+    "QQQ": 0.34
+   },
+   "premarket_bar": {
+    "ES": false,
+    "NQ": false,
+    "YM": false,
+    "VIX": true,
+    "SPY": true,
+    "QQQ": true
+   },
+   "SPY": "NONE",
+   "QQQ": "NONE"
+  },
+  {
    "date": "2026-12-23",
    "regime": "ROTATION",
    "favored": "P",
    "clean": false,
    "vix_confirms": false,
-   "index_confirms": true,
+   "index_confirms": false,
    "chg": {
     "ES": 0.01,
     "NQ": -0.21,
     "YM": 0.2,
-    "VIX": 1.71,
-    "SPY": -0.38,
-    "QQQ": -1.53
+    "VIX": -0.35,
+    "SPY": -0.0,
+    "QQQ": -0.23
    },
    "premarket_bar": {
     "ES": true,
@@ -1398,32 +1424,6 @@
    },
    "SPY": "LOSS",
    "QQQ": "LOSS"
-  },
-  {
-   "date": "2026-10-14",
-   "regime": "BEAR",
-   "favored": "P",
-   "clean": true,
-   "vix_confirms": true,
-   "index_confirms": true,
-   "chg": {
-    "ES": -0.39,
-    "NQ": -0.76,
-    "YM": -0.34,
-    "VIX": 3.67,
-    "SPY": -0.38,
-    "QQQ": -0.73
-   },
-   "premarket_bar": {
-    "ES": true,
-    "NQ": true,
-    "YM": true,
-    "VIX": true,
-    "SPY": true,
-    "QQQ": true
-   },
-   "SPY": "WIN",
-   "QQQ": "WIN"
   }
  ]
 }

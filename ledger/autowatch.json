@@ -19,14 +19,9 @@
    "added": "2026-12-02",
    "why": "Schwab most-active 4 of last 5 days; avg vol 26.8M, options liquid both sides",
    "liq_fails": 2
-  },
-  "HD": {
-   "added": "2026-12-08",
-   "why": "Schwab most-active 2 of last 5 days; avg vol 5.1M, options liquid both sides",
-   "liq_fails": 0
   }
  },
- "last_run": "2026-12-23",
+ "last_run": "2026-12-24",
  "log": [
   {
    "on": "2026-11-16",
@@ -117,6 +112,12 @@
    "action": "drop",
    "sym": "BE",
    "why": "options thin 3 checks in a row (calls: OI 312 < 500)"
+  },
+  {
+   "on": "2026-12-24",
+   "action": "drop",
+   "sym": "HD",
+   "why": "off the movers list 10 trading days, no cards"
   }
  ],
  "passed_over": {

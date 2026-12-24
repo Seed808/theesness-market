@@ -7151,7 +7151,7 @@
  },
  "2026-12-21_watch-preopen_INTC_CALL_2026-12-24_59": {
   "source": "yahoo 5m",
-  "as_of": "2026-12-24T08:12:42.607077-10:00",
+  "as_of": "2026-12-24T08:22:34.527082-10:00",
   "stop_at": "2026-12-24T04:30:00-10:00",
   "exit_at": "2026-12-24T04:30:00-10:00",
   "exit_how": "STOP (gapped through)",
@@ -7159,25 +7159,25 @@
   "peak_at": "2026-12-24T04:30:00-10:00",
   "last": 0.01,
   "last_pct": -98.9,
-  "last_time": "2026-12-24T07:45:00-10:00",
-  "final": false
+  "last_time": "2026-12-24T07:55:00-10:00",
+  "final": true
  },
  "2026-12-21_watch-preopen_QQQ_CALL_2026-12-24_680": {
   "source": "yahoo 5m",
-  "as_of": "2026-12-24T08:12:42.607077-10:00",
+  "as_of": "2026-12-24T08:22:34.527082-10:00",
   "stop_at": "2026-12-24T04:30:00-10:00",
   "exit_at": "2026-12-24T04:30:00-10:00",
   "exit_how": "STOP (gapped through)",
   "peak_pct": -63.2,
   "peak_at": "2026-12-24T04:30:00-10:00",
-  "last": 0.25,
-  "last_pct": -95.3,
+  "last": 1.0,
+  "last_pct": -81.2,
   "last_time": "2026-12-24T07:55:00-10:00",
-  "final": false
+  "final": true
  },
  "2026-12-21_watch-preopen_TSLA_CALL_2026-12-24_402.5": {
   "source": "yahoo 5m",
-  "as_of": "2026-12-24T08:12:42.607077-10:00",
+  "as_of": "2026-12-24T08:22:34.527082-10:00",
   "stop_at": "2026-12-24T04:30:00-10:00",
   "exit_at": "2026-12-24T04:30:00-10:00",
   "exit_how": "STOP (gapped through)",
@@ -7186,11 +7186,11 @@
   "last": 0.01,
   "last_pct": -99.8,
   "last_time": "2026-12-24T07:50:00-10:00",
-  "final": false
+  "final": true
  },
  "2026-12-21_watch-firstcandle_INTC_CALL_2026-12-24_59": {
   "source": "yahoo 5m",
-  "as_of": "2026-12-24T08:12:42.607077-10:00",
+  "as_of": "2026-12-24T08:22:34.527082-10:00",
   "stop_at": "2026-12-24T04:30:00-10:00",
   "exit_at": "2026-12-24T04:30:00-10:00",
   "exit_how": "STOP (gapped through)",
@@ -7198,25 +7198,25 @@
   "peak_at": "2026-12-24T04:30:00-10:00",
   "last": 0.01,
   "last_pct": -98.8,
-  "last_time": "2026-12-24T07:45:00-10:00",
-  "final": false
+  "last_time": "2026-12-24T07:55:00-10:00",
+  "final": true
  },
  "2026-12-21_watch-firstcandle_QQQ_CALL_2026-12-24_680": {
   "source": "yahoo 5m",
-  "as_of": "2026-12-24T08:12:42.607077-10:00",
+  "as_of": "2026-12-24T08:22:34.527082-10:00",
   "stop_at": "2026-12-24T04:30:00-10:00",
   "exit_at": "2026-12-24T04:30:00-10:00",
   "exit_how": "STOP (gapped through)",
   "peak_pct": -48.8,
   "peak_at": "2026-12-24T04:30:00-10:00",
-  "last": 0.25,
-  "last_pct": -93.5,
+  "last": 1.0,
+  "last_pct": -73.9,
   "last_time": "2026-12-24T07:55:00-10:00",
-  "final": false
+  "final": true
  },
  "2026-12-21_watch-firstcandle_TSLA_CALL_2026-12-24_402.5": {
   "source": "yahoo 5m",
-  "as_of": "2026-12-24T08:12:42.607077-10:00",
+  "as_of": "2026-12-24T08:22:34.527082-10:00",
   "stop_at": "2026-12-24T04:30:00-10:00",
   "exit_at": "2026-12-24T04:30:00-10:00",
   "exit_how": "STOP (gapped through)",
@@ -7225,11 +7225,11 @@
   "last": 0.01,
   "last_pct": -99.8,
   "last_time": "2026-12-24T07:50:00-10:00",
-  "final": false
+  "final": true
  },
  "2026-12-21_watch-premarket_INTC_CALL_2026-12-24_59": {
   "source": "yahoo 5m",
-  "as_of": "2026-12-24T08:12:42.607077-10:00",
+  "as_of": "2026-12-24T08:22:34.527082-10:00",
   "stop_at": "2026-12-24T04:30:00-10:00",
   "exit_at": "2026-12-24T04:30:00-10:00",
   "exit_how": "STOP (gapped through)",
@@ -7237,25 +7237,25 @@
   "peak_at": "2026-12-24T04:30:00-10:00",
   "last": 0.01,
   "last_pct": -98.6,
-  "last_time": "2026-12-24T07:45:00-10:00",
-  "final": false
+  "last_time": "2026-12-24T07:55:00-10:00",
+  "final": true
  },
  "2026-12-21_watch-premarket_QQQ_CALL_2026-12-24_680": {
   "source": "yahoo 5m",
-  "as_of": "2026-12-24T08:12:42.607077-10:00",
+  "as_of": "2026-12-24T08:22:34.527082-10:00",
   "stop_at": "2026-12-24T04:30:00-10:00",
   "exit_at": "2026-12-24T04:30:00-10:00",
   "exit_how": "STOP (gapped through)",
   "peak_pct": -28.7,
   "peak_at": "2026-12-24T04:30:00-10:00",
-  "last": 0.25,
-  "last_pct": -90.9,
+  "last": 1.0,
+  "last_pct": -63.6,
   "last_time": "2026-12-24T07:55:00-10:00",
-  "final": false
+  "final": true
  },
  "2026-12-21_watch-premarket_TSLA_CALL_2026-12-24_402.5": {
   "source": "yahoo 5m",
-  "as_of": "2026-12-24T08:12:42.607077-10:00",
+  "as_of": "2026-12-24T08:22:34.527082-10:00",
   "stop_at": "2026-12-24T04:30:00-10:00",
   "exit_at": "2026-12-24T04:30:00-10:00",
   "exit_how": "STOP (gapped through)",
@@ -7264,63 +7264,65 @@
   "last": 0.01,
   "last_pct": -99.8,
   "last_time": "2026-12-24T07:50:00-10:00",
-  "final": false
+  "final": true
  },
  "2026-12-22_watch-preopen_SPX_PUT_2026-12-24_7300": {
   "source": "yahoo 5m",
-  "as_of": "2026-12-24T08:12:42.607077-10:00",
+  "as_of": "2026-12-24T08:22:34.527082-10:00",
   "stop_at": "2026-12-24T04:30:00-10:00",
   "exit_at": "2026-12-24T04:30:00-10:00",
   "exit_how": "STOP (gapped through)",
   "peak_pct": -99.5,
   "peak_at": "2026-12-24T04:30:00-10:00",
-  "last": 0.05,
-  "last_pct": -99.8,
+  "last": 0.03,
+  "last_pct": -99.9,
   "last_time": "2026-12-24T07:50:00-10:00",
-  "final": false
+  "final": true
  },
  "2026-12-22_watch-preopen_PLTR_CALL_2026-12-24_205": {
   "source": "yahoo 5m",
-  "as_of": "2026-12-24T08:12:42.607077-10:00",
+  "as_of": "2026-12-24T08:22:34.527082-10:00",
   "stop_at": "2026-12-24T04:30:00-10:00",
   "exit_at": "2026-12-24T04:30:00-10:00",
   "exit_how": "STOP",
   "peak_pct": 26.5,
   "peak_at": "2026-12-24T04:30:00-10:00",
-  "last": 3.3,
-  "last_pct": -2.9,
+  "last": 3.12,
+  "last_pct": -8.2,
   "last_time": "2026-12-24T07:55:00-10:00",
-  "final": false
+  "final": true
  },
  "2026-12-22_watch-preopen_SPY_CALL_2026-12-24_730": {
   "source": "yahoo 5m",
-  "as_of": "2026-12-24T08:12:42.607077-10:00",
+  "as_of": "2026-12-24T08:22:34.527082-10:00",
   "t1_at": "2026-12-24T04:30:00-10:00",
   "t2_at": "2026-12-24T04:30:00-10:00",
+  "exit_at": "2026-12-24T07:55:00-10:00",
+  "exit_how": "TIME (close)",
   "peak_pct": 362.2,
   "peak_at": "2026-12-24T06:30:00-10:00",
-  "last": 9.48,
-  "last_pct": 321.3,
+  "last": 9.49,
+  "last_pct": 321.8,
   "last_time": "2026-12-24T07:55:00-10:00",
-  "final": false
+  "final": true
  },
  "2026-12-22_watch-preopen_NVDA_CALL_2026-12-24_136": {
   "source": "yahoo 5m",
-  "as_of": "2026-12-24T08:12:42.607077-10:00",
+  "as_of": "2026-12-24T08:22:34.527082-10:00",
   "t1_at": "2026-12-24T04:30:00-10:00",
   "t2_at": "2026-12-24T04:30:00-10:00",
   "exit_at": "2026-12-24T05:35:00-10:00",
   "exit_how": "TRAILING STOP",
   "peak_pct": 287.8,
   "peak_at": "2026-12-24T04:45:00-10:00",
-  "last": 5.63,
-  "last_pct": 197.9,
-  "last_time": "2026-12-24T07:50:00-10:00",
-  "final": false
+  "last": 5.15,
+  "last_pct": 172.5,
+  "last_time": "2026-12-24T07:55:00-10:00",
+  "final": true
  },
  "2026-12-22_watch-preopen_SNDK_PUT_2026-12-24_85": {
   "source": "yahoo 5m",
-  "as_of": "2026-12-24T08:12:42.607077-10:00",
+  "as_of": "2026-12-24T08:22:34.527082-10:00",
   "stop_at": "2026-12-24T04:30:00-10:00",
   "exit_at": "2026-12-24T04:30:00-10:00",
   "exit_how": "STOP (gapped through)",
@@ -7329,63 +7331,65 @@
   "last": 0.02,
   "last_pct": -99.3,
   "last_time": "2026-12-24T07:50:00-10:00",
-  "final": false
+  "final": true
  },
  "2026-12-22_watch-firstcandle_SPX_PUT_2026-12-24_7300": {
   "source": "yahoo 5m",
-  "as_of": "2026-12-24T08:12:42.607077-10:00",
+  "as_of": "2026-12-24T08:22:34.527082-10:00",
   "stop_at": "2026-12-24T04:30:00-10:00",
   "exit_at": "2026-12-24T04:30:00-10:00",
   "exit_how": "STOP (gapped through)",
   "peak_pct": -99.4,
   "peak_at": "2026-12-24T04:30:00-10:00",
-  "last": 0.05,
-  "last_pct": -99.8,
+  "last": 0.03,
+  "last_pct": -99.9,
   "last_time": "2026-12-24T07:50:00-10:00",
-  "final": false
+  "final": true
  },
  "2026-12-22_watch-firstcandle_PLTR_CALL_2026-12-24_205": {
   "source": "yahoo 5m",
-  "as_of": "2026-12-24T08:12:42.607077-10:00",
+  "as_of": "2026-12-24T08:22:34.527082-10:00",
   "t1_at": "2026-12-24T04:30:00-10:00",
   "exit_at": "2026-12-24T04:55:00-10:00",
   "exit_how": "TRAILING STOP",
   "peak_pct": 48.5,
   "peak_at": "2026-12-24T04:50:00-10:00",
-  "last": 3.3,
-  "last_pct": 8.9,
+  "last": 3.12,
+  "last_pct": 3.0,
   "last_time": "2026-12-24T07:55:00-10:00",
-  "final": false
+  "final": true
  },
  "2026-12-22_watch-firstcandle_SPY_CALL_2026-12-24_730": {
   "source": "yahoo 5m",
-  "as_of": "2026-12-24T08:12:42.607077-10:00",
+  "as_of": "2026-12-24T08:22:34.527082-10:00",
   "t1_at": "2026-12-24T04:30:00-10:00",
   "t2_at": "2026-12-24T04:30:00-10:00",
+  "exit_at": "2026-12-24T07:55:00-10:00",
+  "exit_how": "TIME (close)",
   "peak_pct": 356.1,
   "peak_at": "2026-12-24T06:30:00-10:00",
-  "last": 9.48,
-  "last_pct": 315.8,
+  "last": 9.49,
+  "last_pct": 316.2,
   "last_time": "2026-12-24T07:55:00-10:00",
-  "final": false
+  "final": true
  },
  "2026-12-22_watch-firstcandle_NVDA_CALL_2026-12-24_136": {
   "source": "yahoo 5m",
-  "as_of": "2026-12-24T08:12:42.607077-10:00",
+  "as_of": "2026-12-24T08:22:34.527082-10:00",
   "t1_at": "2026-12-24T04:30:00-10:00",
   "t2_at": "2026-12-24T04:30:00-10:00",
   "exit_at": "2026-12-24T05:35:00-10:00",
   "exit_how": "TRAILING STOP",
   "peak_pct": 261.1,
   "peak_at": "2026-12-24T04:45:00-10:00",
-  "last": 5.63,
-  "last_pct": 177.3,
-  "last_time": "2026-12-24T07:50:00-10:00",
-  "final": false
+  "last": 5.15,
+  "last_pct": 153.7,
+  "last_time": "2026-12-24T07:55:00-10:00",
+  "final": true
  },
  "2026-12-22_watch-firstcandle_SNDK_PUT_2026-12-24_85": {
   "source": "yahoo 5m",
-  "as_of": "2026-12-24T08:12:42.607077-10:00",
+  "as_of": "2026-12-24T08:22:34.527082-10:00",
   "stop_at": "2026-12-24T04:30:00-10:00",
   "exit_at": "2026-12-24T04:30:00-10:00",
   "exit_how": "STOP (gapped through)",
@@ -7394,63 +7398,65 @@
   "last": 0.02,
   "last_pct": -99.1,
   "last_time": "2026-12-24T07:50:00-10:00",
-  "final": false
+  "final": true
  },
  "2026-12-22_watch-premarket_SPX_PUT_2026-12-24_7300": {
   "source": "yahoo 5m",
-  "as_of": "2026-12-24T08:12:42.607077-10:00",
+  "as_of": "2026-12-24T08:22:34.527082-10:00",
   "stop_at": "2026-12-24T04:30:00-10:00",
   "exit_at": "2026-12-24T04:30:00-10:00",
   "exit_how": "STOP (gapped through)",
   "peak_pct": -99.4,
   "peak_at": "2026-12-24T04:30:00-10:00",
-  "last": 0.05,
-  "last_pct": -99.8,
+  "last": 0.03,
+  "last_pct": -99.9,
   "last_time": "2026-12-24T07:50:00-10:00",
-  "final": false
+  "final": true
  },
  "2026-12-22_watch-premarket_PLTR_CALL_2026-12-24_205": {
   "source": "yahoo 5m",
-  "as_of": "2026-12-24T08:12:42.607077-10:00",
+  "as_of": "2026-12-24T08:22:34.527082-10:00",
   "t1_at": "2026-12-24T04:30:00-10:00",
   "exit_at": "2026-12-24T04:55:00-10:00",
   "exit_how": "TRAILING STOP",
   "peak_pct": 47.5,
   "peak_at": "2026-12-24T04:50:00-10:00",
-  "last": 3.3,
-  "last_pct": 8.2,
+  "last": 3.12,
+  "last_pct": 2.3,
   "last_time": "2026-12-24T07:55:00-10:00",
-  "final": false
+  "final": true
  },
  "2026-12-22_watch-premarket_SPY_CALL_2026-12-24_730": {
   "source": "yahoo 5m",
-  "as_of": "2026-12-24T08:12:42.607077-10:00",
+  "as_of": "2026-12-24T08:22:34.527082-10:00",
   "t1_at": "2026-12-24T04:30:00-10:00",
   "t2_at": "2026-12-24T04:30:00-10:00",
+  "exit_at": "2026-12-24T07:55:00-10:00",
+  "exit_how": "TIME (close)",
   "peak_pct": 362.2,
   "peak_at": "2026-12-24T06:30:00-10:00",
-  "last": 9.48,
-  "last_pct": 321.3,
+  "last": 9.49,
+  "last_pct": 321.8,
   "last_time": "2026-12-24T07:55:00-10:00",
-  "final": false
+  "final": true
  },
  "2026-12-22_watch-premarket_NVDA_CALL_2026-12-24_136": {
   "source": "yahoo 5m",
-  "as_of": "2026-12-24T08:12:42.607077-10:00",
+  "as_of": "2026-12-24T08:22:34.527082-10:00",
   "t1_at": "2026-12-24T04:30:00-10:00",
   "t2_at": "2026-12-24T04:30:00-10:00",
   "exit_at": "2026-12-24T05:35:00-10:00",
   "exit_how": "TRAILING STOP",
   "peak_pct": 270.2,
   "peak_at": "2026-12-24T04:45:00-10:00",
-  "last": 5.63,
-  "last_pct": 184.3,
-  "last_time": "2026-12-24T07:50:00-10:00",
-  "final": false
+  "last": 5.15,
+  "last_pct": 160.1,
+  "last_time": "2026-12-24T07:55:00-10:00",
+  "final": true
  },
  "2026-12-22_watch-premarket_SNDK_PUT_2026-12-24_85": {
   "source": "yahoo 5m",
-  "as_of": "2026-12-24T08:12:42.607077-10:00",
+  "as_of": "2026-12-24T08:22:34.527082-10:00",
   "stop_at": "2026-12-24T04:30:00-10:00",
   "exit_at": "2026-12-24T04:30:00-10:00",
   "exit_how": "STOP (gapped through)",
@@ -7459,24 +7465,24 @@
   "last": 0.02,
   "last_pct": -99.2,
   "last_time": "2026-12-24T07:50:00-10:00",
-  "final": false
+  "final": true
  },
  "2026-12-23_watch-preopen_SPX_PUT_2026-12-24_7300": {
   "source": "yahoo 5m",
-  "as_of": "2026-12-24T08:12:42.607077-10:00",
+  "as_of": "2026-12-24T08:22:34.527082-10:00",
   "stop_at": "2026-12-24T04:30:00-10:00",
   "exit_at": "2026-12-24T04:30:00-10:00",
   "exit_how": "STOP (gapped through)",
   "peak_pct": -99.0,
   "peak_at": "2026-12-24T04:30:00-10:00",
-  "last": 0.05,
-  "last_pct": -99.7,
+  "last": 0.03,
+  "last_pct": -99.8,
   "last_time": "2026-12-24T07:50:00-10:00",
-  "final": false
+  "final": true
  },
  "2026-12-23_watch-preopen_SPY_PUT_2026-12-24_728": {
   "source": "yahoo 5m",
-  "as_of": "2026-12-24T08:12:42.607077-10:00",
+  "as_of": "2026-12-24T08:22:34.527082-10:00",
   "stop_at": "2026-12-24T04:30:00-10:00",
   "exit_at": "2026-12-24T04:30:00-10:00",
   "exit_how": "STOP (gapped through)",
@@ -7484,25 +7490,25 @@
   "peak_at": "2026-12-24T04:30:00-10:00",
   "last": 0.01,
   "last_pct": -99.5,
-  "last_time": "2026-12-24T07:50:00-10:00",
-  "final": false
+  "last_time": "2026-12-24T07:55:00-10:00",
+  "final": true
  },
  "2026-12-23_watch-firstcandle_SPX_PUT_2026-12-24_7300": {
   "source": "yahoo 5m",
-  "as_of": "2026-12-24T08:12:42.607077-10:00",
+  "as_of": "2026-12-24T08:22:34.527082-10:00",
   "stop_at": "2026-12-24T04:30:00-10:00",
   "exit_at": "2026-12-24T04:30:00-10:00",
   "exit_how": "STOP (gapped through)",
   "peak_pct": -98.9,
   "peak_at": "2026-12-24T04:30:00-10:00",
-  "last": 0.05,
-  "last_pct": -99.6,
+  "last": 0.03,
+  "last_pct": -99.8,
   "last_time": "2026-12-24T07:50:00-10:00",
-  "final": false
+  "final": true
  },
  "2026-12-23_watch-firstcandle_SPY_PUT_2026-12-24_728": {
   "source": "yahoo 5m",
-  "as_of": "2026-12-24T08:12:42.607077-10:00",
+  "as_of": "2026-12-24T08:22:34.527082-10:00",
   "stop_at": "2026-12-24T04:30:00-10:00",
   "exit_at": "2026-12-24T04:30:00-10:00",
   "exit_how": "STOP (gapped through)",
@@ -7510,25 +7516,25 @@
   "peak_at": "2026-12-24T04:30:00-10:00",
   "last": 0.01,
   "last_pct": -99.4,
-  "last_time": "2026-12-24T07:50:00-10:00",
-  "final": false
+  "last_time": "2026-12-24T07:55:00-10:00",
+  "final": true
  },
  "2026-12-23_watch-premarket_SPX_PUT_2026-12-24_7300": {
   "source": "yahoo 5m",
-  "as_of": "2026-12-24T08:12:42.607077-10:00",
+  "as_of": "2026-12-24T08:22:34.527082-10:00",
   "stop_at": "2026-12-24T04:30:00-10:00",
   "exit_at": "2026-12-24T04:30:00-10:00",
   "exit_how": "STOP (gapped through)",
   "peak_pct": -97.9,
   "peak_at": "2026-12-24T04:30:00-10:00",
-  "last": 0.05,
-  "last_pct": -99.3,
+  "last": 0.03,
+  "last_pct": -99.6,
   "last_time": "2026-12-24T07:50:00-10:00",
-  "final": false
+  "final": true
  },
  "2026-12-23_watch-premarket_SPY_PUT_2026-12-24_728": {
   "source": "yahoo 5m",
-  "as_of": "2026-12-24T08:12:42.607077-10:00",
+  "as_of": "2026-12-24T08:22:34.527082-10:00",
   "stop_at": "2026-12-24T04:30:00-10:00",
   "exit_at": "2026-12-24T04:30:00-10:00",
   "exit_how": "STOP (gapped through)",
@@ -7536,25 +7542,25 @@
   "peak_at": "2026-12-24T04:30:00-10:00",
   "last": 0.01,
   "last_pct": -99.0,
-  "last_time": "2026-12-24T07:50:00-10:00",
-  "final": false
+  "last_time": "2026-12-24T07:55:00-10:00",
+  "final": true
  },
  "2026-12-24_watch-preopen_MSFT_CALL_2026-12-24_467.5": {
   "source": "yahoo 5m",
-  "as_of": "2026-12-24T08:12:42.607077-10:00",
+  "as_of": "2026-12-24T08:22:34.527082-10:00",
   "stop_at": "2026-12-24T04:35:00-10:00",
   "exit_at": "2026-12-24T04:35:00-10:00",
   "exit_how": "STOP",
   "peak_pct": 8.1,
   "peak_at": "2026-12-24T04:35:00-10:00",
-  "last": 0.04,
-  "last_pct": -89.2,
+  "last": 0.01,
+  "last_pct": -97.3,
   "last_time": "2026-12-24T07:55:00-10:00",
-  "final": false
+  "final": true
  },
  "2026-12-24_watch-preopen_TSLA_CALL_2026-12-24_400": {
   "source": "yahoo 5m",
-  "as_of": "2026-12-24T08:12:42.607077-10:00",
+  "as_of": "2026-12-24T08:22:34.527082-10:00",
   "stop_at": "2026-12-24T04:35:00-10:00",
   "exit_at": "2026-12-24T04:35:00-10:00",
   "exit_how": "STOP",
@@ -7563,39 +7569,39 @@
   "last": 0.01,
   "last_pct": -98.0,
   "last_time": "2026-12-24T07:55:00-10:00",
-  "final": false
+  "final": true
  },
  "2026-12-24_watch-preopen_MU_CALL_2026-12-24_770": {
   "source": "yahoo 5m",
-  "as_of": "2026-12-24T08:12:42.607077-10:00",
+  "as_of": "2026-12-24T08:22:34.527082-10:00",
   "t1_at": "2026-12-24T04:35:00-10:00",
   "t2_at": "2026-12-24T04:35:00-10:00",
   "exit_at": "2026-12-24T04:40:00-10:00",
   "exit_how": "TRAILING STOP (gapped through)",
   "peak_pct": 118.3,
   "peak_at": "2026-12-24T04:35:00-10:00",
-  "last": 0.02,
-  "last_pct": -99.7,
+  "last": 0.01,
+  "last_pct": -99.8,
   "last_time": "2026-12-24T07:55:00-10:00",
-  "final": false
+  "final": true
  },
  "2026-12-24_watch-firstcandle_MSFT_CALL_2026-12-24_467.5": {
   "source": "yahoo 5m",
-  "as_of": "2026-12-24T08:12:42.607077-10:00",
+  "as_of": "2026-12-24T08:22:34.527082-10:00",
   "t1_at": "2026-12-24T04:40:00-10:00",
   "t2_at": "2026-12-24T04:40:00-10:00",
   "exit_at": "2026-12-24T04:45:00-10:00",
   "exit_how": "TRAILING STOP (gapped through)",
   "peak_pct": 114.8,
   "peak_at": "2026-12-24T04:40:00-10:00",
-  "last": 0.04,
-  "last_pct": -85.2,
+  "last": 0.01,
+  "last_pct": -96.3,
   "last_time": "2026-12-24T07:55:00-10:00",
-  "final": false
+  "final": true
  },
  "2026-12-24_watch-firstcandle_TSLA_CALL_2026-12-24_400": {
   "source": "yahoo 5m",
-  "as_of": "2026-12-24T08:12:42.607077-10:00",
+  "as_of": "2026-12-24T08:22:34.527082-10:00",
   "stop_at": "2026-12-24T04:40:00-10:00",
   "exit_at": "2026-12-24T04:40:00-10:00",
   "exit_how": "STOP",
@@ -7604,38 +7610,38 @@
   "last": 0.01,
   "last_pct": -97.4,
   "last_time": "2026-12-24T07:55:00-10:00",
-  "final": false
+  "final": true
  },
  "2026-12-24_watch-firstcandle_MU_CALL_2026-12-24_770": {
   "source": "yahoo 5m",
-  "as_of": "2026-12-24T08:12:42.607077-10:00",
+  "as_of": "2026-12-24T08:22:34.527082-10:00",
   "t1_at": "2026-12-24T04:40:00-10:00",
   "stop_at": "2026-12-24T05:15:00-10:00",
   "exit_at": "2026-12-24T04:45:00-10:00",
   "exit_how": "TRAILING STOP",
   "peak_pct": 36.1,
   "peak_at": "2026-12-24T04:45:00-10:00",
-  "last": 0.02,
-  "last_pct": -99.8,
+  "last": 0.01,
+  "last_pct": -99.9,
   "last_time": "2026-12-24T07:55:00-10:00",
-  "final": false
+  "final": true
  },
  "2026-12-24_watch-premarket_MSFT_CALL_2026-12-24_467.5": {
   "source": "yahoo 5m",
-  "as_of": "2026-12-24T08:12:42.607077-10:00",
+  "as_of": "2026-12-24T08:22:34.527082-10:00",
   "stop_at": "2026-12-24T05:05:00-10:00",
   "exit_at": "2026-12-24T05:05:00-10:00",
   "exit_how": "STOP (gapped through)",
   "peak_pct": -47.1,
   "peak_at": "2026-12-24T05:05:00-10:00",
-  "last": 0.04,
-  "last_pct": -76.5,
+  "last": 0.01,
+  "last_pct": -94.1,
   "last_time": "2026-12-24T07:55:00-10:00",
-  "final": false
+  "final": true
  },
  "2026-12-24_watch-premarket_TSLA_CALL_2026-12-24_400": {
   "source": "yahoo 5m",
-  "as_of": "2026-12-24T08:12:42.607077-10:00",
+  "as_of": "2026-12-24T08:22:34.527082-10:00",
   "stop_at": "2026-12-24T05:05:00-10:00",
   "exit_at": "2026-12-24T05:05:00-10:00",
   "exit_how": "STOP",
@@ -7644,19 +7650,19 @@
   "last": 0.01,
   "last_pct": -96.6,
   "last_time": "2026-12-24T07:55:00-10:00",
-  "final": false
+  "final": true
  },
  "2026-12-24_watch-premarket_MU_CALL_2026-12-24_770": {
   "source": "yahoo 5m",
-  "as_of": "2026-12-24T08:12:42.607077-10:00",
+  "as_of": "2026-12-24T08:22:34.527082-10:00",
   "stop_at": "2026-12-24T05:05:00-10:00",
   "exit_at": "2026-12-24T05:05:00-10:00",
   "exit_how": "STOP (gapped through)",
   "peak_pct": -23.6,
   "peak_at": "2026-12-24T05:05:00-10:00",
-  "last": 0.02,
-  "last_pct": -99.8,
+  "last": 0.01,
+  "last_pct": -99.9,
   "last_time": "2026-12-24T07:55:00-10:00",
-  "final": false
+  "final": true
  }
 }
