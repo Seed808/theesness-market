@@ -1,14 +1,14 @@
 {
  "2026-12-24_rescan_META_CALL_2026-12-24_740": {
-  "last": 1.17,
-  "last_time": "2026-12-24T05:28:46-10:00",
+  "last": 1.31,
+  "last_time": "2026-12-24T05:38:39-10:00",
   "high": null,
   "low": null,
   "source": "chain quote",
-  "pnl_pct": 0.9,
-  "as_of": "2026-12-24T05:42:41.704554-10:00"
+  "pnl_pct": 12.9,
+  "as_of": "2026-12-24T05:52:50.013581-10:00"
  },
  "_errors": {
-  "2026-12-24_rescan_META_CALL_2026-12-24_740": "bars returned but none after lock (12 rows)"
+  "2026-12-24_rescan_META_CALL_2026-12-24_740": "bars returned but none after lock (14 rows)"
  }
 }
