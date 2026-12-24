@@ -1,14 +1,11 @@
 {
  "2026-12-23_rescan_TSM_CALL_2026-12-24_345": {
-  "last": 5.95,
-  "last_time": "2026-12-23T10:57:59-10:00",
-  "high": null,
-  "low": null,
-  "source": "chain quote",
-  "pnl_pct": 182.0,
-  "as_of": "2026-12-24T04:45:14.379083-10:00"
- },
- "_errors": {
-  "2026-12-23_rescan_TSM_CALL_2026-12-24_345": "no 5m bars"
+  "last": 6.9,
+  "last_time": "2026-12-24T04:35:00-10:00",
+  "high": 6.9,
+  "low": 3.75,
+  "source": "yahoo 5m",
+  "pnl_pct": 227.0,
+  "as_of": "2026-12-24T04:52:38.789283-10:00"
  }
 }
