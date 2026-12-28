@@ -1,1 +1,24 @@
-{}
+{
+ "2026-12-28_rescan_AAPL_PUT_2026-12-31_342.5": {
+  "last": 2.27,
+  "last_time": "2026-12-28T05:07:43-10:00",
+  "high": null,
+  "low": null,
+  "source": "chain quote",
+  "pnl_pct": 0.0,
+  "as_of": "2026-12-28T05:22:37.974606-10:00"
+ },
+ "2026-12-28_rescan_TSLA_PUT_2026-12-31_380": {
+  "last": 4.9,
+  "last_time": "2026-12-28T05:09:07-10:00",
+  "high": null,
+  "low": null,
+  "source": "chain quote",
+  "pnl_pct": 0.0,
+  "as_of": "2026-12-28T05:22:37.974606-10:00"
+ },
+ "_errors": {
+  "2026-12-28_rescan_AAPL_PUT_2026-12-31_342.5": "bars returned but none after lock (8 rows)",
+  "2026-12-28_rescan_TSLA_PUT_2026-12-31_380": "bars returned but none after lock (8 rows)"
+ }
+}
