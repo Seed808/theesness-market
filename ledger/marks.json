@@ -1,44 +1,42 @@
 {
  "2026-12-28_rescan_AAPL_PUT_2026-12-31_342.5": {
-  "last": 1.94,
-  "last_time": "2026-12-28T05:17:47-10:00",
-  "high": null,
-  "low": null,
-  "source": "chain quote",
-  "pnl_pct": -14.5,
-  "as_of": "2026-12-28T05:32:55.848626-10:00"
+  "last": 2.1,
+  "last_time": "2026-12-28T05:25:00-10:00",
+  "high": 2.1,
+  "low": 2.1,
+  "source": "yahoo 5m",
+  "pnl_pct": -7.5,
+  "as_of": "2026-12-28T05:42:40.896996-10:00"
  },
  "2026-12-28_rescan_TSLA_PUT_2026-12-31_380": {
-  "last": 4.65,
-  "last_time": "2026-12-28T05:18:58-10:00",
-  "high": null,
-  "low": null,
-  "source": "chain quote",
-  "pnl_pct": -5.1,
-  "as_of": "2026-12-28T05:32:55.848626-10:00"
+  "last": 4.75,
+  "last_time": "2026-12-28T05:25:00-10:00",
+  "high": 4.8,
+  "low": 4.73,
+  "source": "yahoo 5m",
+  "pnl_pct": -3.1,
+  "as_of": "2026-12-28T05:42:40.896996-10:00"
  },
  "2026-12-28_rescan_WMT_PUT_2026-12-31_124": {
-  "last": 0.79,
-  "last_time": "2026-12-28T05:16:37-10:00",
+  "last": 0.76,
+  "last_time": "2026-12-28T05:25:34-10:00",
   "high": null,
   "low": null,
   "source": "chain quote",
-  "pnl_pct": 0.0,
-  "as_of": "2026-12-28T05:32:55.848626-10:00"
+  "pnl_pct": -3.8,
+  "as_of": "2026-12-28T05:42:40.896996-10:00"
  },
  "2026-12-28_rescan_GOOGL_PUT_2026-12-31_285": {
-  "last": 1.67,
-  "last_time": "2026-12-28T05:16:53-10:00",
+  "last": 1.69,
+  "last_time": "2026-12-28T05:26:54-10:00",
   "high": null,
   "low": null,
   "source": "chain quote",
-  "pnl_pct": 0.0,
-  "as_of": "2026-12-28T05:32:55.848626-10:00"
+  "pnl_pct": 1.2,
+  "as_of": "2026-12-28T05:42:40.896996-10:00"
  },
  "_errors": {
-  "2026-12-28_rescan_AAPL_PUT_2026-12-31_342.5": "bars returned but none after lock (10 rows)",
-  "2026-12-28_rescan_TSLA_PUT_2026-12-31_380": "bars returned but none after lock (10 rows)",
-  "2026-12-28_rescan_WMT_PUT_2026-12-31_124": "bars returned but none after lock (10 rows)",
-  "2026-12-28_rescan_GOOGL_PUT_2026-12-31_285": "bars returned but none after lock (10 rows)"
+  "2026-12-28_rescan_WMT_PUT_2026-12-31_124": "bars returned but none after lock (12 rows)",
+  "2026-12-28_rescan_GOOGL_PUT_2026-12-31_285": "bars returned but none after lock (12 rows)"
  }
 }
