@@ -1,8 +1,28 @@
 {
 "SPY": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-12-29T04:33:00-10:00",
+"Case-Shiller Moderates, and Notes on Export Controls Act",
+"finnhub/Yahoo"
+],
+[
+"2026-12-29T04:28:57-10:00",
+"S&P 500 Today: What Investors Need to Know Before the Stock Market Opens",
+"finnhub/Yahoo"
+],
+[
+"2026-12-29T04:25:09-10:00",
+"VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Before the Opening Bell",
+"finnhub/Yahoo"
+],
+[
+"2026-12-29T04:18:57-10:00",
+"Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+"finnhub/Yahoo"
+],
 [
 "2026-12-29T03:41:09-10:00",
 "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Tuesday as Traders Assess Cuba Developments",
@@ -22,31 +42,11 @@
 "2026-12-29T02:25:26-10:00",
 "Selling $500,000 Of Nvidia: Is Waiting Until January Worth $2,700?",
 "finnhub/Yahoo"
-],
-[
-"2026-12-29T02:05:41-10:00",
-"America's Trade Gap Hit A Record $163 Billion. Should You Sell Your S&P 500 Fund?",
-"finnhub/Yahoo"
-],
-[
-"2026-12-29T02:02:29-10:00",
-"Wall Street Sees a Fifth Straight Up Year for the S&P 500. The Last Fifth Year Was 2007",
-"finnhub/Yahoo"
-],
-[
-"2026-12-29T02:00:00-10:00",
-"5 Dividend ETFs Beating the S&P 500 in 2026, With Higher Yields",
-"finnhub/Yahoo"
-],
-[
-"2026-12-29T01:40:24-10:00",
-"Only 1 In 4 Adults Exercises Enough. Could AI Make Our Minds Lazy Too?",
-"finnhub/Yahoo"
 ]
 ]
 },
 "QQQ": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -92,7 +92,7 @@
 ]
 },
 "IWM": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -138,9 +138,19 @@
 ]
 },
 "DIA": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-12-29T02:18:22-10:00",
+"The Stock Market Faces A Steep Decline In 2027 As The Fed Fights Inflation",
+"finnhub/SeekingAlpha"
+],
+[
+"2026-12-29T02:12:46-10:00",
+"2027 Market Outlook: Rate Hikes, AI Bubble, And War Could Flatten S&P 500",
+"finnhub/SeekingAlpha"
+],
 [
 "2026-12-29T00:24:32-10:00",
 "Why I'm Adding To Chips After The Export Law",
@@ -170,21 +180,11 @@
 "2026-12-28T21:37:29-10:00",
 "2027 S&P 500 Market Outlook: Earnings Growth May Not Be Enough",
 "finnhub/SeekingAlpha"
-],
-[
-"2026-12-28T21:35:00-10:00",
-"2027 Outlook: Predicting Is Hard, Collecting Income Isn't",
-"finnhub/SeekingAlpha"
-],
-[
-"2026-12-28T18:29:04-10:00",
-"Two AI Software Stocks I'd Own With Treasuries Yielding 5%",
-"finnhub/SeekingAlpha"
 ]
 ]
 },
 "SPX": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -230,12 +230,12 @@
 ]
 },
 "TQQQ": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": []
 },
 "SMH": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -281,7 +281,7 @@
 ]
 },
 "SOXL": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -302,7 +302,7 @@
 ]
 },
 "XLF": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -348,7 +348,7 @@
 ]
 },
 "XLE": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -394,7 +394,7 @@
 ]
 },
 "GLD": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -440,7 +440,7 @@
 ]
 },
 "SLV": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -456,7 +456,7 @@
 ]
 },
 "TLT": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -482,7 +482,7 @@
 ]
 },
 "IBIT": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -503,17 +503,17 @@
 ]
 },
 "TNA": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": []
 },
 "UVXY": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": []
 },
 "AAPL": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -559,7 +559,7 @@
 ]
 },
 "AMAT": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -605,7 +605,7 @@
 ]
 },
 "AMD": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -651,7 +651,7 @@
 ]
 },
 "AMZN": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -697,7 +697,7 @@
 ]
 },
 "APLD": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -743,7 +743,7 @@
 ]
 },
 "APP": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -769,7 +769,7 @@
 ]
 },
 "ASTS": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -815,7 +815,7 @@
 ]
 },
 "AVGO": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -861,7 +861,7 @@
 ]
 },
 "BA": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -907,7 +907,7 @@
 ]
 },
 "BAC": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -953,7 +953,7 @@
 ]
 },
 "CIFR": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -989,7 +989,7 @@
 ]
 },
 "COIN": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1035,7 +1035,7 @@
 ]
 },
 "CRM": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1081,7 +1081,7 @@
 ]
 },
 "CRWV": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1127,7 +1127,7 @@
 ]
 },
 "CVNA": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1143,7 +1143,7 @@
 ]
 },
 "DKNG": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1164,7 +1164,7 @@
 ]
 },
 "GOOGL": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1210,7 +1210,7 @@
 ]
 },
 "HOOD": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1256,7 +1256,7 @@
 ]
 },
 "INTC": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1302,7 +1302,7 @@
 ]
 },
 "IONQ": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1348,7 +1348,7 @@
 ]
 },
 "IREN": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1394,7 +1394,7 @@
 ]
 },
 "JPM": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1440,7 +1440,7 @@
 ]
 },
 "MARA": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1471,7 +1471,7 @@
 ]
 },
 "META": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1517,7 +1517,7 @@
 ]
 },
 "MSFT": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1563,9 +1563,19 @@
 ]
 },
 "MSTR": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-12-29T04:06:39-10:00",
+"Strategy (MSTR) Stock Is Under Pressure From New US China Chip Curbs",
+"finnhub/Yahoo"
+],
+[
+"2026-12-29T04:02:09-10:00",
+"Strategy\u2019s CEO Says STRC \u201cCan Absolutely Be a Multi-Trillion-Dollar Product.\u201d Common Holders Foot the Dividend Bill",
+"finnhub/Yahoo"
+],
 [
 "2026-12-29T02:46:56-10:00",
 "Quantum Means \u201ca Weakening of Elliptic Curve Cryptography,\u201d Not a Break. Coinbase Still Has Time to Upgrade",
@@ -1595,21 +1605,11 @@
 "2026-12-28T09:51:53-10:00",
 "Peter Schiff Sees a Disaster Brewing at MicroStrategy After Latest Bitcoin Move",
 "finnhub/Yahoo"
-],
-[
-"2026-12-28T09:19:00-10:00",
-"Strategy Pauses Bitcoin Buying to Fund $243 Million STRC Buyback, Strive Adds 94 BTC",
-"finnhub/Yahoo"
-],
-[
-"2026-12-28T07:33:39-10:00",
-"Strategy Falls 4% as Bitcoin Slides Below $50K: Schiff Says Saylor \u201cForced Shareholders to Sell Their Bitcoin\u201d",
-"finnhub/Yahoo"
 ]
 ]
 },
 "MU": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1655,7 +1655,7 @@
 ]
 },
 "NFLX": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1701,7 +1701,7 @@
 ]
 },
 "NVDA": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1747,7 +1747,7 @@
 ]
 },
 "OKLO": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1768,7 +1768,7 @@
 ]
 },
 "ORCL": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1814,7 +1814,7 @@
 ]
 },
 "PLTR": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1860,7 +1860,7 @@
 ]
 },
 "PLUG": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1876,7 +1876,7 @@
 ]
 },
 "PYPL": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1897,7 +1897,7 @@
 ]
 },
 "QCOM": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1943,9 +1943,19 @@
 ]
 },
 "RKLB": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-12-29T05:20:05-10:00",
+"Rocket Lab's Real Risk Is The Price You Pay",
+"finnhub/Yahoo"
+],
+[
+"2026-12-29T04:51:36-10:00",
+"Jim Cramer\u2019s Trust Bought SpaceX This Week, Calling It \u2018Small but to Build.\u2019 The Stock Has Gained 15% in a Month After Starship\u2019s First Full Catch",
+"finnhub/Yahoo"
+],
 [
 "2026-12-29T03:07:26-10:00",
 "US Stock Market Today: S&P 500 Futures Edge Lower As Higher Rates Tighten Screws",
@@ -1975,21 +1985,11 @@
 "2026-12-28T14:36:14-10:00",
 "Musk: Starlink Is \u201cNot Meant for Offensive Military Actions.\u201d That Eases the Threat to SpaceX\u2019s Pentagon Work",
 "finnhub/Yahoo"
-],
-[
-"2026-12-28T14:28:42-10:00",
-"Musk: Starship Will Lift Rivals\u2019 Entire Year of Payload \u201cin a Day\u201d Within 3 or 4 Years",
-"finnhub/Yahoo"
-],
-[
-"2026-12-28T14:06:01-10:00",
-"Rocket Lab Completed a Record 26 Launches in 2026. Its Stock Didn't Get the Memo.",
-"finnhub/Yahoo"
 ]
 ]
 },
 "SHOP": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2035,7 +2035,7 @@
 ]
 },
 "SMCI": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2081,7 +2081,7 @@
 ]
 },
 "SOFI": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2127,7 +2127,7 @@
 ]
 },
 "TSLA": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2173,7 +2173,7 @@
 ]
 },
 "TSM": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2219,7 +2219,7 @@
 ]
 },
 "UBER": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2265,7 +2265,7 @@
 ]
 },
 "WMT": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2311,7 +2311,7 @@
 ]
 },
 "XOM": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2357,7 +2357,7 @@
 ]
 },
 "CRWD": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2403,7 +2403,7 @@
 ]
 },
 "PANW": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2449,7 +2449,7 @@
 ]
 },
 "ZS": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2485,7 +2485,7 @@
 ]
 },
 "FTNT": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2511,7 +2511,7 @@
 ]
 },
 "NET": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2557,53 +2557,53 @@
 ]
 },
 "ANT": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
-"2026-12-29T03:55:44-10:00",
-"Amazon's Anthropic Stake Could Lose $110 Billion",
+"2026-12-29T05:30:17-10:00",
+"BC-Most Active Stocks",
 "finnhub/Yahoo"
 ],
 [
-"2026-12-29T03:36:01-10:00",
-"Could Investing $5,000 in Anthropic Help Make You a Millionaire?",
+"2026-12-29T05:09:07-10:00",
+"Anthropic (ANT) Debuts At $93.5 Billion In One Of 2026\u2019s Biggest IPOs",
 "finnhub/Yahoo"
 ],
 [
-"2026-12-29T03:03:46-10:00",
-"TeraWulf Is Worth $5.4 Billion and Just Borrowed $5.25 Billion to Build for Anthropic",
+"2026-12-29T05:07:51-10:00",
+"\u201cNow It\u2019s Time to Rein It In\u201d on AI Spending, Says ServiceNow\u2019s CFO. That\u2019s a Problem for Anthropic",
 "finnhub/Yahoo"
 ],
 [
-"2026-12-29T03:00:00-10:00",
-"Some of the wildest stuff tech CEOs said in 2026",
+"2026-12-29T04:58:04-10:00",
+"Michael Burry Warns AI Spending Could Peak in 2027",
 "finnhub/Yahoo"
 ],
 [
-"2026-12-29T02:51:00-10:00",
-"The Zacks Analyst Blog Highlights Anthropic, Meta Platforms, Alphabet and Microsoft",
+"2026-12-29T04:55:24-10:00",
+"World's most valuable companies: How does Europe compare with the US?",
 "finnhub/Yahoo"
 ],
 [
-"2026-12-29T02:34:20-10:00",
-"AI Adoption Is Still In Its First Or Second Inning",
+"2026-12-29T04:52:40-10:00",
+"Will Anthropic Buy Salesforce? It Would Cost Just 6% of Anthropic\u2019s Market Value",
 "finnhub/Yahoo"
 ],
 [
-"2026-12-29T02:28:28-10:00",
-"Nvidia vs Anthropic: Who will dominate the AI trade in 2027?",
+"2026-12-29T04:51:36-10:00",
+"Jim Cramer\u2019s Trust Bought SpaceX This Week, Calling It \u2018Small but to Build.\u2019 The Stock Has Gained 15% in a Month After Starship\u2019s First Full Catch",
 "finnhub/Yahoo"
 ],
 [
-"2026-12-29T02:00:56-10:00",
-"$100,000 In Nasdaq Fund QQQ: $50,000 Of It Copies Your S&P 500 Fund",
+"2026-12-29T04:31:20-10:00",
+"How to protect your portfolio from AI trade 'whiplash'",
 "finnhub/Yahoo"
 ]
 ]
 },
 "MRVL": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2649,7 +2649,7 @@
 ]
 },
 "SNDK": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2695,47 +2695,47 @@
 ]
 },
 "SPCX": {
-"fetched": "2026-12-29T06:22:40.287672-10:00",
+"fetched": "2026-12-29T07:32:39.649266-10:00",
 "src": "finnhub",
 "items": [
 [
-"2026-12-29T02:58:24-10:00",
-"Salesforce CEO Marc Benioff unfollows everyone on X except Elon Musk in dramatic social media purge",
+"2026-12-29T05:35:01-10:00",
+"Is SpaceX Stock a Buy Near $150? Here's My Honest Answer.",
 "finnhub/Yahoo"
 ],
 [
-"2026-12-29T02:51:06-10:00",
-"Space Launch Shortage Will Peak In 2028 And 2029, Says Space Capital\u2019s Chad Anderson \u2014 \u2018But It\u2019s Temporary\u2019",
+"2026-12-29T05:30:00-10:00",
+"Musk's Tesla and SpaceX see $1.2B paper loss on Bitcoin in 2026",
 "finnhub/Yahoo"
 ],
 [
-"2026-12-29T02:36:58-10:00",
-"Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips",
+"2026-12-29T05:11:02-10:00",
+"Should You Forget SpaceX and Buy This Other IPO Stock Instead?",
 "finnhub/Yahoo"
 ],
 [
-"2026-12-29T02:20:41-10:00",
-"Musk: \u201cThe Only Thing That Matters Is Calendar Efficiency\u201d in AI Training. That\u2019s Good News for Nvidia",
+"2026-12-29T05:05:55-10:00",
+"The Fed could become the biggest risk to the stock market in 2027",
 "finnhub/Yahoo"
 ],
 [
-"2026-12-29T02:05:02-10:00",
-"SpaceX Is Worth $2.1 Trillion. Here's What Has to Go Right in 2027 to Justify That.",
+"2026-12-29T05:05:34-10:00",
+"Did Elon Musk just unlock a secret weapon for SpaceX in the AI arms race?",
 "finnhub/Yahoo"
 ],
 [
-"2026-12-29T02:04:11-10:00",
-"Is Elon Musk\u2019s Nvidia Denial Good News for NVDA Stock? The $10.48 Billion Catch",
+"2026-12-29T05:04:31-10:00",
+"Stock market's geopolitical blind spots, a holiday sanity check, and crypto traders' fears",
 "finnhub/Yahoo"
 ],
 [
-"2026-12-29T01:00:00-10:00",
-"Hiltzik: Who profits the most from Musk's donation of SpaceX shares to Trump Accounts? Musk and SpaceX, that's who",
+"2026-12-29T04:55:24-10:00",
+"World's most valuable companies: How does Europe compare with the US?",
 "finnhub/Yahoo"
 ],
 [
-"2026-12-29T00:50:24-10:00",
-"Alphabet Has \u201cNever Been This Cheap.\u201d Its Cloud and TPU Growth Make That Hard to Justify",
+"2026-12-29T04:52:25-10:00",
+"\u2018Combined They Would Be a More Powerful Force,\u2019 Says ARK\u2019s Brett Winton. Tesla Has Sunk 14% This Year. Here\u2019s When He Expects Merger Talks to Resume",
 "finnhub/Yahoo"
 ]
 ]
