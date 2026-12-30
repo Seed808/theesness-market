@@ -1,23 +1,158 @@
 {
  "2026-12-30_confirm_IWM_PUT_2026-12-31_265": {
-  "last": 0.87,
-  "last_time": "2026-12-30T05:05:00-10:00",
-  "high": 0.97,
-  "low": 0.87,
+  "last": 1.04,
+  "last_time": "2026-12-30T05:15:00-10:00",
+  "high": 1.06,
+  "low": 0.84,
   "source": "yahoo 5m",
-  "pnl_pct": 47.5,
-  "as_of": "2026-12-30T05:22:51.339290-10:00"
+  "pnl_pct": 76.3,
+  "as_of": "2026-12-30T05:32:37.947626-10:00"
+ },
+ "2026-12-30_rescan_CRWD_CALL_2026-12-31_280": {
+  "last": 3.5,
+  "last_time": "2026-12-30T05:15:00-10:00",
+  "high": 3.5,
+  "low": 2.67,
+  "source": "yahoo 5m",
+  "pnl_pct": 8.7,
+  "as_of": "2026-12-30T05:32:37.947626-10:00"
+ },
+ "2026-12-30_rescan_GOOGL_PUT_2026-12-31_282.5": {
+  "last": 1.39,
+  "last_time": "2026-12-30T05:15:00-10:00",
+  "high": 1.39,
+  "low": 1.27,
+  "source": "yahoo 5m",
+  "pnl_pct": -6.1,
+  "as_of": "2026-12-30T05:32:37.947626-10:00"
+ },
+ "2026-12-30_rescan_INTC_PUT_2026-12-31_57": {
+  "last": 0.61,
+  "last_time": "2026-12-30T05:15:00-10:00",
+  "high": 0.61,
+  "low": 0.55,
+  "source": "yahoo 5m",
+  "pnl_pct": 35.6,
+  "as_of": "2026-12-30T05:32:37.947626-10:00"
+ },
+ "2026-12-30_rescan_NVDA_PUT_2026-12-31_138": {
+  "last": 1.36,
+  "last_time": "2026-12-30T05:15:00-10:00",
+  "high": 1.36,
+  "low": 1.19,
+  "source": "yahoo 5m",
+  "pnl_pct": 18.3,
+  "as_of": "2026-12-30T05:32:37.947626-10:00"
+ },
+ "2026-12-30_rescan_PANW_CALL_2026-12-31_540": {
+  "last": 4.1,
+  "last_time": "2026-12-30T05:15:00-10:00",
+  "high": 4.1,
+  "low": 3.7,
+  "source": "yahoo 5m",
+  "pnl_pct": -2.4,
+  "as_of": "2026-12-30T05:32:37.947626-10:00"
+ },
+ "2026-12-30_rescan_MU_PUT_2026-12-31_705": {
+  "last": 7.08,
+  "last_time": "2026-12-30T05:19:13-10:00",
+  "high": null,
+  "low": null,
+  "source": "chain quote",
+  "pnl_pct": 22.5,
+  "as_of": "2026-12-30T05:32:37.947626-10:00"
+ },
+ "2026-12-30_rescan_PLTR_CALL_2026-12-31_215": {
+  "last": 1.85,
+  "last_time": "2026-12-30T05:19:42-10:00",
+  "high": null,
+  "low": null,
+  "source": "chain quote",
+  "pnl_pct": 20.1,
+  "as_of": "2026-12-30T05:32:37.947626-10:00"
+ },
+ "2026-12-30_rescan_TSLA_CALL_2026-12-31_390": {
+  "last": 2.4,
+  "last_time": "2026-12-30T05:19:16-10:00",
+  "high": null,
+  "low": null,
+  "source": "chain quote",
+  "pnl_pct": -20.5,
+  "as_of": "2026-12-30T05:32:37.947626-10:00"
+ },
+ "2026-12-30_rescan_CIFR_PUT_2026-12-31_6.5": {
+  "last": 0.14,
+  "last_time": "2026-12-30T05:17:48-10:00",
+  "high": null,
+  "low": null,
+  "source": "chain quote",
+  "pnl_pct": 27.3,
+  "as_of": "2026-12-30T05:32:37.947626-10:00"
+ },
+ "2026-12-30_rescan_HOOD_PUT_2026-12-31_71": {
+  "last": 0.77,
+  "last_time": "2026-12-30T05:19:39-10:00",
+  "high": null,
+  "low": null,
+  "source": "chain quote",
+  "pnl_pct": 28.3,
+  "as_of": "2026-12-30T05:32:37.947626-10:00"
+ },
+ "2026-12-30_rescan_ORCL_PUT_2026-12-31_115": {
+  "last": 1.11,
+  "last_time": "2026-12-30T05:19:00-10:00",
+  "high": null,
+  "low": null,
+  "source": "chain quote",
+  "pnl_pct": 1.8,
+  "as_of": "2026-12-30T05:32:37.947626-10:00"
+ },
+ "2026-12-30_rescan_SOXL_PUT_2026-12-31_36": {
+  "last": 0.76,
+  "last_time": "2026-12-30T05:19:24-10:00",
+  "high": null,
+  "low": null,
+  "source": "chain quote",
+  "pnl_pct": 10.1,
+  "as_of": "2026-12-30T05:32:37.947626-10:00"
+ },
+ "2026-12-30_rescan_SMH_PUT_2026-12-31_440": {
+  "last": 2.85,
+  "last_time": "2026-12-30T05:18:02-10:00",
+  "high": null,
+  "low": null,
+  "source": "chain quote",
+  "pnl_pct": 8.4,
+  "as_of": "2026-12-30T05:32:37.947626-10:00"
+ },
+ "2026-12-30_rescan_AVGO_PUT_2026-12-31_397.5": {
+  "last": 2.62,
+  "last_time": "2026-12-30T05:18:34-10:00",
+  "high": null,
+  "low": null,
+  "source": "chain quote",
+  "pnl_pct": 0.4,
+  "as_of": "2026-12-30T05:32:37.947626-10:00"
+ },
+ "2026-12-30_rescan_CRWV_PUT_2026-12-31_55": {
+  "last": 1.08,
+  "last_time": "2026-12-30T05:19:05-10:00",
+  "high": null,
+  "low": null,
+  "source": "chain quote",
+  "pnl_pct": 3.8,
+  "as_of": "2026-12-30T05:32:37.947626-10:00"
  },
  "_errors": {
-  "2026-12-30_rescan_CRWD_CALL_2026-12-31_280": "bars returned but none after lock (8 rows); chain: ValueError: Expiration `2026-12-31` cannot be found. Available expirations are: []",
-  "2026-12-30_rescan_GOOGL_PUT_2026-12-31_282.5": "bars returned but none after lock (8 rows); chain: ValueError: Expiration `2026-12-31` cannot be found. Available expirations are: []",
-  "2026-12-30_rescan_INTC_PUT_2026-12-31_57": "bars returned but none after lock (8 rows); chain: ValueError: Expiration `2026-12-31` cannot be found. Available expirations are: []",
-  "2026-12-30_rescan_NVDA_PUT_2026-12-31_138": "bars returned but none after lock (8 rows); chain: ValueError: Expiration `2026-12-31` cannot be found. Available expirations are: []",
-  "2026-12-30_rescan_PANW_CALL_2026-12-31_540": "bars returned but none after lock (8 rows); chain: ValueError: Expiration `2026-12-31` cannot be found. Available expirations are: []",
-  "2026-12-30_rescan_MU_PUT_2026-12-31_705": "bars returned but none after lock (8 rows); chain: ValueError: Expiration `2026-12-31` cannot be found. Available expirations are: []",
-  "2026-12-30_rescan_PLTR_CALL_2026-12-31_215": "bars returned but none after lock (8 rows); chain: ValueError: Expiration `2026-12-31` cannot be found. Available expirations are: []",
-  "2026-12-30_rescan_TSLA_CALL_2026-12-31_390": "bars returned but none after lock (8 rows); chain: ValueError: Expiration `2026-12-31` cannot be found. Available expirations are: []",
-  "2026-12-30_rescan_CIFR_PUT_2026-12-31_6.5": "bars returned but none after lock (8 rows); chain: ValueError: Expiration `2026-12-31` cannot be found. Available expirations are: []",
-  "2026-12-30_rescan_HOOD_PUT_2026-12-31_71": "bars returned but none after lock (8 rows); chain: ValueError: Expiration `2026-12-31` cannot be found. Available expirations are: []"
+  "2026-12-30_rescan_MU_PUT_2026-12-31_705": "bars returned but none after lock (10 rows)",
+  "2026-12-30_rescan_PLTR_CALL_2026-12-31_215": "bars returned but none after lock (10 rows)",
+  "2026-12-30_rescan_TSLA_CALL_2026-12-31_390": "bars returned but none after lock (10 rows)",
+  "2026-12-30_rescan_CIFR_PUT_2026-12-31_6.5": "bars returned but none after lock (9 rows)",
+  "2026-12-30_rescan_HOOD_PUT_2026-12-31_71": "bars returned but none after lock (10 rows)",
+  "2026-12-30_rescan_ORCL_PUT_2026-12-31_115": "bars returned but none after lock (10 rows)",
+  "2026-12-30_rescan_SOXL_PUT_2026-12-31_36": "bars returned but none after lock (10 rows)",
+  "2026-12-30_rescan_SMH_PUT_2026-12-31_440": "bars returned but none after lock (9 rows)",
+  "2026-12-30_rescan_AVGO_PUT_2026-12-31_397.5": "bars returned but none after lock (10 rows)",
+  "2026-12-30_rescan_CRWV_PUT_2026-12-31_55": "bars returned but none after lock (10 rows)"
  }
 }
