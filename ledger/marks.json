@@ -1,64 +1,23 @@
 {
  "2026-12-30_confirm_IWM_PUT_2026-12-31_265": {
-  "last": 0.7,
-  "last_time": "2026-12-30T04:58:56-10:00",
-  "high": null,
-  "low": null,
-  "source": "chain quote",
-  "pnl_pct": 18.6,
-  "as_of": "2026-12-30T05:12:56.851677-10:00"
- },
- "2026-12-30_rescan_CRWD_CALL_2026-12-31_280": {
-  "last": 3.22,
-  "last_time": "2026-12-30T04:58:36-10:00",
-  "high": null,
-  "low": null,
-  "source": "chain quote",
-  "pnl_pct": 0.0,
-  "as_of": "2026-12-30T05:12:56.851677-10:00"
- },
- "2026-12-30_rescan_GOOGL_PUT_2026-12-31_282.5": {
-  "last": 1.33,
-  "last_time": "2026-12-30T04:59:06-10:00",
-  "high": null,
-  "low": null,
-  "source": "chain quote",
-  "pnl_pct": -10.1,
-  "as_of": "2026-12-30T05:12:56.851677-10:00"
- },
- "2026-12-30_rescan_INTC_PUT_2026-12-31_57": {
-  "last": 0.45,
-  "last_time": "2026-12-30T04:58:43-10:00",
-  "high": null,
-  "low": null,
-  "source": "chain quote",
-  "pnl_pct": 0.0,
-  "as_of": "2026-12-30T05:12:56.851677-10:00"
- },
- "2026-12-30_rescan_NVDA_PUT_2026-12-31_138": {
-  "last": 1.12,
-  "last_time": "2026-12-30T04:59:22-10:00",
-  "high": null,
-  "low": null,
-  "source": "chain quote",
-  "pnl_pct": -2.6,
-  "as_of": "2026-12-30T05:12:56.851677-10:00"
- },
- "2026-12-30_rescan_PANW_CALL_2026-12-31_540": {
-  "last": 3.98,
-  "last_time": "2026-12-30T04:59:12-10:00",
-  "high": null,
-  "low": null,
-  "source": "chain quote",
-  "pnl_pct": -5.2,
-  "as_of": "2026-12-30T05:12:56.851677-10:00"
+  "last": 0.87,
+  "last_time": "2026-12-30T05:05:00-10:00",
+  "high": 0.97,
+  "low": 0.87,
+  "source": "yahoo 5m",
+  "pnl_pct": 47.5,
+  "as_of": "2026-12-30T05:22:51.339290-10:00"
  },
  "_errors": {
-  "2026-12-30_confirm_IWM_PUT_2026-12-31_265": "bars returned but none after lock (6 rows)",
-  "2026-12-30_rescan_CRWD_CALL_2026-12-31_280": "bars returned but none after lock (6 rows)",
-  "2026-12-30_rescan_GOOGL_PUT_2026-12-31_282.5": "bars returned but none after lock (6 rows)",
-  "2026-12-30_rescan_INTC_PUT_2026-12-31_57": "bars returned but none after lock (6 rows)",
-  "2026-12-30_rescan_NVDA_PUT_2026-12-31_138": "bars returned but none after lock (6 rows)",
-  "2026-12-30_rescan_PANW_CALL_2026-12-31_540": "bars returned but none after lock (6 rows)"
+  "2026-12-30_rescan_CRWD_CALL_2026-12-31_280": "bars returned but none after lock (8 rows); chain: ValueError: Expiration `2026-12-31` cannot be found. Available expirations are: []",
+  "2026-12-30_rescan_GOOGL_PUT_2026-12-31_282.5": "bars returned but none after lock (8 rows); chain: ValueError: Expiration `2026-12-31` cannot be found. Available expirations are: []",
+  "2026-12-30_rescan_INTC_PUT_2026-12-31_57": "bars returned but none after lock (8 rows); chain: ValueError: Expiration `2026-12-31` cannot be found. Available expirations are: []",
+  "2026-12-30_rescan_NVDA_PUT_2026-12-31_138": "bars returned but none after lock (8 rows); chain: ValueError: Expiration `2026-12-31` cannot be found. Available expirations are: []",
+  "2026-12-30_rescan_PANW_CALL_2026-12-31_540": "bars returned but none after lock (8 rows); chain: ValueError: Expiration `2026-12-31` cannot be found. Available expirations are: []",
+  "2026-12-30_rescan_MU_PUT_2026-12-31_705": "bars returned but none after lock (8 rows); chain: ValueError: Expiration `2026-12-31` cannot be found. Available expirations are: []",
+  "2026-12-30_rescan_PLTR_CALL_2026-12-31_215": "bars returned but none after lock (8 rows); chain: ValueError: Expiration `2026-12-31` cannot be found. Available expirations are: []",
+  "2026-12-30_rescan_TSLA_CALL_2026-12-31_390": "bars returned but none after lock (8 rows); chain: ValueError: Expiration `2026-12-31` cannot be found. Available expirations are: []",
+  "2026-12-30_rescan_CIFR_PUT_2026-12-31_6.5": "bars returned but none after lock (8 rows); chain: ValueError: Expiration `2026-12-31` cannot be found. Available expirations are: []",
+  "2026-12-30_rescan_HOOD_PUT_2026-12-31_71": "bars returned but none after lock (8 rows); chain: ValueError: Expiration `2026-12-31` cannot be found. Available expirations are: []"
  }
 }
