@@ -1,14 +1,11 @@
 {
  "2026-12-29_confirm_GLD_PUT_2026-12-31_325": {
-  "last": 2.8,
-  "last_time": "2026-12-29T11:09:20-10:00",
-  "high": null,
-  "low": null,
-  "source": "chain quote",
-  "pnl_pct": 86.7,
-  "as_of": "2026-12-30T04:45:07.868569-10:00"
- },
- "_errors": {
-  "2026-12-29_confirm_GLD_PUT_2026-12-31_325": "no 5m bars"
+  "last": 2.4,
+  "last_time": "2026-12-30T04:30:00-10:00",
+  "high": 2.4,
+  "low": 2.32,
+  "source": "yahoo 5m",
+  "pnl_pct": 60.0,
+  "as_of": "2026-12-30T04:52:49.968007-10:00"
  }
 }
