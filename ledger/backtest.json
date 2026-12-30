@@ -1,9 +1,9 @@
 {
- "built_for": "2026-12-29",
- "built_at": "2026-12-29T11:22:55.800694-10:00",
+ "built_for": "2026-12-30",
+ "built_at": "2026-12-30T11:22:35.965640-10:00",
  "range": [
-  "2026-10-19",
-  "2026-12-29"
+  "2026-10-20",
+  "2026-12-30"
  ],
  "params": {
   "move_pct": 0.3,
@@ -126,6 +126,32 @@
  ],
  "days": [
   {
+   "date": "2026-12-30",
+   "regime": "MIXED",
+   "favored": null,
+   "clean": false,
+   "vix_confirms": false,
+   "index_confirms": false,
+   "chg": {
+    "ES": 0.13,
+    "NQ": 0.48,
+    "YM": 0.04,
+    "VIX": 0.26,
+    "SPY": 0.14,
+    "QQQ": 0.49
+   },
+   "premarket_bar": {
+    "ES": true,
+    "NQ": true,
+    "YM": true,
+    "VIX": true,
+    "SPY": true,
+    "QQQ": true
+   },
+   "SPY": "\u2014",
+   "QQQ": "\u2014"
+  },
+  {
    "date": "2026-12-29",
    "regime": "MIXED",
    "favored": null,
@@ -164,7 +190,7 @@
     "YM": -0.28,
     "VIX": 14.44,
     "SPY": -0.48,
-    "QQQ": -0.71
+    "QQQ": -0.7
    },
    "premarket_bar": {
     "ES": true,
@@ -342,8 +368,8 @@
    "index_confirms": true,
    "chg": {
     "ES": 1.53,
-    "NQ": 2.5,
-    "YM": 0.82,
+    "NQ": 2.51,
+    "YM": 0.83,
     "VIX": -4.61,
     "SPY": 0.67,
     "QQQ": 1.47
@@ -628,7 +654,7 @@
    "index_confirms": true,
    "chg": {
     "ES": 0.49,
-    "NQ": 0.49,
+    "NQ": 0.5,
     "YM": 0.21,
     "VIX": -4.78,
     "SPY": 0.43,
@@ -653,7 +679,7 @@
    "vix_confirms": false,
    "index_confirms": true,
    "chg": {
-    "ES": 0.3,
+    "ES": 0.31,
     "NQ": 0.55,
     "YM": 0.16,
     "VIX": 0.08,
@@ -731,7 +757,7 @@
    "vix_confirms": true,
    "index_confirms": true,
    "chg": {
-    "ES": -1.32,
+    "ES": -1.33,
     "NQ": -2.23,
     "YM": -0.66,
     "VIX": 11.98,
@@ -758,7 +784,7 @@
    "index_confirms": true,
    "chg": {
     "ES": 3.81,
-    "NQ": 6.19,
+    "NQ": 6.18,
     "YM": 2.24,
     "VIX": -2.26,
     "SPY": 3.89,
@@ -783,11 +809,11 @@
    "vix_confirms": true,
    "index_confirms": true,
    "chg": {
-    "ES": -0.81,
+    "ES": -0.8,
     "NQ": -1.55,
     "YM": -0.23,
     "VIX": 6.54,
-    "SPY": -0.73,
+    "SPY": -0.72,
     "QQQ": -1.47
    },
    "premarket_bar": {
@@ -967,7 +993,7 @@
    "chg": {
     "ES": 0.99,
     "NQ": 1.94,
-    "YM": 0.35,
+    "YM": 0.34,
     "VIX": -6.22,
     "SPY": 0.99,
     "QQQ": 1.92
@@ -992,7 +1018,7 @@
    "index_confirms": true,
    "chg": {
     "ES": -0.77,
-    "NQ": -1.3,
+    "NQ": -1.29,
     "YM": -0.27,
     "VIX": 7.18,
     "SPY": -0.73,
@@ -1043,8 +1069,8 @@
    "vix_confirms": false,
    "index_confirms": false,
    "chg": {
-    "ES": 0.15,
-    "NQ": 1.5,
+    "ES": 0.16,
+    "NQ": 1.49,
     "YM": -0.99,
     "VIX": -5.64,
     "SPY": 0.24,
@@ -1122,7 +1148,7 @@
    "index_confirms": false,
    "chg": {
     "ES": 0.14,
-    "NQ": 0.68,
+    "NQ": 0.67,
     "YM": -0.3,
     "VIX": -1.28,
     "SPY": 0.15,
@@ -1174,7 +1200,7 @@
    "index_confirms": true,
    "chg": {
     "ES": -1.05,
-    "NQ": -2.52,
+    "NQ": -2.53,
     "YM": -0.1,
     "VIX": 8.31,
     "SPY": -0.98,
@@ -1303,7 +1329,7 @@
    "vix_confirms": true,
    "index_confirms": true,
    "chg": {
-    "ES": -0.48,
+    "ES": -0.49,
     "NQ": -0.31,
     "YM": -0.89,
     "VIX": 6.31,
@@ -1357,7 +1383,7 @@
    "chg": {
     "ES": 0.31,
     "NQ": 0.61,
-    "YM": 0.43,
+    "YM": 0.44,
     "VIX": -1.16,
     "SPY": 0.27,
     "QQQ": 0.58
@@ -1387,32 +1413,6 @@
     "VIX": 1.52,
     "SPY": -0.12,
     "QQQ": -0.44
-   },
-   "premarket_bar": {
-    "ES": true,
-    "NQ": true,
-    "YM": true,
-    "VIX": true,
-    "SPY": true,
-    "QQQ": true
-   },
-   "SPY": "\u2014",
-   "QQQ": "\u2014"
-  },
-  {
-   "date": "2026-10-19",
-   "regime": "MIXED",
-   "favored": null,
-   "clean": false,
-   "vix_confirms": false,
-   "index_confirms": false,
-   "chg": {
-    "ES": 0.43,
-    "NQ": 1.21,
-    "YM": -0.26,
-    "VIX": -7.25,
-    "SPY": 0.47,
-    "QQQ": 1.28
    },
    "premarket_bar": {
     "ES": true,
