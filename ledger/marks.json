@@ -1,14 +1,24 @@
 {
  "2026-12-31_confirm_SPX_PUT_2026-12-31_7285": {
-  "last": 17.65,
-  "last_time": "2026-12-31T04:49:06-10:00",
+  "last": 11.45,
+  "last_time": "2026-12-31T04:59:14-10:00",
   "high": null,
   "low": null,
   "source": "chain quote",
-  "pnl_pct": -4.9,
-  "as_of": "2026-12-31T05:02:35.800197-10:00"
+  "pnl_pct": -38.3,
+  "as_of": "2026-12-31T05:12:51.652119-10:00"
+ },
+ "2026-12-31_rescan_ANT_PUT_2026-12-31_146": {
+  "last": 1.05,
+  "last_time": "2026-12-31T04:59:02-10:00",
+  "high": null,
+  "low": null,
+  "source": "chain quote",
+  "pnl_pct": 0.0,
+  "as_of": "2026-12-31T05:12:51.652119-10:00"
  },
  "_errors": {
-  "2026-12-31_confirm_SPX_PUT_2026-12-31_7285": "bars returned but none after lock (4 rows)"
+  "2026-12-31_confirm_SPX_PUT_2026-12-31_7285": "bars returned but none after lock (6 rows)",
+  "2026-12-31_rescan_ANT_PUT_2026-12-31_146": "bars returned but none after lock (6 rows)"
  }
 }
