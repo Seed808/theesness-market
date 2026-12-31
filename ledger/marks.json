@@ -1,1 +1,14 @@
-{}
+{
+ "2026-12-31_confirm_SPX_PUT_2026-12-31_7285": {
+  "last": 17.65,
+  "last_time": "2026-12-31T04:49:06-10:00",
+  "high": null,
+  "low": null,
+  "source": "chain quote",
+  "pnl_pct": -4.9,
+  "as_of": "2026-12-31T05:02:35.800197-10:00"
+ },
+ "_errors": {
+  "2026-12-31_confirm_SPX_PUT_2026-12-31_7285": "bars returned but none after lock (4 rows)"
+ }
+}
