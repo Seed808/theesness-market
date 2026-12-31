@@ -1,6 +1,6 @@
 {
 "SPY": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -46,9 +46,14 @@
 ]
 },
 "QQQ": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-12-31T01:23:30-10:00",
+"The Last Free Layoff: AI And Layoffs As A Game Theory Problem",
+"finnhub/SeekingAlpha"
+],
 [
 "2026-12-31T00:33:45-10:00",
 "We End The Year With A Death Cross For The S&P 500",
@@ -82,19 +87,19 @@
 [
 "2026-12-30T22:47:14-10:00",
 "Is The AI Bubble Actually A Bubble?",
-"finnhub/SeekingAlpha"
-],
-[
-"2026-12-30T22:17:56-10:00",
-"Cuba Strike, Japanese Yen, And Butterfly Effect On S&P 500",
 "finnhub/SeekingAlpha"
 ]
 ]
 },
 "IWM": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-12-31T01:23:30-10:00",
+"The Last Free Layoff: AI And Layoffs As A Game Theory Problem",
+"finnhub/SeekingAlpha"
+],
 [
 "2026-12-31T00:33:45-10:00",
 "We End The Year With A Death Cross For The S&P 500",
@@ -128,19 +133,19 @@
 [
 "2026-12-30T22:47:14-10:00",
 "Is The AI Bubble Actually A Bubble?",
-"finnhub/SeekingAlpha"
-],
-[
-"2026-12-30T22:17:56-10:00",
-"Cuba Strike, Japanese Yen, And Butterfly Effect On S&P 500",
 "finnhub/SeekingAlpha"
 ]
 ]
 },
 "DIA": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-12-31T01:23:30-10:00",
+"The Last Free Layoff: AI And Layoffs As A Game Theory Problem",
+"finnhub/SeekingAlpha"
+],
 [
 "2026-12-31T00:33:45-10:00",
 "We End The Year With A Death Cross For The S&P 500",
@@ -174,19 +179,19 @@
 [
 "2026-12-30T22:47:14-10:00",
 "Is The AI Bubble Actually A Bubble?",
-"finnhub/SeekingAlpha"
-],
-[
-"2026-12-30T22:17:56-10:00",
-"Cuba Strike, Japanese Yen, And Butterfly Effect On S&P 500",
 "finnhub/SeekingAlpha"
 ]
 ]
 },
 "SPX": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-12-31T01:23:30-10:00",
+"The Last Free Layoff: AI And Layoffs As A Game Theory Problem",
+"finnhub/SeekingAlpha"
+],
 [
 "2026-12-31T00:33:45-10:00",
 "We End The Year With A Death Cross For The S&P 500",
@@ -221,21 +226,16 @@
 "2026-12-30T22:47:14-10:00",
 "Is The AI Bubble Actually A Bubble?",
 "finnhub/SeekingAlpha"
-],
-[
-"2026-12-30T22:17:56-10:00",
-"Cuba Strike, Japanese Yen, And Butterfly Effect On S&P 500",
-"finnhub/SeekingAlpha"
 ]
 ]
 },
 "TQQQ": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": []
 },
 "SMH": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -281,7 +281,7 @@
 ]
 },
 "SOXL": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -302,7 +302,7 @@
 ]
 },
 "XLF": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -348,7 +348,7 @@
 ]
 },
 "XLE": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -394,7 +394,7 @@
 ]
 },
 "GLD": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -440,7 +440,7 @@
 ]
 },
 "SLV": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -456,7 +456,7 @@
 ]
 },
 "TLT": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -492,7 +492,7 @@
 ]
 },
 "IBIT": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -528,17 +528,17 @@
 ]
 },
 "TNA": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": []
 },
 "UVXY": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": []
 },
 "AAPL": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -584,7 +584,7 @@
 ]
 },
 "AMAT": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -630,7 +630,7 @@
 ]
 },
 "AMD": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -676,7 +676,7 @@
 ]
 },
 "AMZN": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -722,7 +722,7 @@
 ]
 },
 "APLD": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -768,7 +768,7 @@
 ]
 },
 "APP": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -814,7 +814,7 @@
 ]
 },
 "ASTS": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -860,7 +860,7 @@
 ]
 },
 "AVGO": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -906,7 +906,7 @@
 ]
 },
 "BA": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -952,7 +952,7 @@
 ]
 },
 "BAC": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -998,7 +998,7 @@
 ]
 },
 "CIFR": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1044,7 +1044,7 @@
 ]
 },
 "COIN": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1090,7 +1090,7 @@
 ]
 },
 "CRM": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1136,9 +1136,14 @@
 ]
 },
 "CRWV": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
+[
+"2026-12-31T01:54:58-10:00",
+"Arm: Data Center Royalties Doubles, But FCF Collapses - Down To Hold",
+"finnhub/SeekingAlpha"
+],
 [
 "2026-12-31T01:05:26-10:00",
 "CoreWeave Can Still Borrow at \u201cMore Like 7 Percent,\u201d Less Than Half What Its Unsecured Bonds Yield, per Jim Lebenthal",
@@ -1173,16 +1178,11 @@
 "2026-12-30T08:54:43-10:00",
 "AI\u2019s Build-Out Is \u201ca Credit Problem, Not the Underlying Rate Problem.\u201d Oracle and Meta Holders Should Watch Spreads",
 "finnhub/Yahoo"
-],
-[
-"2026-12-30T07:20:59-10:00",
-"Oracle Is Down 39.9% in 2026 After a $24.4 Billion Cash Burn: Buy the Dip, or Wait?",
-"finnhub/Yahoo"
 ]
 ]
 },
 "CVNA": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1203,7 +1203,7 @@
 ]
 },
 "DKNG": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1249,7 +1249,7 @@
 ]
 },
 "GOOGL": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1295,7 +1295,7 @@
 ]
 },
 "HOOD": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1341,7 +1341,7 @@
 ]
 },
 "INTC": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1375,19 +1375,19 @@
 "finnhub/Yahoo"
 ],
 [
-"2026-12-31T01:23:37-10:00",
-"Nvidia Stock Fell 27%. Is It Time To Sell?",
-"finnhub/Yahoo"
+"2026-12-31T01:54:58-10:00",
+"Arm: Data Center Royalties Doubles, But FCF Collapses - Down To Hold",
+"finnhub/SeekingAlpha"
 ],
 [
-"2026-12-30T18:43:31-10:00",
-"AMD Could Steal The Spotlight From Nvidia And Intel In 2027, Says SemiAnalysis \u2014 Sees AI\u2019s \u2018Most Underappreciated\u2019 Trade Taking Off",
+"2026-12-31T01:23:37-10:00",
+"Nvidia Stock Fell 27%. Is It Time To Sell?",
 "finnhub/Yahoo"
 ]
 ]
 },
 "IONQ": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1433,7 +1433,7 @@
 ]
 },
 "IREN": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1479,7 +1479,7 @@
 ]
 },
 "JPM": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1525,7 +1525,7 @@
 ]
 },
 "MARA": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1571,7 +1571,7 @@
 ]
 },
 "META": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1617,7 +1617,7 @@
 ]
 },
 "MSFT": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1663,7 +1663,7 @@
 ]
 },
 "MSTR": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1709,7 +1709,7 @@
 ]
 },
 "MU": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1755,7 +1755,7 @@
 ]
 },
 "NFLX": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1801,7 +1801,7 @@
 ]
 },
 "NVDA": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1847,7 +1847,7 @@
 ]
 },
 "OKLO": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1893,7 +1893,7 @@
 ]
 },
 "ORCL": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1939,7 +1939,7 @@
 ]
 },
 "PLTR": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -1985,7 +1985,7 @@
 ]
 },
 "PLUG": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2031,7 +2031,7 @@
 ]
 },
 "PYPL": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2077,7 +2077,7 @@
 ]
 },
 "QCOM": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2123,7 +2123,7 @@
 ]
 },
 "RKLB": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2169,7 +2169,7 @@
 ]
 },
 "SHOP": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2215,7 +2215,7 @@
 ]
 },
 "SMCI": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2261,7 +2261,7 @@
 ]
 },
 "SOFI": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2307,7 +2307,7 @@
 ]
 },
 "TSLA": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2353,7 +2353,7 @@
 ]
 },
 "TSM": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2399,7 +2399,7 @@
 ]
 },
 "UBER": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2445,7 +2445,7 @@
 ]
 },
 "WMT": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2491,7 +2491,7 @@
 ]
 },
 "XOM": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2537,7 +2537,7 @@
 ]
 },
 "CRWD": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2583,7 +2583,7 @@
 ]
 },
 "PANW": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2629,7 +2629,7 @@
 ]
 },
 "ZS": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2675,7 +2675,7 @@
 ]
 },
 "FTNT": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2721,7 +2721,7 @@
 ]
 },
 "NET": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2767,7 +2767,7 @@
 ]
 },
 "ANT": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2813,7 +2813,7 @@
 ]
 },
 "MRVL": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2859,7 +2859,7 @@
 ]
 },
 "SNDK": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [
@@ -2905,7 +2905,7 @@
 ]
 },
 "SPCX": {
-"fetched": "2026-12-31T06:22:36.988236-10:00",
+"fetched": "2026-12-31T07:32:48.417935-10:00",
 "src": "finnhub",
 "items": [
 [

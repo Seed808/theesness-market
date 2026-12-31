@@ -1,14 +1,11 @@
 {
  "2026-12-31_rescan_CRWV_PUT_2026-12-31_51": {
   "last": 0.13,
-  "last_time": "2026-12-31T07:02:53-10:00",
-  "high": null,
-  "low": null,
-  "source": "chain quote",
+  "last_time": "2026-12-31T07:15:00-10:00",
+  "high": 0.19,
+  "low": 0.13,
+  "source": "yahoo 5m",
   "pnl_pct": -7.1,
-  "as_of": "2026-12-31T07:22:35.331625-10:00"
- },
- "_errors": {
-  "2026-12-31_rescan_CRWV_PUT_2026-12-31_51": "bars returned but none after lock (31 rows)"
+  "as_of": "2026-12-31T07:32:48.417935-10:00"
  }
 }
