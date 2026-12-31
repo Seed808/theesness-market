@@ -1,24 +1,64 @@
 {
- "2026-12-31_confirm_SPX_PUT_2026-12-31_7285": {
-  "last": 11.45,
-  "last_time": "2026-12-31T04:59:14-10:00",
-  "high": null,
-  "low": null,
-  "source": "chain quote",
-  "pnl_pct": -38.3,
-  "as_of": "2026-12-31T05:12:51.652119-10:00"
- },
  "2026-12-31_rescan_ANT_PUT_2026-12-31_146": {
-  "last": 1.05,
-  "last_time": "2026-12-31T04:59:02-10:00",
+  "last": 1.8,
+  "last_time": "2026-12-31T05:09:07-10:00",
   "high": null,
   "low": null,
   "source": "chain quote",
-  "pnl_pct": 0.0,
-  "as_of": "2026-12-31T05:12:51.652119-10:00"
+  "pnl_pct": 71.4,
+  "as_of": "2026-12-31T05:22:53.697484-10:00"
+ },
+ "2026-12-31_rescan_AMZN_PUT_2026-12-31_267.5": {
+  "last": 0.23,
+  "last_time": "2026-12-31T05:08:54-10:00",
+  "high": null,
+  "low": null,
+  "source": "chain quote",
+  "pnl_pct": -11.5,
+  "as_of": "2026-12-31T05:22:53.697484-10:00"
+ },
+ "2026-12-31_rescan_IWM_PUT_2026-12-31_260": {
+  "last": 0.54,
+  "last_time": "2026-12-31T05:09:13-10:00",
+  "high": null,
+  "low": null,
+  "source": "chain quote",
+  "pnl_pct": 17.4,
+  "as_of": "2026-12-31T05:22:53.697484-10:00"
+ },
+ "2026-12-31_rescan_PLTR_PUT_2026-12-31_210": {
+  "last": 0.42,
+  "last_time": "2026-12-31T05:09:13-10:00",
+  "high": null,
+  "low": null,
+  "source": "chain quote",
+  "pnl_pct": 13.5,
+  "as_of": "2026-12-31T05:22:53.697484-10:00"
+ },
+ "2026-12-31_rescan_QQQ_PUT_2026-12-31_664": {
+  "last": 1.35,
+  "last_time": "2026-12-31T05:09:14-10:00",
+  "high": null,
+  "low": null,
+  "source": "chain quote",
+  "pnl_pct": 6.3,
+  "as_of": "2026-12-31T05:22:53.697484-10:00"
+ },
+ "2026-12-31_rescan_SPY_PUT_2026-12-31_725": {
+  "last": 1.12,
+  "last_time": "2026-12-31T05:09:16-10:00",
+  "high": null,
+  "low": null,
+  "source": "chain quote",
+  "pnl_pct": 12.0,
+  "as_of": "2026-12-31T05:22:53.697484-10:00"
  },
  "_errors": {
-  "2026-12-31_confirm_SPX_PUT_2026-12-31_7285": "bars returned but none after lock (6 rows)",
-  "2026-12-31_rescan_ANT_PUT_2026-12-31_146": "bars returned but none after lock (6 rows)"
+  "2026-12-31_rescan_ANT_PUT_2026-12-31_146": "bars returned but none after lock (8 rows)",
+  "2026-12-31_rescan_AMZN_PUT_2026-12-31_267.5": "bars returned but none after lock (8 rows)",
+  "2026-12-31_rescan_IWM_PUT_2026-12-31_260": "bars returned but none after lock (8 rows)",
+  "2026-12-31_rescan_PLTR_PUT_2026-12-31_210": "bars returned but none after lock (8 rows)",
+  "2026-12-31_rescan_QQQ_PUT_2026-12-31_664": "bars returned but none after lock (8 rows)",
+  "2026-12-31_rescan_SPY_PUT_2026-12-31_725": "bars returned but none after lock (8 rows)"
  }
 }
