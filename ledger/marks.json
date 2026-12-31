@@ -1,41 +1,11 @@
 {
- "2026-12-31_rescan_ORCL_PUT_2026-12-31_110": {
-  "last": 0.35,
-  "last_time": "2026-12-31T06:25:00-10:00",
-  "high": 0.35,
-  "low": 0.25,
-  "source": "yahoo 5m",
-  "pnl_pct": 20.7,
-  "as_of": "2026-12-31T06:42:33.725654-10:00"
- },
- "2026-12-31_rescan_INTC_PUT_2026-12-31_55": {
-  "last": 0.13,
-  "last_time": "2026-12-31T06:25:00-10:00",
-  "high": 0.13,
-  "low": 0.1,
-  "source": "yahoo 5m",
-  "pnl_pct": 18.2,
-  "as_of": "2026-12-31T06:42:33.725654-10:00"
- },
- "2026-12-31_rescan_SMH_PUT_2026-12-31_427.5": {
-  "last": 1.1,
-  "last_time": "2026-12-31T06:25:00-10:00",
-  "high": 1.1,
-  "low": 0.94,
-  "source": "yahoo 5m",
-  "pnl_pct": 42.9,
-  "as_of": "2026-12-31T06:42:33.725654-10:00"
- },
  "2026-12-31_rescan_META_PUT_2026-12-31_695": {
-  "last": 2.09,
-  "last_time": "2026-12-31T06:28:40-10:00",
-  "high": null,
-  "low": null,
-  "source": "chain quote",
-  "pnl_pct": 8.3,
-  "as_of": "2026-12-31T06:42:33.725654-10:00"
- },
- "_errors": {
-  "2026-12-31_rescan_META_PUT_2026-12-31_695": "bars returned but none after lock (24 rows)"
+  "last": 2.11,
+  "last_time": "2026-12-31T06:35:00-10:00",
+  "high": 2.38,
+  "low": 1.99,
+  "source": "yahoo 5m",
+  "pnl_pct": 9.3,
+  "as_of": "2026-12-31T06:52:37.602357-10:00"
  }
 }
