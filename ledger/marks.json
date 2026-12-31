@@ -1,11 +1,14 @@
 {
- "2026-12-31_rescan_META_PUT_2026-12-31_695": {
-  "last": 2.11,
-  "last_time": "2026-12-31T06:35:00-10:00",
-  "high": 2.38,
-  "low": 1.99,
-  "source": "yahoo 5m",
-  "pnl_pct": 9.3,
-  "as_of": "2026-12-31T06:52:37.602357-10:00"
+ "2026-12-31_rescan_CRWV_PUT_2026-12-31_51": {
+  "last": 0.14,
+  "last_time": "2026-12-31T06:48:33-10:00",
+  "high": null,
+  "low": null,
+  "source": "chain quote",
+  "pnl_pct": 0.0,
+  "as_of": "2026-12-31T07:02:40.521428-10:00"
+ },
+ "_errors": {
+  "2026-12-31_rescan_CRWV_PUT_2026-12-31_51": "bars returned but none after lock (28 rows)"
  }
 }
