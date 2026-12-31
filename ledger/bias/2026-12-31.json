@@ -1,0 +1,26 @@
+{
+ "checks": {
+  "premarket": {
+   "regime": "BEAR",
+   "clean": true,
+   "favored": "P",
+   "at": "2026-12-31T04:12:40.306152-10:00"
+  }
+ },
+ "pending": null,
+ "history": [
+  {
+   "regime": "BEAR",
+   "clean": true,
+   "why": "ES red (-0.57%), NQ red (-0.78%), YM red (-0.55%); ES+YM red \u2192 broad bear, puts favored",
+   "at": "2026-12-31T04:12:40.306152-10:00",
+   "source": "pre-market read"
+  }
+ ],
+ "last_reading": {
+  "regime": "BEAR",
+  "clean": true,
+  "why": "ES red (-0.57%), NQ red (-0.78%), YM red (-0.55%); ES+YM red \u2192 broad bear, puts favored",
+  "at": "2026-12-31T04:12:40.306152-10:00"
+ }
+}
